@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Feature Engineering — Decoding Customer Value</title>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color:#0b0b0b; background:#f9f9f7; margin:0; line-height:1.55; }
+  .wrap { max-width: 800px; margin:0 auto; padding: 40px 24px 80px; }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  .sub { color:#52514e; margin: 0 0 28px; font-size: 0.95rem; }
+  h2 { font-size: 1.1rem; margin: 40px 0 4px; padding-top: 14px; border-top: 1px solid rgba(11,11,11,0.10); }
+  h3 { font-size: 0.98rem; margin: 20px 0 6px; }
+  p { color:#3a3a38; margin: 0 0 12px; }
+  .card { background:#fcfcfb; border:1px solid rgba(11,11,11,0.10); border-radius:10px; padding:18px 22px; margin: 10px 0 18px; }
+  code, pre { font-family: ui-monospace, "Cascadia Code", Consolas, monospace; }
+  code { background:#e1e0d9; padding:1px 6px; border-radius:4px; font-size:0.88em; }
+  pre { background:#e1e0d9; padding:12px 14px; border-radius:8px; overflow-x:auto; font-size:0.82rem; }
+  .field { font-size: 0.78rem; text-transform: uppercase; letter-spacing:.04em; color:#898781; font-weight:700; margin: 0 0 3px; }
+  .cut { border-left: 3px solid #e34948; padding-left: 14px; margin: 14px 0; }
+  .kept { border-left: 3px solid #0ca30c; padding-left: 14px; margin: 14px 0; }
+  table { width:100%; border-collapse: collapse; font-size: 0.86rem; margin: 10px 0; }
+  th, td { text-align:left; padding: 6px 10px; border-bottom: 1px solid #e1e0d9; }
+  th { color:#898781; font-weight:600; font-size:0.75rem; text-transform:uppercase; }
+  @media print { h2 { page-break-before: auto; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Feature Engineering</h1>
+  <p class="sub">What was built, from what raw columns, and why — for the "Decoding Customer Value" project. Built in SQL (MySQL) against the cleaned 3,900-row <code>clean_data</code> table; no loyalty score, churn label, or timestamp exists in the source data, so every construct below had to be defined rather than assumed.</p>
+
+  <h2>1. total_historical_spend — the value construct</h2>
+  <div class="card">
+    <div class="field">Definition</div>
+    <pre>total_historical_spend = purchase_amount_usd × (previous_purchases + 1)</pre>
+    <p><strong>What it's meant for:</strong> a single, founder-interpretable number for "how much has this customer spent, in total, across their history" — the closest achievable proxy for lifetime value given the data only records one transaction's amount plus a running purchase count.</p>
+    <p><strong>Why multiplication, not a weighted score:</strong> a composite like <code>w1·purchase_amount + w2·previous_purchases</code> was rejected — it has no dollar units, isn't traceable to the brief, and its weights can't be trained (there's no ground-truth "value" label to fit against — a category error, not a missing-data problem). Price × quantity = total spend is the one combination that stays interpretable and dissolves the weighting problem entirely.</p>
+    <p><strong>Deliberately excluded:</strong> <code>review_rating</code> (that's satisfaction, a predictor of value, not value itself) and <code>is_subscribed</code> (a loyalty attribute, and margin-negative since every subscriber is discounted — folding it into "value" would double-count a cost as a benefit).</p>
+  </div>
+
+  <h2>2. customer_value — the value tier</h2>
+  <div class="card">
+    <div class="field">Definition</div>
+    <pre>NTILE(10) OVER (ORDER BY total_historical_spend) → collapsed to:
+  decile 10        → 'high'  (390 customers,  top 10%)
+  deciles 7–9      → 'mid'   (1,170 customers, next 30%)
+  deciles 1–6      → 'low'   (2,340 customers, bottom 60%)</pre>
+    <p><strong>What it's meant for:</strong> a discrete, business-usable segment label out of a continuous spend number, for grouping and reporting.</p>
+    <p><strong>Why 10/30/60, not a natural break:</strong> the spend distribution was checked for a natural cliff/valley first (histogram, bin width $200) — none exists; it's a smooth right-skew from ~$40 to ~$5,100. With no natural break, 10/30/60 is an earned conventional cut, not an assumed one — stated as such rather than implied to be discovered from the data's shape.</p>
+  </div>
+
+  <h2>3. loyalty_tier — the behavioural loyalty definition</h2>
+  <div class="card">
+    <div class="field">Definition</div>
+    <pre>NTILE(3) OVER (ORDER BY previous_purchases) → high / mid / low</pre>
+    <p><strong>What it's meant for:</strong> answering the brief's requirement for a loyalty construct built from repeat-purchase behaviour — Definition A of two competing definitions tested (the brief requires ≥2, tested, one chosen and defended).</p>
+    <p><strong>Definition B (tested, rejected as primary):</strong> promo-independence (<code>is_subscribed</code> / <code>is_discounted</code>-based). A 3×3 cross of the two definitions found them <strong>statistically independent</strong> (full-price share flat at ~55.7/57.0/58.3% across loyalty tiers) — so they aren't measuring the same thing, and A was chosen on internal-consistency grounds (loyalty <em>is</em> repeat behaviour, definitionally) and predictive-logic grounds (revenue-correlation wasn't usable as a tiebreaker on flat data).</p>
+    <p><strong>Why not built from <code>is_subscribed</code> directly:</strong> using the same variable to build both crossed axes (loyalty and promo) would rig the independence test before it started — the same "grouping key and measure can't be the same variable" trap that recurs throughout this project.</p>
+  </div>
+
+  <h2>4. promo_class — the promotional dependency label</h2>
+  <div class="card">
+    <div class="field">Definition</div>
+    <pre>CASE
+  WHEN is_subscribed = 1              THEN 'subscriber'
+  WHEN is_subscribed = 0 AND is_discounted = 0 THEN 'full_price'
+  WHEN is_subscribed = 0 AND is_discounted = 1 THEN 'discount_only'
+END</pre>
+    <p><strong>What it's meant for:</strong> a 3-way classification of promotional reliance, kept separate from the loyalty construct so the two could be tested against each other without contamination.</p>
+    <p><strong>Why 3 classes, not a continuous "dependency score":</strong> a promo-dependency <em>score</em> (e.g., "% of purchases discounted") degenerates to a single flag on this data — there's one recorded transaction per customer, so a percentage across purchases is uncomputable. The classification instead treats subscription as a separate, "committed/buildable" category (rather than folding it into the discount flag), and conservatively bins non-subscribed discount users as promo-dependent — deliberately erring toward <em>under</em>-counting the loyal base rather than over-crediting it.</p>
+    <p><strong>Structural fact this labeling revealed:</strong> the (subscribed, discounted) combination is empty in the "not discounted" cell — every subscriber is discounted, by construction of the brand's existing subscription program (<code>subscription ⊂ discount</code>, confirmed via a 2×2: (1,1)=1053, (0,1)=624, (0,0)=2223, (1,0)=0).</p>
+  </div>
+
+  <h2>Features considered and cut</h2>
+  <div class="cut">
+    <h3 style="margin-top:0;">review_rating — cut</h3>
+    <p>Rejected on two independent grounds: conceptually, it's a single-snapshot satisfaction rating, not a reliable signal of value or loyalty; empirically, it showed no correlation with any other variable in the EDA correlation matrix. Its 37 missing values dissolve with the column, rather than needing imputation.</p>
+  </div>
+  <div class="cut">
+    <h3 style="margin-top:0;">A continuous promo-dependency score — cut</h3>
+    <p>See <code>promo_class</code> above — with one transaction per customer, a percentage-based dependency score has no denominator to compute from. Degenerates to the categorical flag actually used.</p>
+  </div>
+  <div class="cut">
+    <h3 style="margin-top:0;">location as a customer-level feature — tested, cut</h3>
+    <p>Checked at three escalating levels (headcount by state, value-tier mix by state, average spend by state) — all flat once corrected for how many states were being scanned (chance alone predicts a couple of "extreme-looking" states out of 50; that's exactly what was found). Retained as a joinable dimension for the geographic panel, but not built into <code>customer_profile</code> as a value-bearing feature.</p>
+  </div>
+
+  <h2>The one-row-per-customer table: customer_profile</h2>
+  <div class="card">
+    <p style="margin:0;">All four constructs above, plus the retained dimensions (category, location, season, payment method), joined into a single <code>customer_profile</code> table — one row per customer, 3,900 rows, verified by predicting the row count before running the join (a 3-way join with an <code>ON</code>/<code>USING</code> mismatch earlier in the project had silently produced a 224,640-row cartesian product — caught by exactly this predict-then-verify habit).</p>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SQL Segmentation — Code &amp; Answers</title>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color:#0b0b0b; background:#f9f9f7; margin:0; line-height:1.55; }
+  .wrap { max-width: 820px; margin:0 auto; padding: 40px 24px 80px; }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  .sub { color:#52514e; margin: 0 0 28px; font-size: 0.95rem; }
+  h2 { font-size: 1.25rem; margin: 44px 0 6px; padding-top: 18px; border-top: 2px solid rgba(11,11,11,0.15); }
+  h3 { font-size: 1.02rem; margin: 22px 0 6px; }
+  p { color:#3a3a38; margin: 0 0 12px; }
+  .card { background:#fcfcfb; border:1px solid rgba(11,11,11,0.10); border-radius:10px; padding:16px 20px; margin: 10px 0 16px; }
+  .answer { border-left: 3px solid #2a78d6; padding: 6px 16px; margin: 10px 0 18px; background:#fcfcfb; border-radius: 0 8px 8px 0; }
+  .answer .label { font-size:0.72rem; text-transform:uppercase; letter-spacing:.05em; color:#898781; font-weight:700; margin-bottom:4px; }
+  code, pre { font-family: ui-monospace, "Cascadia Code", Consolas, monospace; }
+  pre { background:#1a1a19; color:#e8e7e3; padding:14px 16px; border-radius:8px; overflow-x:auto; font-size:0.82rem; }
+  table { width:100%; border-collapse: collapse; font-size: 0.85rem; margin: 10px 0 16px; }
+  th, td { text-align:left; padding: 6px 10px; border-bottom: 1px solid #e1e0d9; }
+  th { color:#898781; font-weight:600; font-size:0.74rem; text-transform:uppercase; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .verdict { font-weight: 650; }
+  @media print { h2 { page-break-before: always; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>SQL Segmentation — Code &amp; Answers</h1>
+  <p class="sub">All three Scope §2 questions from the brief, in MySQL against the <code>customer_profile</code> / <code>clean_data</code> tables. Governing discipline: a segmentation result is only reported as a finding if it clears a noise bar set before looking, survives a check for how many other cells were scanned first, and stays coherent across every related measure. All three questions returned honest nulls, each disqualified for a different reason.</p>
+
+  <h2>Q1 — What separates high-value from low-value customers, and which profiles show the strongest repeat-purchase behaviour?</h2>
+
+  <h3>Q1a — value tiers</h3>
+  <pre>SELECT customer_value,
+       COUNT(*)                                    AS n,
+       AVG(promo_class = 'subscriber')    * 100    AS pct_A,
+       AVG(promo_class = 'full_price')    * 100    AS pct_B,
+       AVG(promo_class = 'discount_only') * 100    AS pct_C,
+       AVG(previous_purchases)                     AS avg_prev
+FROM customer_profile
+GROUP BY customer_value;</pre>
+  <table>
+    <tr><th>customer_value</th><th class="num">n</th><th class="num">pct_A (sub)</th><th class="num">pct_B (full)</th><th class="num">pct_C (disc)</th><th class="num">avg_prev</th></tr>
+    <tr><td>low</td><td class="num">2340</td><td class="num">26.28</td><td class="num">57.31</td><td class="num">16.41</td><td class="num">17.81</td></tr>
+    <tr><td>mid</td><td class="num">1170</td><td class="num">27.78</td><td class="num">56.75</td><td class="num">15.47</td><td class="num">34.25</td></tr>
+    <tr><td>high</td><td class="num">390</td><td class="num">28.97</td><td class="num">55.90</td><td class="num">15.13</td><td class="num">43.90</td></tr>
+  </table>
+  <div class="answer">
+    <div class="label">Answer</div>
+    <p style="margin:0;"><strong>Promo mix is flat</strong> — ~2.7pp of spread, inside one standard error at n=390. <strong><code>avg_prev</code> rising 2.5× is not a finding</strong>: <code>previous_purchases</code> is a factor multiplied inside the <code>total_historical_spend</code> formula that built these tiers, so grouping on the tiers and averaging the factor asks "what is the average of previous_purchases among customers defined as having high previous_purchases" — the answer is entailed by construction, not discovered from behaviour. (A related structural fact: the high-value/low-loyalty cell is empty — zero customers — a necessary consequence of the multiplicative definition, not a new finding.)</p>
+  </div>
+
+  <h3>Q1b — the uncontaminated re-test, spend tiers</h3>
+  <pre>WITH ranked AS (
+    SELECT cp.customer_id, cp.previous_purchases, cp.promo_class,
+           NTILE(10) OVER (ORDER BY f.purchase_amount_usd) AS decile
+    FROM customer_profile cp
+    JOIN features f USING (customer_id)
+),
+tiered AS (
+    SELECT *,
+           CASE WHEN decile = 10 THEN 'high'
+                WHEN decile >= 7  THEN 'mid'
+                ELSE                   'low' END AS spend_tier
+    FROM ranked
+)
+SELECT spend_tier, COUNT(*) AS n,
+       AVG(promo_class = 'subscriber')    * 100 AS pct_A,
+       AVG(promo_class = 'full_price')    * 100 AS pct_B,
+       AVG(promo_class = 'discount_only') * 100 AS pct_C,
+       AVG(previous_purchases)                  AS avg_prev
+FROM tiered
+GROUP BY spend_tier;</pre>
+  <table>
+    <tr><th>spend_tier</th><th class="num">n</th><th class="num">pct_A</th><th class="num">pct_B</th><th class="num">pct_C</th><th class="num">avg_prev</th></tr>
+    <tr><td>low</td><td class="num">2340</td><td class="num">27.61</td><td class="num">55.94</td><td class="num">16.45</td><td class="num">25.44</td></tr>
+    <tr><td>mid</td><td class="num">1170</td><td class="num">27.35</td><td class="num">56.75</td><td class="num">15.90</td><td class="num">25.17</td></tr>
+    <tr><td>high</td><td class="num">390</td><td class="num">22.31</td><td class="num"><strong>64.10</strong></td><td class="num">13.59</td><td class="num">25.36</td></tr>
+  </table>
+  <div class="answer">
+    <div class="label">Answer</div>
+    <p style="margin:0;"><code>avg_prev</code> is dead flat (25.44 / 25.17 / 25.36) — <code>purchase_amount</code> and <code>previous_purchases</code> share no terms, so this is a clean, uncontaminated null: <strong>per-transaction spend tells you nothing about repeat-purchase behaviour.</strong> It also localises the earlier value↔loyalty correlation (0.33) as carried entirely by the <code>previous_purchases</code> factor inside the value formula, not by spend. But <code>pct_B</code> hit 64.10% in the top spend tier — investigated below.</p>
+  </div>
+
+  <h3>The 64.10% — three explanations tested</h3>
+  <table>
+    <tr><th>#</th><th>Explanation</th><th>Verdict</th></tr>
+    <tr><td>1</td><td>Behavioural — big spenders skip discounts</td><td>Killed last, by permutation</td></tr>
+    <tr><td>2</td><td>Mechanical — spend is post-discount, mechanically shrinking discounted purchases into lower deciles</td><td>Dead on arrival</td></tr>
+    <tr><td>3</td><td>Tie-break artifact — heavy ties in price, row order breaks ties and correlates with promo flags</td><td>Explains ~⅓ of the gap</td></tr>
+  </table>
+  <pre>-- Killing #2 (mechanical): magnitude check
+SELECT promo_class, COUNT(*) AS n, AVG(purchase_amount_usd) AS avg_amount
+FROM customer_profile cp JOIN clean_data d USING (customer_id)
+GROUP BY promo_class;
+-- subscriber 59.49 | discount_only 58.92 | full_price 60.13  → a 2% gap, can't explain an 8pp decile shift
+
+-- Coherence check, stratified by category
+SELECT category, COUNT(*) AS n,
+       AVG(CASE WHEN promo_class='full_price'    THEN purchase_amount_usd END) AS avg_full,
+       AVG(CASE WHEN promo_class='discount_only' THEN purchase_amount_usd END) AS avg_disc
+FROM customer_profile cp JOIN clean_data d USING (customer_id)
+GROUP BY category;
+-- signs flip across categories (Footwear +9.0%, Outerwear −15.5%) → four coin flips, not a discount
+
+-- Testing #3 (tie-break): explicit random tiebreak, 5 seeds
+-- NTILE(10) OVER (ORDER BY purchase_amount_usd, RAND())
+-- Result: 61.28 / 61.03 / 61.03 / 61.54 / 62.05 → stable, not jumping → bias has DIRECTION, ~1/3 of the gap
+
+-- Residual, permutation test (2,000 shuffles)
+-- observed (random tiebreak) 61.46%  |  null 56.96% ± 2.38  |  p = 0.031 (one-sided)
+
+-- Same fact without deciles (no selection problem at all)
+SELECT AVG(CASE WHEN promo_class='full_price' THEN purchase_amount_usd END) AS avg_full,
+       AVG(CASE WHEN promo_class<>'full_price' THEN purchase_amount_usd END) AS avg_other
+FROM customer_profile cp JOIN clean_data d USING (customer_id);
+-- 60.13 vs 59.28 → $0.85, 0.036 SD, permutation p = 0.26 → nothing</pre>
+  <div class="answer">
+    <div class="label">Answer</div>
+    <p style="margin:0;"><strong>All three explanations fail; there is no effect to explain.</strong> Mechanical: a 2% gap can't produce an 8pp decile shift, and the sign flips across categories. Tie-break: real but explains only ~⅓ of the gap (stable shift to ~61.3%, not full elimination). The residual (61.46% vs. null 56.96%, p=0.031) was selected as the biggest of nine promo cells scanned across two tables — chance alone produces at least one such cell ~24% of the time (1−0.97⁹). The decile-free version of the same comparison ($0.85, 0.036 SD, p=0.26) confirms it from a completely independent angle with no selection step at all.</p>
+  </div>
+
+  <h3>Q1 — closing table</h3>
+  <table>
+    <tr><th>Result</th><th>Why it is not a finding</th></tr>
+    <tr><td>Promo mix flat across value tiers</td><td>Noise — inside one SE</td></tr>
+    <tr><td><code>avg_prev</code> rises 2.5× across value tiers</td><td>Construction — factor inside the value formula</td></tr>
+    <tr><td><code>pct_full</code> = 64.10% in top spend decile</td><td>Artifact + noise — tie-break laundering + selection</td></tr>
+    <tr><td><code>avg_prev</code> flat across spend tiers</td><td>A clean, uncontaminated null — the real answer</td></tr>
+  </table>
+
+  <h2>Q2 — Which seasons and categories associate with lower-tenure customers vs. those with high previous-purchase counts?</h2>
+  <p><strong>The question partially collapses:</strong> there are no timestamps anywhere in this dataset, so "tenure" is unobservable — the only stand-in is <code>previous_purchases</code>, which is also the other side of the brief's own contrast. This is a defect in the question, not the analysis.</p>
+  <pre>SELECT season,   COUNT(*) AS n, AVG(previous_purchases) AS avg_prev
+FROM clean_data GROUP BY season   ORDER BY avg_prev DESC;
+
+SELECT category, COUNT(*) AS n, AVG(previous_purchases) AS avg_prev
+FROM clean_data GROUP BY category ORDER BY avg_prev DESC;
+
+-- Whole-table permutation (2,000 shuffles) on the range (max−min group mean) — tests the table, not a cell
+</pre>
+  <table>
+    <tr><th>Season</th><th class="num">n</th><th class="num">avg_prev</th><th class="num">z</th></tr>
+    <tr><td>Winter</td><td class="num">971</td><td class="num">25.92</td><td class="num">+1.23</td></tr>
+    <tr><td>Summer</td><td class="num">955</td><td class="num">25.41</td><td class="num">+0.12</td></tr>
+    <tr><td>Spring</td><td class="num">999</td><td class="num">25.12</td><td class="num">−0.52</td></tr>
+    <tr><td>Fall</td><td class="num">975</td><td class="num">24.97</td><td class="num">−0.82</td></tr>
+  </table>
+  <table>
+    <tr><th>Category</th><th class="num">n</th><th class="num">avg_prev</th><th class="num">z</th></tr>
+    <tr><td>Accessories</td><td class="num">1240</td><td class="num">25.73</td><td class="num">+0.91</td></tr>
+    <tr><td>Footwear</td><td class="num">599</td><td class="num">25.23</td><td class="num">−0.20</td></tr>
+    <tr><td>Clothing</td><td class="num">1737</td><td class="num">25.20</td><td class="num">−0.44</td></tr>
+    <tr><td>Outerwear</td><td class="num">324</td><td class="num">24.96</td><td class="num">−0.49</td></tr>
+  </table>
+  <div class="answer">
+    <div class="label">Answer</div>
+    <p style="margin:0;">No cell reaches 2σ. Whole-table permutation: <strong>season p = 0.455, category p = 0.742</strong> — category's observed spread (0.77) is actually <em>smaller</em> than random shuffles typically produce (null range 1.15). <strong>Neither season nor category associates with <code>previous_purchases</code>.</strong> Two readings: (1) the dataset is very likely synthetic — <code>previous_purchases</code> flattens to 25.35 against a theoretical 1–50 midpoint of 25.5, flat across every cut attempted; (2) taken at face value, no category is an "entry point" or "retention category" — directly relevant to Power BI Panel 4, whose premise this refutes.</p>
+  </div>
+
+  <h2>Q3 — Which geographies signal organic demand vs. discount-driven volume?</h2>
+  <p>The brief itself defines the target: <strong>organic demand = high spend AND low promo dependency, together</strong> — a conjunction, which is what ultimately settles this question.</p>
+  <pre>SELECT d.location,
+       COUNT(*)                                 AS n,
+       AVG(cp.promo_class = 'full_price') * 100 AS pct_full,
+       AVG(d.purchase_amount_usd)               AS avg_amt,
+       AVG(cp.total_historical_spend)           AS avg_ths
+FROM customer_profile cp
+JOIN clean_data d USING (customer_id)
+GROUP BY d.location
+ORDER BY pct_full DESC;</pre>
+  <p>50 states, 63–96 customers each. Grand <code>pct_full</code> = 57.00%, grand <code>avg_amt</code> = $59.76. Top of the leaderboard: Kansas (n=63) at 76.19% full-price, z = +3.08.</p>
+  <div class="answer">
+    <div class="label">Answer — three independent reasons the Kansas number is not a finding</div>
+    <p style="margin:0 0 8px;"><strong>1. Count of extremes:</strong> 2 states break |z|>2 out of 50 — chance alone predicts ~2.3. Not more extreme cells than randomness produces.</p>
+    <p style="margin:0 0 8px;"><strong>2. Whole-table permutation:</strong> <code>pct_full</code> range p = 0.027 — but three range tests were run this phase (plus Q2's two), and the smallest of three uncorrected p-values sits around 0.08 after correction; it also rests on Kansas, the smallest cell (n=63).</p>
+    <p style="margin:0;"><strong>3. Coherence (decisive):</strong> <code>corr(z_full, z_amt)</code> across all 50 states = <strong>−0.049</strong> — essentially zero. And Kansas itself fails the brief's own conjunctive definition: highest full-price share in the country, but <em>below-average</em> spend ($54.56 vs. $59.76) — the opposite of the organic profile. <strong>No geography signals organic demand or discount-driven volume.</strong> Reported openly rather than buried, per the standard held throughout this project.</p>
+  </div>
+
+  <h2>Closing summary — all three questions</h2>
+  <table>
+    <tr><th>Question</th><th>Result</th><th>Why it is not a finding</th></tr>
+    <tr><td>Q1 promo × value</td><td>flat (~2.7pp)</td><td>Noise</td></tr>
+    <tr><td>Q1 <code>avg_prev</code> × value</td><td>rises 2.5×</td><td>Construction</td></tr>
+    <tr><td>Q1 <code>pct_full</code> × spend (top decile)</td><td>64.10%</td><td>Artifact + noise</td></tr>
+    <tr><td>Q1 <code>avg_prev</code> × spend</td><td>flat</td><td>Clean uncontaminated null</td></tr>
+    <tr><td>Q2 season / category</td><td>flat (max z=1.23)</td><td>Noise; question partially collapses</td></tr>
+    <tr><td>Q3 geography</td><td>flat</td><td>Noise + incoherence</td></tr>
+  </table>
+  <p class="verdict">The data supports no targetable customer profile along any dimension tested. Saying so, with each null correctly diagnosed for a different reason, is the deliverable.</p>
+</div>
+</body>
+</html>

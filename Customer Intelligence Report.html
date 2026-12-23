@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Decoding Customer Value — Customer Intelligence Report</title>
+<style>
+  :root {
+    --surface-page:   #f9f9f7;
+    --surface-card:   #fcfcfb;
+    --text-primary:   #0b0b0b;
+    --text-secondary: #52514e;
+    --text-muted:     #898781;
+    --gridline:       #e1e0d9;
+    --baseline:       #c3c2b7;
+    --border:         rgba(11,11,11,0.10);
+    --series-1: #2a78d6; /* blue */
+    --series-2: #1baf7a; /* aqua */
+    --series-3: #eda100; /* yellow */
+    --good:     #0ca30c;
+  }
+  :root[data-theme="dark"] {
+    --surface-page:   #0d0d0d;
+    --surface-card:   #1a1a19;
+    --text-primary:   #ffffff;
+    --text-secondary: #c3c2b7;
+    --text-muted:     #898781;
+    --gridline:       #2c2c2a;
+    --baseline:       #383835;
+    --border:         rgba(255,255,255,0.10);
+    --series-1: #3987e5;
+    --series-2: #199e70;
+    --series-3: #c98500;
+    --good:     #0ca30c;
+  }
+  :root[data-theme="light"] {
+    --surface-page:   #f9f9f7;
+    --surface-card:   #fcfcfb;
+    --text-primary:   #0b0b0b;
+    --text-secondary: #52514e;
+    --text-muted:     #898781;
+    --gridline:       #e1e0d9;
+    --baseline:       #c3c2b7;
+    --border:         rgba(11,11,11,0.10);
+    --series-1: #2a78d6;
+    --series-2: #1baf7a;
+    --series-3: #eda100;
+    --good:     #0ca30c;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    background: var(--surface-page);
+    color: var(--text-primary);
+    margin: 0;
+    padding: 0;
+    line-height: 1.55;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 48px 24px 96px; }
+
+  h1 { font-size: 1.9rem; margin: 0 0 4px; letter-spacing: -0.01em; }
+  h2 {
+    font-size: 1.25rem; margin: 56px 0 18px; padding-top: 20px;
+    border-top: 1px solid var(--border); letter-spacing: -0.005em;
+  }
+  h3 { font-size: 1.02rem; margin: 28px 0 10px; color: var(--text-primary); }
+  p  { color: var(--text-secondary); margin: 0 0 14px; }
+  .kicker {
+    font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em;
+    color: var(--text-muted); margin-bottom: 10px; font-weight: 600;
+  }
+  .subtitle { color: var(--text-secondary); font-size: 1rem; margin-bottom: 4px; }
+  .meta { font-size: 0.82rem; color: var(--text-muted); margin-bottom: 0; }
+
+  .card {
+    background: var(--surface-card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 24px 28px; margin-bottom: 20px;
+  }
+
+  .stat-row { display: flex; gap: 16px; flex-wrap: wrap; margin: 20px 0 8px; }
+  .stat-tile {
+    flex: 1 1 200px; background: var(--surface-card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 18px 20px;
+  }
+  .stat-tile .value {
+    font-size: 1.7rem; font-weight: 650; letter-spacing: -0.01em;
+    font-variant-numeric: proportional-nums;
+  }
+  .stat-tile .label { font-size: 0.82rem; color: var(--text-secondary); margin-top: 4px; }
+
+  ul.plain { margin: 0 0 16px; padding-left: 20px; color: var(--text-secondary); }
+  ul.plain li { margin-bottom: 6px; }
+
+  .verdict-list { list-style: none; margin: 0 0 8px; padding: 0; }
+  .verdict-list li {
+    display: flex; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--gridline);
+    font-size: 0.92rem; color: var(--text-secondary); align-items: baseline;
+  }
+  .verdict-list li:last-child { border-bottom: none; }
+  .verdict-list .tag {
+    flex: 0 0 110px; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.04em;
+    font-weight: 700; color: var(--text-muted); padding-top: 2px;
+  }
+  .verdict-list .why { color: var(--text-primary); font-weight: 600; }
+
+  .rec {
+    border-left: 3px solid var(--series-1); padding: 4px 0 4px 18px; margin: 18px 0;
+  }
+  .rec .rec-title { font-weight: 650; color: var(--text-primary); margin-bottom: 6px; }
+  .status-pill {
+    display: inline-block; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;
+    letter-spacing: 0.04em; padding: 3px 9px; border-radius: 999px;
+    background: var(--gridline); color: var(--text-secondary); margin-left: 8px;
+  }
+
+  .chart-block { margin: 18px 0 30px; }
+  .chart-caption { font-size: 0.86rem; color: var(--text-secondary); margin-top: 10px; }
+  .chart-note {
+    font-size: 0.82rem; color: var(--text-muted); margin-top: 6px;
+    border-left: 2px solid var(--baseline); padding-left: 10px;
+  }
+  svg text { fill: var(--text-secondary); font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  svg .axis-label { fill: var(--text-muted); font-size: 11px; }
+  svg .value-label { fill: var(--text-primary); font-size: 12px; font-weight: 600; }
+  svg .gridline { stroke: var(--gridline); stroke-width: 1; }
+  svg .baseline { stroke: var(--baseline); stroke-width: 1; }
+  svg rect.bar { rx: 4; }
+  svg rect.bar:hover { opacity: 0.85; }
+
+  .legend { display: flex; gap: 18px; flex-wrap: wrap; margin: 6px 0 4px; font-size: 0.82rem; color: var(--text-secondary); }
+  .legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .legend i { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+
+  table.data-table { width: 100%; border-collapse: collapse; font-size: 0.86rem; margin: 14px 0; }
+  table.data-table th, table.data-table td {
+    text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--gridline);
+    color: var(--text-secondary);
+  }
+  table.data-table th { color: var(--text-muted); font-weight: 600; font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.03em; }
+  table.data-table td.num { font-variant-numeric: tabular-nums; text-align: right; }
+
+  .print-page { }
+  @media print {
+    .no-print { display: none; }
+    .wrap { max-width: none; padding: 0 8mm; }
+    h2 { page-break-before: always; }
+    .print-page { page-break-after: always; }
+  }
+  .footer {
+    margin-top: 64px; padding-top: 20px; border-top: 1px solid var(--border);
+    font-size: 0.8rem; color: var(--text-muted);
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="kicker">Customer Intelligence Report — C&amp;A Club Summer Projects '26</div>
+  <h1>Decoding Customer Value: A SQL-Driven Retention Strategy</h1>
+  <p class="subtitle">A direct-to-consumer fashion brand, ~3,900 customers, no loyalty score, no churn label, no timestamps.</p>
+  <p class="meta">Prepared by Vedant Sinha · SQL segmentation in MySQL · every claim below traces back to a documented query.</p>
+
+  <!-- ================= EXECUTIVE SUMMARY (page 1) ================= -->
+  <section class="print-page">
+    <h2 style="border-top:none; margin-top:36px;">Executive Summary</h2>
+
+    <p><strong>Is the business building a loyal customer base, or reliant on continuous promotion?</strong>
+    Neither, in a way the data can prove either way — <strong>this dataset supports no data-backed, targetable
+    customer segmentation.</strong> Every relationship tested — loyalty vs. promo behaviour, geography, product
+    category — came back an honest null, each disqualified for a different, specific reason. The one real
+    signal is spend concentration; the one real limitation is the total absence of timestamp data. Both are
+    what the recommendations below are built on.</p>
+
+    <div class="stat-row">
+      <div class="stat-tile">
+        <div class="value">$40 → $5,100</div>
+        <div class="label">Real spend range across customers (~100x) — the one construct in this dataset with genuine shape</div>
+      </div>
+      <div class="stat-tile">
+        <div class="value">3 of 4</div>
+        <div class="label">Dashboard panels show no exploitable pattern once tested — reported honestly, not disguised</div>
+      </div>
+      <div class="stat-tile">
+        <div class="value">0</div>
+        <div class="label">Demographic or behavioural traits that distinguish high-value customers from anyone else</div>
+      </div>
+    </div>
+
+    <h3>Two recommendations</h3>
+    <div class="rec">
+      <div class="rec-title">1. VIP retention pilot for the top value decile <span class="status-pill">judgment-backed</span></div>
+      <p style="margin:0;">Invite the top 10% by lifetime spend (390 real, identifiable customers) into a redemption-gated
+      cashback program — piloted against a held-out control group before any wider rollout. Not proven by this data;
+      grounded in retention logic the pilot itself will test.</p>
+    </div>
+    <div class="rec">
+      <div class="rec-title">2. Start capturing purchase-level timestamps <span class="status-pill">data infrastructure</span></div>
+      <p style="margin:0;">The absence of timestamps is the single reason loyalty, retention, and promo-effectiveness
+      can't be measured directly today. This is the fix every other recommendation in this report works around.</p>
+    </div>
+
+    <p style="margin-top:22px;"><strong>The through-line:</strong> matching the ambition of a recommendation to what
+    the data can actually support — instead of manufacturing a segment story that doesn't survive scrutiny — is the
+    deliverable itself.</p>
+  </section>
+
+  <!-- ================= PLAYBOOK ================= -->
+  <h2>The Playbook</h2>
+
+  <h3>Key Question 4 — Promotional restructuring plan</h3>
+  <p><strong>Constraint:</strong> promo usage (subscriber / full-price / discount-only) does not vary by customer
+  value, loyalty tier, geography, or category — nothing in this dataset predicts who uses a discount. A
+  segment-targeted "stop discounting group X" plan has no data support, and "reduce discounts" is not an
+  acceptable answer on its own.</p>
+
+  <ul class="plain">
+    <li><strong>Segment:</strong> top value decile — 390 customers, identified directly by <code>total_historical_spend</code>, the one construct here with real (~100x) spread.</li>
+    <li><strong>Trigger:</strong> company-initiated invitation on crossing into the top spend decile — distinct from the existing subscription, which is self-selected and shown flat across value tiers (~26–29%, no concentration of high-value customers).</li>
+    <li><strong>Mechanism:</strong> redemption-gated cashback, not an instant discount — requires a future purchase to realize, creating a reason to return rather than rewarding a purchase already made.</li>
+    <li><strong>Rollout:</strong> small controlled pilot with a held-out control group, not a blanket launch.</li>
+    <li><strong>Tracking metric:</strong> repeat-purchase rate / spend, pilot vs. control, once purchase timestamps exist.</li>
+    <li><strong>Trade-off:</strong> if the top decile would buy at the same rate regardless, this is margin given away for nothing — the same risk every discounted segment carried in testing, now pointed at a recommendation instead of a finding.</li>
+  </ul>
+
+  <h3>Key Question 5 — Ideal customer profile</h3>
+  <p><strong>Finding:</strong> no trait — age, gender, category preference, location, season, payment method —
+  distinguishes high-value customers from anyone else, confirmed across every cut tested.</p>
+  <p><strong>The profile is behavioural, not demographic:</strong> a customer with a large basket size and a habit
+  of returning — directly the two terms multiplied to construct value in the first place, not a new discovery.</p>
+  <p><strong>Acquisition — honestly, not currently supportable:</strong> with no trait to target new customers
+  against, lookalike acquisition can't be built from this data. Two constructive substitutes: grow basket size and
+  frequency within the existing base (the same VIP mechanism as Q4), and start capturing timestamps — the single
+  change that would make a real, targetable profile possible in a future cycle.</p>
+
+  <!-- ================= APPENDIX ================= -->
+  <h2>Appendix — What Was Tested, and Why Each Came Back Empty</h2>
+  <p>Assembled from the founder dashboard's four panels. Three show honest nulls; each is disqualified for a
+  <em>different</em> reason, which is the point — a single blanket "no signal" would be less credible than three
+  specific, separately-earned ones.</p>
+
+  <!-- Panel 1: Customer pyramid — REAL -->
+  <h3>Customer Pyramid — Value Distribution <span class="status-pill" style="background:transparent;border:1px solid var(--good);color:var(--good);">real signal</span></h3>
+  <div class="card chart-block">
+    <svg viewBox="0 0 620 190" width="100%" role="img" aria-label="Customer value pyramid bar chart">
+      <!-- gridlines -->
+      <line x1="140" y1="20"  x2="140" y2="170" class="baseline"/>
+      <g class="gridline">
+        <line x1="140" y1="20" x2="620" y2="20"/>
+        <line x1="270" y1="20" x2="270" y2="170"/>
+        <line x1="400" y1="20" x2="400" y2="170"/>
+        <line x1="530" y1="20" x2="530" y2="170"/>
+      </g>
+      <!-- High: 390 -->
+      <text x="130" y="42" text-anchor="end" class="axis-label">High</text>
+      <rect class="bar" x="140" y="28" width="49.9" height="26" fill="var(--series-1)"><title>High value: 390 customers</title></rect>
+      <text x="196" y="46" class="value-label">390</text>
+      <!-- Mid: 1170 -->
+      <text x="130" y="94" text-anchor="end" class="axis-label">Mid</text>
+      <rect class="bar" x="140" y="80" width="150" height="26" fill="var(--series-1)"><title>Mid value: 1,170 customers</title></rect>
+      <text x="296" y="98" class="value-label">1,170</text>
+      <!-- Low: 2340 -->
+      <text x="130" y="146" text-anchor="end" class="axis-label">Low</text>
+      <rect class="bar" x="140" y="132" width="300" height="26" fill="var(--series-1)"><title>Low value: 2,340 customers</title></rect>
+      <text x="446" y="150" class="value-label">2,340</text>
+      <text x="140" y="185" class="axis-label">Customers per tier (10 / 30 / 60 split by construction)</text>
+    </svg>
+  </div>
+  <p class="chart-caption"><code>total_historical_spend</code> spans ~$40 to ~$5,100 (~100x) — the one place a raw
+  number shows real shape, even though every underlying elemental column was flat. This is the construct the two
+  recommendations above are built on.</p>
+
+  <!-- Panel 2: Promo mix by value tier — NULL (construction/noise) -->
+  <h3>Promo Mix by Value Tier <span class="status-pill">honest null</span></h3>
+  <div class="card chart-block">
+    <div class="legend">
+      <span><i style="background:var(--series-1)"></i>Subscriber</span>
+      <span><i style="background:var(--series-2)"></i>Full price</span>
+      <span><i style="background:var(--series-3)"></i>Discount only</span>
+    </div>
+    <svg viewBox="0 0 620 220" width="100%" role="img" aria-label="Promo mix by value tier grouped bar chart">
+      <g class="gridline">
+        <line x1="60" y1="20" x2="60" y2="180"/>
+        <line x1="60" y1="180" x2="600" y2="180" class="baseline" stroke="var(--baseline)"/>
+        <line x1="60" y1="130" x2="600" y2="130"/>
+        <line x1="60" y1="80"  x2="600" y2="80"/>
+        <line x1="60" y1="30"  x2="600" y2="30"/>
+      </g>
+      <text x="52" y="184" text-anchor="end" class="axis-label">0%</text>
+      <text x="52" y="134" text-anchor="end" class="axis-label">20%</text>
+      <text x="52" y="84"  text-anchor="end" class="axis-label">40%</text>
+      <text x="52" y="34"  text-anchor="end" class="axis-label">60%</text>
+
+      <!-- Low tier: sub 26.28 full 57.31 disc 16.41 -->
+      <rect class="bar" x="100" y="114.30" width="26" height="65.70" fill="var(--series-1)"><title>Low value, subscriber: 26.28%</title></rect>
+      <rect class="bar" x="130" y="36.73" width="26" height="143.28" fill="var(--series-2)"><title>Low value, full price: 57.31%</title></rect>
+      <rect class="bar" x="160" y="138.98" width="26" height="41.02" fill="var(--series-3)"><title>Low value, discount only: 16.41%</title></rect>
+      <text x="143" y="200" text-anchor="middle" class="axis-label">Low</text>
+
+      <!-- Mid tier: sub 27.78 full 56.75 disc 15.47 -->
+      <rect class="bar" x="280" y="110.55" width="26" height="69.45" fill="var(--series-1)"><title>Mid value, subscriber: 27.78%</title></rect>
+      <rect class="bar" x="310" y="38.13" width="26" height="141.88" fill="var(--series-2)"><title>Mid value, full price: 56.75%</title></rect>
+      <rect class="bar" x="340" y="141.33" width="26" height="38.68" fill="var(--series-3)"><title>Mid value, discount only: 15.47%</title></rect>
+      <text x="323" y="200" text-anchor="middle" class="axis-label">Mid</text>
+
+      <!-- High tier: sub 28.97 full 55.90 disc 15.13 -->
+      <rect class="bar" x="460" y="107.58" width="26" height="72.43" fill="var(--series-1)"><title>High value, subscriber: 28.97%</title></rect>
+      <rect class="bar" x="490" y="40.25" width="26" height="139.75" fill="var(--series-2)"><title>High value, full price: 55.90%</title></rect>
+      <rect class="bar" x="520" y="142.18" width="26" height="37.83" fill="var(--series-3)"><title>High value, discount only: 15.13%</title></rect>
+      <text x="503" y="200" text-anchor="middle" class="axis-label">High</text>
+    </svg>
+  </div>
+  <p class="chart-note">Spread across tiers: ~2.7pp on subscriber share, ~1.4pp on full-price share — inside one
+  standard error at these sample sizes (n=390 in the high tier). <strong>Promo class does not vary with customer
+  value.</strong> (<code>avg_prev</code>, the one column that does rise sharply across these same tiers, is excluded
+  here — it's a factor multiplied inside the value formula itself, so its rise is guaranteed by construction, not a
+  behavioural finding.)</p>
+
+  <!-- Panel 3: Geography — NULL, stat tiles not fabricated scatter -->
+  <h3>Geographic Opportunity <span class="status-pill">honest null</span></h3>
+  <div class="card">
+    <div class="stat-row" style="margin-top:0;">
+      <div class="stat-tile">
+        <div class="value">−0.05</div>
+        <div class="label">Correlation between a state's full-price share and its average spend, across all 50 states</div>
+      </div>
+      <div class="stat-tile">
+        <div class="value">2 of 50</div>
+        <div class="label">States cross the "unusual" threshold — chance alone predicts ~2.3</div>
+      </div>
+    </div>
+    <p class="chart-note" style="margin-top:14px;">"Organic demand" is defined (by the brief) as <em>high spend AND
+    low promo dependency, together.</em> The state with the single highest full-price rate (76.19%, the
+    closest thing to a standout number in this project) has <em>below-average</em> spend — the opposite of the
+    profile it appears to represent. <strong>No region is under- or over-leveraged relative to any other.</strong></p>
+  </div>
+
+  <!-- Panel 4: Category funnel — NULL -->
+  <h3>Category Funnel — Entry vs. Retention <span class="status-pill">honest null</span></h3>
+  <div class="card chart-block">
+    <svg viewBox="0 0 620 190" width="100%" role="img" aria-label="Average previous purchases by category bar chart">
+      <g class="gridline">
+        <line x1="150" y1="20" x2="150" y2="160"/>
+        <line x1="150" y1="160" x2="600" y2="160" class="baseline" stroke="var(--baseline)"/>
+      </g>
+      <!-- scale: 0-30 mapped to 440px width from x=150, 14.667px per unit; grand mean 25.35 marker -->
+      <line x1="521.8" y1="20" x2="521.8" y2="160" stroke="var(--text-muted)" stroke-dasharray="3,3"/>
+      <text x="521.8" y="14" text-anchor="middle" class="axis-label">grand mean 25.35</text>
+
+      <text x="140" y="42" text-anchor="end" class="axis-label">Accessories</text>
+      <rect class="bar" x="150" y="28" width="377.3" height="20" fill="var(--series-1)"><title>Accessories: 25.73 avg previous purchases</title></rect>
+      <text x="535" y="43" class="value-label">25.73</text>
+
+      <text x="140" y="82" text-anchor="end" class="axis-label">Footwear</text>
+      <rect class="bar" x="150" y="68" width="370.0" height="20" fill="var(--series-1)"><title>Footwear: 25.23 avg previous purchases</title></rect>
+      <text x="528" y="83" class="value-label">25.23</text>
+
+      <text x="140" y="122" text-anchor="end" class="axis-label">Clothing</text>
+      <rect class="bar" x="150" y="108" width="369.6" height="20" fill="var(--series-1)"><title>Clothing: 25.20 avg previous purchases</title></rect>
+      <text x="528" y="123" class="value-label">25.20</text>
+
+      <text x="140" y="152" text-anchor="end" class="axis-label">Outerwear</text>
+      <rect class="bar" x="150" y="138" width="366.0" height="20" fill="var(--series-1)"><title>Outerwear: 24.96 avg previous purchases</title></rect>
+      <text x="524" y="153" class="value-label">24.96</text>
+
+      <text x="150" y="180" class="axis-label">Average previous purchases, scale starts at 0 (1–50 range)</text>
+    </svg>
+  </div>
+  <p class="chart-note">Range across all four categories: 0.77 purchases — smaller than what random shuffles of the
+  same data typically produce (permutation p = 0.742). No category is a stronger entry-point or retention category
+  than any other. The brief's underlying contrast ("lower-tenure vs. high-purchase-count customers") also partially
+  collapses here: this dataset has no timestamps, so true tenure is unobservable — <code>previous_purchases</code>
+  stands in for both sides of the question.</p>
+
+  <div class="footer">
+    Methodology: SQL segmentation (MySQL) against a cleaned 3,900-row customer table; every number above traces to a
+    query in <code>analysis/Phase 5 — Segmentation.md</code>. Honest-null discipline held throughout — a result is
+    only reported as a finding if it clears a noise bar set before looking, survives a check for how many other cells
+    were scanned first, and stays coherent across every related measure.
+  </div>
+
+</div>
+</body>
+</html>
