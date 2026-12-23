@@ -1,0 +1,3901 @@
+customer_id,gender,location,season,is_subscribed,is_discounted,previous_purchases,loyalty_tier,promo_class
+21,Male,Louisiana,Winter,1,1,50,high,subscriber
+79,Male,Nebraska,Spring,1,1,50,high,subscriber
+102,Male,"North Dakota",Spring,1,1,50,high,subscriber
+125,Male,Nevada,Spring,1,1,50,high,subscriber
+141,Male,"North Carolina",Fall,1,1,50,high,subscriber
+159,Male,Connecticut,Fall,1,1,50,high,subscriber
+291,Male,Colorado,Winter,1,1,50,high,subscriber
+311,Male,Montana,Winter,1,1,50,high,subscriber
+314,Male,Vermont,Spring,1,1,50,high,subscriber
+366,Male,"West Virginia",Summer,1,1,50,high,subscriber
+456,Male,Utah,Fall,1,1,50,high,subscriber
+522,Male,Vermont,Winter,1,1,50,high,subscriber
+634,Male,Minnesota,Spring,1,1,50,high,subscriber
+640,Male,Mississippi,Spring,1,1,50,high,subscriber
+666,Male,"New Mexico",Spring,1,1,50,high,subscriber
+723,Male,Wyoming,Summer,1,1,50,high,subscriber
+858,Male,Missouri,Fall,1,1,50,high,subscriber
+890,Male,Arizona,Fall,1,1,50,high,subscriber
+977,Male,Florida,Fall,1,1,50,high,subscriber
+993,Male,Louisiana,Winter,1,1,50,high,subscriber
+1007,Male,Michigan,Summer,1,1,50,high,subscriber
+1071,Male,"North Carolina",Summer,0,1,50,high,discount_only
+1109,Male,Nebraska,Fall,0,1,50,high,discount_only
+1151,Male,Kentucky,Winter,0,1,50,high,discount_only
+1192,Male,Indiana,Winter,0,1,50,high,discount_only
+1296,Male,"New Mexico",Fall,0,1,50,high,discount_only
+1330,Male,Texas,Fall,0,1,50,high,discount_only
+1356,Male,Florida,Summer,0,1,50,high,discount_only
+1522,Male,Washington,Summer,0,1,50,high,discount_only
+1538,Male,Alaska,Spring,0,1,50,high,discount_only
+1617,Male,Colorado,Spring,0,1,50,high,discount_only
+1618,Male,Wisconsin,Winter,0,1,50,high,discount_only
+1620,Male,Hawaii,Winter,0,1,50,high,discount_only
+1624,Male,Indiana,Summer,0,1,50,high,discount_only
+1633,Male,Oregon,Summer,0,1,50,high,discount_only
+1640,Male,Missouri,Summer,0,1,50,high,discount_only
+1738,Male,Ohio,Summer,0,0,50,high,full_price
+1820,Male,Nevada,Spring,0,0,50,high,full_price
+1830,Male,Oregon,Spring,0,0,50,high,full_price
+1851,Male,Wyoming,Winter,0,0,50,high,full_price
+1902,Male,Arizona,Winter,0,0,50,high,full_price
+1953,Male,Maryland,Summer,0,0,50,high,full_price
+1965,Male,"West Virginia",Summer,0,0,50,high,full_price
+2028,Male,Nebraska,Fall,0,0,50,high,full_price
+2060,Male,California,Spring,0,0,50,high,full_price
+2100,Male,Oklahoma,Summer,0,0,50,high,full_price
+2117,Male,Kansas,Summer,0,0,50,high,full_price
+2167,Male,"New Jersey",Spring,0,0,50,high,full_price
+2186,Male,"North Carolina",Winter,0,0,50,high,full_price
+2230,Male,Minnesota,Fall,0,0,50,high,full_price
+2263,Male,Arizona,Winter,0,0,50,high,full_price
+2265,Male,"North Dakota",Summer,0,0,50,high,full_price
+2289,Male,California,Fall,0,0,50,high,full_price
+2297,Male,Washington,Fall,0,0,50,high,full_price
+2443,Male,Wyoming,Winter,0,0,50,high,full_price
+2446,Male,Tennessee,Summer,0,0,50,high,full_price
+2485,Male,"New Hampshire",Summer,0,0,50,high,full_price
+2490,Male,"South Dakota",Winter,0,0,50,high,full_price
+2712,Female,Nebraska,Spring,0,0,50,high,full_price
+2752,Female,Minnesota,Fall,0,0,50,high,full_price
+2807,Female,"South Carolina",Spring,0,0,50,high,full_price
+2908,Female,Maryland,Summer,0,0,50,high,full_price
+2918,Female,Colorado,Winter,0,0,50,high,full_price
+2948,Female,Nebraska,Spring,0,0,50,high,full_price
+3099,Female,"New Mexico",Summer,0,0,50,high,full_price
+3206,Female,Colorado,Fall,0,0,50,high,full_price
+3257,Female,Wisconsin,Winter,0,0,50,high,full_price
+3262,Female,"Rhode Island",Winter,0,0,50,high,full_price
+3394,Female,Arizona,Fall,0,0,50,high,full_price
+3436,Female,Montana,Summer,0,0,50,high,full_price
+3438,Female,Oklahoma,Winter,0,0,50,high,full_price
+3505,Female,Hawaii,Fall,0,0,50,high,full_price
+3582,Female,Georgia,Fall,0,0,50,high,full_price
+3620,Female,"North Carolina",Winter,0,0,50,high,full_price
+3639,Female,Kansas,Spring,0,0,50,high,full_price
+3730,Female,"Rhode Island",Spring,0,0,50,high,full_price
+3743,Female,Maryland,Fall,0,0,50,high,full_price
+3747,Female,Idaho,Summer,0,0,49,high,full_price
+3854,Female,Tennessee,Fall,0,0,49,high,full_price
+3862,Female,Wyoming,Spring,0,0,49,high,full_price
+3890,Female,Alaska,Spring,0,0,49,high,full_price
+1945,Male,Arkansas,Winter,0,0,49,high,full_price
+2044,Male,"New York",Summer,0,0,49,high,full_price
+2076,Male,"South Carolina",Fall,0,0,49,high,full_price
+2089,Male,California,Spring,0,0,49,high,full_price
+2272,Male,Alaska,Summer,0,0,49,high,full_price
+2316,Male,Vermont,Winter,0,0,49,high,full_price
+2534,Male,Pennsylvania,Summer,0,0,49,high,full_price
+2555,Male,Kansas,Summer,0,0,49,high,full_price
+2686,Female,Virginia,Winter,0,0,49,high,full_price
+2700,Female,Utah,Fall,0,0,49,high,full_price
+2796,Female,Nebraska,Winter,0,0,49,high,full_price
+2825,Female,Utah,Fall,0,0,49,high,full_price
+2861,Female,"Rhode Island",Spring,0,0,49,high,full_price
+2871,Female,"North Dakota",Winter,0,0,49,high,full_price
+2932,Female,Alabama,Fall,0,0,49,high,full_price
+2979,Female,Idaho,Spring,0,0,49,high,full_price
+3052,Female,Wyoming,Summer,0,0,49,high,full_price
+3065,Female,Idaho,Winter,0,0,49,high,full_price
+3207,Female,California,Winter,0,0,49,high,full_price
+3219,Female,Florida,Fall,0,0,49,high,full_price
+3509,Female,Pennsylvania,Fall,0,0,49,high,full_price
+3576,Female,Kentucky,Fall,0,0,49,high,full_price
+3664,Female,Florida,Summer,0,0,49,high,full_price
+4,Male,"Rhode Island",Spring,1,1,49,high,subscriber
+7,Male,Montana,Fall,1,1,49,high,subscriber
+56,Male,"South Carolina",Winter,1,1,49,high,subscriber
+68,Male,Connecticut,Winter,1,1,49,high,subscriber
+130,Male,Pennsylvania,Summer,1,1,49,high,subscriber
+304,Male,Oregon,Summer,1,1,49,high,subscriber
+478,Male,"North Dakota",Summer,1,1,49,high,subscriber
+540,Male,Wyoming,Winter,1,1,49,high,subscriber
+610,Male,Ohio,Fall,1,1,49,high,subscriber
+683,Male,Missouri,Summer,1,1,49,high,subscriber
+697,Male,Utah,Fall,1,1,49,high,subscriber
+706,Male,Arkansas,Summer,1,1,49,high,subscriber
+839,Male,Kentucky,Spring,1,1,49,high,subscriber
+886,Male,Ohio,Fall,1,1,49,high,subscriber
+950,Male,Montana,Summer,1,1,49,high,subscriber
+1059,Male,"New Mexico",Summer,0,1,49,high,discount_only
+1079,Male,Arizona,Fall,0,1,49,high,discount_only
+1231,Male,Illinois,Spring,0,1,49,high,discount_only
+1254,Male,Montana,Winter,0,1,49,high,discount_only
+1315,Male,Missouri,Summer,0,1,49,high,discount_only
+1397,Male,Wisconsin,Winter,0,1,49,high,discount_only
+1546,Male,Delaware,Winter,0,1,49,high,discount_only
+1637,Male,"North Dakota",Fall,0,1,49,high,discount_only
+1666,Male,"New Mexico",Fall,0,1,49,high,discount_only
+1674,Male,Hawaii,Fall,0,1,49,high,discount_only
+1706,Male,"South Dakota",Summer,0,0,49,high,full_price
+1781,Male,"North Dakota",Summer,0,0,49,high,full_price
+1782,Male,Iowa,Fall,0,0,49,high,full_price
+1848,Male,Arizona,Summer,0,0,49,high,full_price
+1855,Male,Kentucky,Spring,0,0,49,high,full_price
+1874,Male,Wisconsin,Fall,0,0,49,high,full_price
+1895,Male,Arizona,Fall,0,0,48,high,full_price
+1941,Male,Alaska,Fall,0,0,48,high,full_price
+1973,Male,Louisiana,Summer,0,0,48,high,full_price
+2022,Male,Maine,Winter,0,0,48,high,full_price
+2082,Male,Alabama,Spring,0,0,48,high,full_price
+2144,Male,Arkansas,Fall,0,0,48,high,full_price
+2176,Male,Nebraska,Spring,0,0,48,high,full_price
+2195,Male,Kentucky,Summer,0,0,48,high,full_price
+2234,Male,Florida,Summer,0,0,48,high,full_price
+2300,Male,Idaho,Summer,0,0,48,high,full_price
+2511,Male,"South Dakota",Winter,0,0,48,high,full_price
+2530,Male,Tennessee,Spring,0,0,48,high,full_price
+2572,Male,Mississippi,Winter,0,0,48,high,full_price
+2582,Male,Wyoming,Winter,0,0,48,high,full_price
+2600,Male,Vermont,Winter,0,0,48,high,full_price
+2609,Male,Mississippi,Fall,0,0,48,high,full_price
+2643,Male,Iowa,Summer,0,0,48,high,full_price
+2692,Female,Nebraska,Winter,0,0,48,high,full_price
+2707,Female,Alabama,Spring,0,0,48,high,full_price
+2754,Female,"Rhode Island",Spring,0,0,48,high,full_price
+2805,Female,"South Carolina",Spring,0,0,48,high,full_price
+2806,Female,Nevada,Fall,0,0,48,high,full_price
+2843,Female,Arizona,Fall,0,0,48,high,full_price
+2976,Female,Georgia,Winter,0,0,48,high,full_price
+3021,Female,Arkansas,Fall,0,0,48,high,full_price
+3136,Female,Indiana,Spring,0,0,48,high,full_price
+3253,Female,Montana,Spring,0,0,48,high,full_price
+3271,Female,Illinois,Winter,0,0,48,high,full_price
+3336,Female,Texas,Winter,0,0,48,high,full_price
+3363,Female,Tennessee,Summer,0,0,48,high,full_price
+3454,Female,Alabama,Winter,0,0,48,high,full_price
+3493,Female,"South Dakota",Fall,0,0,48,high,full_price
+3585,Female,Florida,Fall,0,0,48,high,full_price
+3628,Female,Delaware,Winter,0,0,48,high,full_price
+36,Male,Massachusetts,Summer,1,1,48,high,subscriber
+96,Male,Missouri,Fall,1,1,48,high,subscriber
+116,Male,Wyoming,Spring,1,1,48,high,subscriber
+127,Male,Mississippi,Spring,1,1,48,high,subscriber
+191,Male,Indiana,Fall,1,1,48,high,subscriber
+221,Male,Arizona,Spring,1,1,48,high,subscriber
+322,Male,Vermont,Summer,1,1,48,high,subscriber
+327,Male,"New Jersey",Fall,1,1,48,high,subscriber
+343,Male,Kentucky,Spring,1,1,48,high,subscriber
+414,Male,Nevada,Summer,1,1,48,high,subscriber
+418,Male,Mississippi,Fall,1,1,48,high,subscriber
+422,Male,Kentucky,Winter,1,1,48,high,subscriber
+458,Male,"Rhode Island",Spring,1,1,48,high,subscriber
+459,Male,Arkansas,Winter,1,1,48,high,subscriber
+463,Male,Illinois,Fall,1,1,48,high,subscriber
+479,Male,Kansas,Winter,1,1,48,high,subscriber
+507,Male,Georgia,Fall,1,1,48,high,subscriber
+546,Male,Alabama,Summer,1,1,48,high,subscriber
+580,Male,California,Winter,1,1,48,high,subscriber
+588,Male,Washington,Fall,1,1,48,high,subscriber
+624,Male,Nevada,Fall,1,1,48,high,subscriber
+736,Male,Montana,Fall,1,1,48,high,subscriber
+799,Male,Alaska,Spring,1,1,48,high,subscriber
+825,Male,Georgia,Spring,1,1,48,high,subscriber
+887,Male,Utah,Summer,1,1,48,high,subscriber
+969,Male,"North Carolina",Summer,1,1,48,high,subscriber
+988,Male,"West Virginia",Summer,1,1,48,high,subscriber
+999,Male,Connecticut,Spring,1,1,48,high,subscriber
+1038,Male,"Rhode Island",Spring,1,1,48,high,subscriber
+1055,Male,Arkansas,Winter,0,1,48,high,discount_only
+1080,Male,Oklahoma,Summer,0,1,48,high,discount_only
+1085,Male,Arkansas,Fall,0,1,48,high,discount_only
+1097,Male,"New Hampshire",Fall,0,1,48,high,discount_only
+1208,Male,Washington,Summer,0,1,48,high,discount_only
+1241,Male,"New Jersey",Winter,0,1,48,high,discount_only
+1250,Male,Oregon,Winter,0,1,48,high,discount_only
+1320,Male,Oklahoma,Spring,0,1,48,high,discount_only
+1370,Male,Iowa,Winter,0,1,48,high,discount_only
+1382,Male,Illinois,Winter,0,1,48,high,discount_only
+1400,Male,Nebraska,Winter,0,1,48,high,discount_only
+1472,Male,Alaska,Spring,0,1,48,high,discount_only
+1512,Male,Georgia,Winter,0,1,48,high,discount_only
+1530,Male,Georgia,Winter,0,1,48,high,discount_only
+1566,Male,Idaho,Fall,0,1,48,high,discount_only
+1590,Male,Ohio,Summer,0,1,48,high,discount_only
+1698,Male,"South Carolina",Fall,0,0,48,high,full_price
+1703,Male,Alabama,Summer,0,0,48,high,full_price
+1758,Male,Michigan,Fall,0,0,48,high,full_price
+1802,Male,"New Jersey",Spring,0,0,48,high,full_price
+1816,Male,"New Mexico",Winter,0,0,48,high,full_price
+1833,Male,Louisiana,Fall,0,0,48,high,full_price
+1889,Male,"South Dakota",Winter,0,0,48,high,full_price
+1892,Male,"New Hampshire",Summer,0,0,48,high,full_price
+3739,Female,Delaware,Spring,0,0,48,high,full_price
+3775,Female,Alaska,Winter,0,0,48,high,full_price
+3844,Female,Georgia,Winter,0,0,48,high,full_price
+87,Male,Nevada,Spring,1,1,47,high,subscriber
+149,Male,Wyoming,Fall,1,1,47,high,subscriber
+178,Male,Kansas,Fall,1,1,47,high,subscriber
+240,Male,Vermont,Summer,1,1,47,high,subscriber
+323,Male,Tennessee,Winter,1,1,47,high,subscriber
+351,Male,Kentucky,Spring,1,1,47,high,subscriber
+372,Male,"North Carolina",Winter,1,1,47,high,subscriber
+383,Male,California,Winter,1,1,47,high,subscriber
+491,Male,Colorado,Winter,1,1,47,high,subscriber
+515,Male,Indiana,Winter,1,1,47,high,subscriber
+528,Male,"South Carolina",Winter,1,1,47,high,subscriber
+596,Male,Delaware,Summer,1,1,47,high,subscriber
+747,Male,Michigan,Winter,1,1,47,high,subscriber
+832,Male,Washington,Summer,1,1,47,high,subscriber
+857,Male,Alaska,Summer,1,1,47,high,subscriber
+891,Male,"New York",Spring,1,1,47,high,subscriber
+982,Male,Maryland,Spring,1,1,47,high,subscriber
+989,Male,Ohio,Winter,1,1,47,high,subscriber
+1043,Male,Maryland,Spring,1,1,47,high,subscriber
+1069,Male,Wyoming,Fall,0,1,47,high,discount_only
+1077,Male,"North Dakota",Spring,0,1,47,high,discount_only
+1098,Male,Vermont,Summer,0,1,47,high,discount_only
+1115,Male,"New Hampshire",Fall,0,1,47,high,discount_only
+1127,Male,Iowa,Winter,0,1,47,high,discount_only
+1156,Male,Tennessee,Fall,0,1,47,high,discount_only
+1165,Male,Montana,Winter,0,1,47,high,discount_only
+1270,Male,Vermont,Spring,0,1,47,high,discount_only
+1301,Male,"West Virginia",Spring,0,1,47,high,discount_only
+1348,Male,Vermont,Summer,0,1,47,high,discount_only
+1364,Male,Wisconsin,Summer,0,1,47,high,discount_only
+1403,Male,"North Dakota",Summer,0,1,47,high,discount_only
+1458,Male,Pennsylvania,Spring,0,1,47,high,discount_only
+1529,Male,Oregon,Spring,0,1,47,high,discount_only
+1659,Male,Alaska,Spring,0,1,47,high,discount_only
+1667,Male,Arkansas,Summer,0,1,47,high,discount_only
+1800,Male,California,Fall,0,0,47,high,full_price
+1819,Male,"North Carolina",Fall,0,0,47,high,full_price
+3797,Female,Utah,Fall,0,0,47,high,full_price
+3826,Female,Hawaii,Fall,0,0,47,high,full_price
+3828,Female,Montana,Summer,0,0,47,high,full_price
+3860,Female,Mississippi,Fall,0,0,47,high,full_price
+1933,Male,Maryland,Spring,0,0,47,high,full_price
+1959,Male,Nevada,Winter,0,0,47,high,full_price
+2015,Male,Wisconsin,Summer,0,0,47,high,full_price
+2105,Male,"New Mexico",Spring,0,0,47,high,full_price
+2190,Male,Wisconsin,Fall,0,0,47,high,full_price
+2221,Male,Wyoming,Fall,0,0,47,high,full_price
+2290,Male,Nevada,Fall,0,0,47,high,full_price
+2306,Male,Maine,Summer,0,0,47,high,full_price
+2326,Male,"New York",Summer,0,0,47,high,full_price
+2331,Male,Arizona,Summer,0,0,47,high,full_price
+2396,Male,Connecticut,Winter,0,0,47,high,full_price
+2410,Male,Washington,Spring,0,0,47,high,full_price
+2419,Male,Michigan,Fall,0,0,47,high,full_price
+2430,Male,Virginia,Summer,0,0,47,high,full_price
+2441,Male,Indiana,Spring,0,0,47,high,full_price
+2620,Male,Connecticut,Winter,0,0,47,high,full_price
+2690,Female,Wyoming,Fall,0,0,47,high,full_price
+2728,Female,Colorado,Winter,0,0,47,high,full_price
+2743,Female,Texas,Spring,0,0,47,high,full_price
+2767,Female,Tennessee,Winter,0,0,47,high,full_price
+2824,Female,Utah,Summer,0,0,47,high,full_price
+2830,Female,Arizona,Fall,0,0,47,high,full_price
+2885,Female,Arkansas,Summer,0,0,47,high,full_price
+2893,Female,Nevada,Spring,0,0,47,high,full_price
+2961,Female,Indiana,Spring,0,0,47,high,full_price
+3022,Female,Pennsylvania,Summer,0,0,47,high,full_price
+3025,Female,Idaho,Spring,0,0,47,high,full_price
+3028,Female,"West Virginia",Winter,0,0,47,high,full_price
+3049,Female,Colorado,Summer,0,0,47,high,full_price
+3110,Female,Illinois,Winter,0,0,47,high,full_price
+3135,Female,Kentucky,Spring,0,0,47,high,full_price
+3142,Female,Mississippi,Winter,0,0,47,high,full_price
+3152,Female,"New Mexico",Fall,0,0,47,high,full_price
+3294,Female,"West Virginia",Spring,0,0,47,high,full_price
+3297,Female,Alaska,Spring,0,0,47,high,full_price
+3298,Female,"West Virginia",Fall,0,0,47,high,full_price
+3341,Female,Virginia,Fall,0,0,47,high,full_price
+3361,Female,Minnesota,Spring,0,0,47,high,full_price
+3362,Female,Florida,Spring,0,0,47,high,full_price
+3367,Female,"North Carolina",Spring,0,0,47,high,full_price
+3406,Female,Washington,Summer,0,0,47,high,full_price
+3462,Female,Wyoming,Spring,0,0,47,high,full_price
+3526,Female,Wyoming,Winter,0,0,47,high,full_price
+3549,Female,Utah,Fall,0,0,47,high,full_price
+3619,Female,Nevada,Fall,0,0,47,high,full_price
+3644,Female,Tennessee,Fall,0,0,47,high,full_price
+3667,Female,Alabama,Winter,0,0,47,high,full_price
+3685,Female,Pennsylvania,Spring,0,0,47,high,full_price
+3718,Female,Maryland,Summer,0,0,47,high,full_price
+3788,Female,"New York",Fall,0,0,46,high,full_price
+3794,Female,Delaware,Fall,0,0,46,high,full_price
+3846,Female,California,Winter,0,0,46,high,full_price
+3878,Female,Nevada,Spring,0,0,46,high,full_price
+1905,Male,Nevada,Spring,0,0,46,high,full_price
+1930,Male,Hawaii,Fall,0,0,46,high,full_price
+1942,Male,Vermont,Winter,0,0,46,high,full_price
+2037,Male,Minnesota,Winter,0,0,46,high,full_price
+2156,Male,Hawaii,Fall,0,0,46,high,full_price
+2165,Male,Iowa,Winter,0,0,46,high,full_price
+2192,Male,Pennsylvania,Summer,0,0,46,high,full_price
+2347,Male,"New Mexico",Winter,0,0,46,high,full_price
+2348,Male,California,Fall,0,0,46,high,full_price
+2411,Male,Wisconsin,Summer,0,0,46,high,full_price
+2483,Male,Arizona,Winter,0,0,46,high,full_price
+2607,Male,Nevada,Spring,0,0,46,high,full_price
+2617,Male,Georgia,Spring,0,0,46,high,full_price
+2651,Male,Oregon,Summer,0,0,46,high,full_price
+2653,Female,Maryland,Summer,0,0,46,high,full_price
+2660,Female,Kansas,Summer,0,0,46,high,full_price
+2694,Female,Hawaii,Summer,0,0,46,high,full_price
+2734,Female,"North Carolina",Summer,0,0,46,high,full_price
+2859,Female,Maryland,Summer,0,0,46,high,full_price
+2902,Female,Alabama,Winter,0,0,46,high,full_price
+2937,Female,Washington,Spring,0,0,46,high,full_price
+2956,Female,Vermont,Winter,0,0,46,high,full_price
+3073,Female,"New York",Spring,0,0,46,high,full_price
+3092,Female,Nevada,Winter,0,0,46,high,full_price
+3154,Female,Alabama,Fall,0,0,46,high,full_price
+3181,Female,Montana,Fall,0,0,46,high,full_price
+3218,Female,Oregon,Fall,0,0,46,high,full_price
+3339,Female,Minnesota,Winter,0,0,46,high,full_price
+3364,Female,California,Winter,0,0,46,high,full_price
+3371,Female,Illinois,Summer,0,0,46,high,full_price
+3433,Female,Connecticut,Summer,0,0,46,high,full_price
+3660,Female,Illinois,Fall,0,0,46,high,full_price
+3683,Female,Wyoming,Fall,0,0,46,high,full_price
+20,Male,"Rhode Island",Summer,1,1,46,high,subscriber
+57,Male,Mississippi,Summer,1,1,46,high,subscriber
+94,Male,Florida,Fall,1,1,46,high,subscriber
+108,Male,Maryland,Winter,1,1,46,high,subscriber
+124,Male,Louisiana,Fall,1,1,46,high,subscriber
+132,Male,Maine,Summer,1,1,46,high,subscriber
+171,Male,Wyoming,Fall,1,1,46,high,subscriber
+317,Male,California,Fall,1,1,46,high,subscriber
+332,Male,Florida,Fall,1,1,46,high,subscriber
+345,Male,Virginia,Winter,1,1,46,high,subscriber
+380,Male,Montana,Fall,1,1,46,high,subscriber
+570,Male,Alabama,Fall,1,1,46,high,subscriber
+614,Male,Pennsylvania,Fall,1,1,46,high,subscriber
+635,Male,Ohio,Summer,1,1,46,high,subscriber
+638,Male,Tennessee,Winter,1,1,46,high,subscriber
+688,Male,"West Virginia",Winter,1,1,46,high,subscriber
+730,Male,Minnesota,Summer,1,1,46,high,subscriber
+807,Male,Florida,Summer,1,1,46,high,subscriber
+898,Male,Illinois,Spring,1,1,46,high,subscriber
+905,Male,Alaska,Spring,1,1,46,high,subscriber
+1019,Male,Georgia,Spring,1,1,46,high,subscriber
+1072,Male,Pennsylvania,Summer,0,1,46,high,discount_only
+1094,Male,Delaware,Winter,0,1,46,high,discount_only
+1130,Male,"New Hampshire",Winter,0,1,46,high,discount_only
+1160,Male,"New Hampshire",Fall,0,1,46,high,discount_only
+1202,Male,Illinois,Summer,0,1,46,high,discount_only
+1236,Male,Idaho,Spring,0,1,46,high,discount_only
+1417,Male,Idaho,Summer,0,1,46,high,discount_only
+1469,Male,Arkansas,Fall,0,1,46,high,discount_only
+1499,Male,Illinois,Summer,0,1,46,high,discount_only
+1504,Male,Michigan,Fall,0,1,46,high,discount_only
+1582,Male,Ohio,Fall,0,1,46,high,discount_only
+1585,Male,Hawaii,Spring,0,1,46,high,discount_only
+1651,Male,Arkansas,Winter,0,1,46,high,discount_only
+1663,Male,"New Mexico",Winter,0,1,46,high,discount_only
+1699,Male,Iowa,Winter,0,0,46,high,full_price
+1768,Male,Minnesota,Fall,0,0,46,high,full_price
+1806,Male,Arizona,Spring,0,0,46,high,full_price
+1841,Male,Wyoming,Winter,0,0,46,high,full_price
+1880,Male,Tennessee,Spring,0,0,46,high,full_price
+1887,Male,Arkansas,Spring,0,0,46,high,full_price
+3817,Female,Maryland,Summer,0,0,45,high,full_price
+3820,Female,Arkansas,Spring,0,0,45,high,full_price
+1936,Male,"North Carolina",Spring,0,0,45,high,full_price
+1944,Male,Wisconsin,Summer,0,0,45,high,full_price
+1962,Male,Nevada,Summer,0,0,45,high,full_price
+2027,Male,Maine,Winter,0,0,45,high,full_price
+2147,Male,Utah,Summer,0,0,45,high,full_price
+2212,Male,Maine,Winter,0,0,45,high,full_price
+2246,Male,Delaware,Fall,0,0,45,high,full_price
+2296,Male,Connecticut,Spring,0,0,45,high,full_price
+2423,Male,Georgia,Winter,0,0,45,high,full_price
+2428,Male,Oregon,Spring,0,0,45,high,full_price
+2440,Male,Arkansas,Summer,0,0,45,high,full_price
+2453,Male,"New York",Winter,0,0,45,high,full_price
+2515,Male,Alaska,Spring,0,0,45,high,full_price
+2537,Male,Oklahoma,Spring,0,0,45,high,full_price
+2641,Male,Indiana,Summer,0,0,45,high,full_price
+2721,Female,Maryland,Spring,0,0,45,high,full_price
+2737,Female,Montana,Spring,0,0,45,high,full_price
+2774,Female,Arizona,Spring,0,0,45,high,full_price
+2809,Female,Tennessee,Spring,0,0,45,high,full_price
+2817,Female,Maryland,Spring,0,0,45,high,full_price
+3115,Female,Arkansas,Spring,0,0,45,high,full_price
+3313,Female,Louisiana,Summer,0,0,45,high,full_price
+3314,Female,Kansas,Fall,0,0,45,high,full_price
+3321,Female,Illinois,Fall,0,0,45,high,full_price
+3338,Female,Arizona,Winter,0,0,45,high,full_price
+3343,Female,"New Jersey",Spring,0,0,45,high,full_price
+3366,Female,Tennessee,Fall,0,0,45,high,full_price
+3412,Female,"New York",Winter,0,0,45,high,full_price
+3464,Female,Maine,Fall,0,0,45,high,full_price
+3481,Female,"New Hampshire",Winter,0,0,45,high,full_price
+3556,Female,Delaware,Spring,0,0,45,high,full_price
+3649,Female,"New York",Winter,0,0,45,high,full_price
+32,Male,"West Virginia",Winter,1,1,45,high,subscriber
+34,Male,Colorado,Summer,1,1,45,high,subscriber
+45,Male,Kentucky,Summer,1,1,45,high,subscriber
+47,Male,California,Summer,1,1,45,high,subscriber
+126,Male,California,Winter,1,1,45,high,subscriber
+142,Male,Virginia,Fall,1,1,45,high,subscriber
+212,Male,"South Dakota",Fall,1,1,45,high,subscriber
+246,Male,"Rhode Island",Summer,1,1,45,high,subscriber
+305,Male,Oregon,Winter,1,1,45,high,subscriber
+309,Male,Maryland,Fall,1,1,45,high,subscriber
+362,Male,Nevada,Spring,1,1,45,high,subscriber
+370,Male,Wisconsin,Summer,1,1,45,high,subscriber
+465,Male,Alabama,Winter,1,1,45,high,subscriber
+514,Male,"New Mexico",Fall,1,1,45,high,subscriber
+542,Male,Connecticut,Fall,1,1,45,high,subscriber
+547,Male,"New Mexico",Winter,1,1,45,high,subscriber
+622,Male,Kansas,Fall,1,1,45,high,subscriber
+654,Male,"North Dakota",Winter,1,1,45,high,subscriber
+670,Male,Illinois,Spring,1,1,45,high,subscriber
+672,Male,Iowa,Winter,1,1,45,high,subscriber
+691,Male,Alaska,Spring,1,1,45,high,subscriber
+769,Male,Illinois,Spring,1,1,45,high,subscriber
+793,Male,"New Jersey",Spring,1,1,45,high,subscriber
+872,Male,Hawaii,Spring,1,1,45,high,subscriber
+878,Male,Nebraska,Winter,1,1,45,high,subscriber
+933,Male,Indiana,Winter,1,1,45,high,subscriber
+1075,Male,Tennessee,Fall,0,1,45,high,discount_only
+1082,Male,Idaho,Spring,0,1,45,high,discount_only
+1100,Male,"North Carolina",Fall,0,1,45,high,discount_only
+1183,Male,"New Mexico",Spring,0,1,45,high,discount_only
+1260,Male,Minnesota,Fall,0,1,45,high,discount_only
+1286,Male,"North Carolina",Fall,0,1,45,high,discount_only
+1322,Male,Missouri,Winter,0,1,45,high,discount_only
+1421,Male,California,Summer,0,1,45,high,discount_only
+1434,Male,Minnesota,Winter,0,1,45,high,discount_only
+1596,Male,Wisconsin,Spring,0,1,45,high,discount_only
+1616,Male,"New York",Fall,0,1,45,high,discount_only
+1627,Male,Nevada,Summer,0,1,45,high,discount_only
+1694,Male,Tennessee,Fall,0,0,45,high,full_price
+1727,Male,Indiana,Summer,0,0,45,high,full_price
+1756,Male,Delaware,Spring,0,0,45,high,full_price
+1770,Male,Alaska,Winter,0,0,45,high,full_price
+1794,Male,Iowa,Fall,0,0,45,high,full_price
+1829,Male,"New Hampshire",Spring,0,0,45,high,full_price
+1836,Male,Kentucky,Fall,0,0,45,high,full_price
+3732,Female,"West Virginia",Spring,0,0,45,high,full_price
+3776,Female,"South Dakota",Spring,0,0,45,high,full_price
+3780,Female,California,Spring,0,0,45,high,full_price
+3805,Female,Florida,Fall,0,0,45,high,full_price
+17,Male,Alabama,Spring,1,1,44,high,subscriber
+37,Male,Illinois,Winter,1,1,44,high,subscriber
+39,Male,Florida,Winter,1,1,44,high,subscriber
+66,Male,"New Jersey",Spring,1,1,44,high,subscriber
+88,Male,Ohio,Fall,1,1,44,high,subscriber
+120,Male,Wyoming,Fall,1,1,44,high,subscriber
+123,Male,Washington,Spring,1,1,44,high,subscriber
+146,Male,Missouri,Fall,1,1,44,high,subscriber
+210,Male,Minnesota,Winter,1,1,44,high,subscriber
+336,Male,Oregon,Spring,1,1,44,high,subscriber
+518,Male,"North Dakota",Fall,1,1,44,high,subscriber
+525,Male,Pennsylvania,Summer,1,1,44,high,subscriber
+607,Male,Colorado,Spring,1,1,44,high,subscriber
+608,Male,Indiana,Fall,1,1,44,high,subscriber
+623,Male,Georgia,Spring,1,1,44,high,subscriber
+689,Male,Michigan,Summer,1,1,44,high,subscriber
+845,Male,Missouri,Winter,1,1,44,high,subscriber
+889,Male,"New Hampshire",Spring,1,1,44,high,subscriber
+1005,Male,Tennessee,Summer,1,1,44,high,subscriber
+1033,Male,Maine,Fall,1,1,44,high,subscriber
+1035,Male,Maryland,Fall,1,1,44,high,subscriber
+1155,Male,Georgia,Spring,0,1,44,high,discount_only
+1180,Male,Indiana,Summer,0,1,44,high,discount_only
+1263,Male,Tennessee,Winter,0,1,44,high,discount_only
+1287,Male,"West Virginia",Winter,0,1,44,high,discount_only
+1337,Male,Oregon,Spring,0,1,44,high,discount_only
+1373,Male,Michigan,Fall,0,1,44,high,discount_only
+1494,Male,"North Dakota",Fall,0,1,44,high,discount_only
+1507,Male,"South Carolina",Fall,0,1,44,high,discount_only
+1510,Male,"New Hampshire",Summer,0,1,44,high,discount_only
+1556,Male,Ohio,Winter,0,1,44,high,discount_only
+1660,Male,Utah,Fall,0,1,44,high,discount_only
+1702,Male,Mississippi,Winter,0,0,44,high,full_price
+1747,Male,Alabama,Summer,0,0,44,high,full_price
+1827,Male,Indiana,Winter,0,0,44,high,full_price
+1869,Male,Indiana,Spring,0,0,44,high,full_price
+3861,Female,Pennsylvania,Summer,0,0,44,high,full_price
+3895,Female,Connecticut,Spring,0,0,44,high,full_price
+1916,Male,Alabama,Fall,0,0,44,high,full_price
+1926,Male,Utah,Winter,0,0,44,high,full_price
+1937,Male,Minnesota,Summer,0,0,44,high,full_price
+2067,Male,Illinois,Fall,0,0,44,high,full_price
+2069,Male,Vermont,Summer,0,0,44,high,full_price
+2075,Male,Florida,Summer,0,0,44,high,full_price
+2164,Male,"New York",Spring,0,0,44,high,full_price
+2177,Male,Vermont,Winter,0,0,44,high,full_price
+2210,Male,Utah,Summer,0,0,44,high,full_price
+2236,Male,Illinois,Spring,0,0,44,high,full_price
+2255,Male,"North Dakota",Winter,0,0,44,high,full_price
+2259,Male,Ohio,Winter,0,0,44,high,full_price
+2273,Male,Maine,Spring,0,0,44,high,full_price
+2344,Male,Maryland,Summer,0,0,44,high,full_price
+2360,Male,Pennsylvania,Spring,0,0,44,high,full_price
+2383,Male,California,Spring,0,0,44,high,full_price
+2399,Male,Florida,Winter,0,0,44,high,full_price
+2409,Male,Hawaii,Fall,0,0,44,high,full_price
+2661,Female,"South Carolina",Spring,0,0,44,high,full_price
+2663,Female,Nebraska,Summer,0,0,44,high,full_price
+2709,Female,Alabama,Summer,0,0,44,high,full_price
+2732,Female,Wisconsin,Summer,0,0,44,high,full_price
+2746,Female,Michigan,Summer,0,0,44,high,full_price
+2838,Female,Alabama,Summer,0,0,44,high,full_price
+2894,Female,Kentucky,Spring,0,0,44,high,full_price
+2951,Female,Iowa,Winter,0,0,44,high,full_price
+2971,Female,Kansas,Winter,0,0,44,high,full_price
+3159,Female,Mississippi,Winter,0,0,44,high,full_price
+3399,Female,Montana,Winter,0,0,44,high,full_price
+3428,Female,Michigan,Winter,0,0,44,high,full_price
+3584,Female,Arizona,Summer,0,0,44,high,full_price
+3597,Female,"South Carolina",Spring,0,0,44,high,full_price
+3630,Female,Kansas,Summer,0,0,44,high,full_price
+3719,Female,Tennessee,Fall,0,0,44,high,full_price
+3738,Female,Kentucky,Winter,0,0,43,high,full_price
+3740,Female,Idaho,Fall,0,0,43,high,full_price
+3753,Female,Washington,Winter,0,0,43,high,full_price
+3767,Female,Texas,Fall,0,0,43,high,full_price
+1977,Male,Wyoming,Spring,0,0,43,high,full_price
+2026,Male,Delaware,Summer,0,0,43,high,full_price
+2036,Male,Oklahoma,Summer,0,0,43,high,full_price
+2085,Male,Vermont,Summer,0,0,43,high,full_price
+2153,Male,"New Jersey",Summer,0,0,43,high,full_price
+2181,Male,Connecticut,Summer,0,0,43,high,full_price
+2433,Male,Hawaii,Winter,0,0,43,high,full_price
+2506,Male,Illinois,Summer,0,0,43,high,full_price
+2567,Male,Missouri,Fall,0,0,43,high,full_price
+2602,Male,Mississippi,Winter,0,0,43,high,full_price
+2881,Female,Florida,Winter,0,0,43,high,full_price
+2905,Female,Iowa,Spring,0,0,43,high,full_price
+2926,Female,Illinois,Spring,0,0,43,high,full_price
+3071,Female,Alabama,Fall,0,0,43,high,full_price
+3085,Female,Idaho,Spring,0,0,43,high,full_price
+3128,Female,Louisiana,Winter,0,0,43,high,full_price
+3162,Female,Massachusetts,Winter,0,0,43,high,full_price
+3187,Female,Virginia,Winter,0,0,43,high,full_price
+3211,Female,Nevada,Summer,0,0,43,high,full_price
+3323,Female,Indiana,Winter,0,0,43,high,full_price
+3467,Female,Maryland,Summer,0,0,43,high,full_price
+3491,Female,Oregon,Spring,0,0,43,high,full_price
+3502,Female,Nebraska,Fall,0,0,43,high,full_price
+3510,Female,Ohio,Winter,0,0,43,high,full_price
+3530,Female,Montana,Winter,0,0,43,high,full_price
+3557,Female,Arizona,Fall,0,0,43,high,full_price
+3670,Female,Washington,Fall,0,0,43,high,full_price
+3678,Female,Michigan,Fall,0,0,43,high,full_price
+64,Male,Arizona,Winter,1,1,43,high,subscriber
+74,Male,Hawaii,Spring,1,1,43,high,subscriber
+80,Male,Iowa,Winter,1,1,43,high,subscriber
+97,Male,Delaware,Spring,1,1,43,high,subscriber
+110,Male,Alabama,Spring,1,1,43,high,subscriber
+231,Male,Utah,Fall,1,1,43,high,subscriber
+242,Male,Delaware,Winter,1,1,43,high,subscriber
+331,Male,"North Dakota",Winter,1,1,43,high,subscriber
+348,Male,Oregon,Fall,1,1,43,high,subscriber
+480,Male,Iowa,Winter,1,1,43,high,subscriber
+539,Male,Virginia,Spring,1,1,43,high,subscriber
+559,Male,Iowa,Fall,1,1,43,high,subscriber
+724,Male,Missouri,Fall,1,1,43,high,subscriber
+763,Male,"New Mexico",Fall,1,1,43,high,subscriber
+797,Male,Arizona,Fall,1,1,43,high,subscriber
+893,Male,"New Mexico",Summer,1,1,43,high,subscriber
+1084,Male,Washington,Summer,0,1,43,high,discount_only
+1144,Male,Nevada,Winter,0,1,43,high,discount_only
+1182,Male,"New York",Summer,0,1,43,high,discount_only
+1219,Male,Pennsylvania,Spring,0,1,43,high,discount_only
+1232,Male,Pennsylvania,Spring,0,1,43,high,discount_only
+1252,Male,Indiana,Spring,0,1,43,high,discount_only
+1308,Male,Missouri,Summer,0,1,43,high,discount_only
+1339,Male,Alabama,Winter,0,1,43,high,discount_only
+1413,Male,Michigan,Summer,0,1,43,high,discount_only
+1483,Male,Wisconsin,Spring,0,1,43,high,discount_only
+1543,Male,Hawaii,Winter,0,1,43,high,discount_only
+1549,Male,Maryland,Summer,0,1,43,high,discount_only
+1608,Male,Vermont,Fall,0,1,43,high,discount_only
+1686,Male,Minnesota,Winter,0,0,43,high,full_price
+1737,Male,Tennessee,Summer,0,0,43,high,full_price
+1790,Male,Arizona,Spring,0,0,43,high,full_price
+1900,Male,"New York",Winter,0,0,42,high,full_price
+1925,Male,Michigan,Fall,0,0,42,high,full_price
+1982,Male,Michigan,Summer,0,0,42,high,full_price
+2018,Male,Massachusetts,Winter,0,0,42,high,full_price
+2041,Male,"South Carolina",Spring,0,0,42,high,full_price
+2123,Male,Virginia,Fall,0,0,42,high,full_price
+2166,Male,Idaho,Summer,0,0,42,high,full_price
+2218,Male,Indiana,Fall,0,0,42,high,full_price
+2228,Male,Washington,Summer,0,0,42,high,full_price
+2256,Male,Michigan,Spring,0,0,42,high,full_price
+2264,Male,Indiana,Winter,0,0,42,high,full_price
+2330,Male,Nebraska,Spring,0,0,42,high,full_price
+2431,Male,"North Dakota",Summer,0,0,42,high,full_price
+2514,Male,Washington,Winter,0,0,42,high,full_price
+2629,Male,Wyoming,Summer,0,0,42,high,full_price
+2685,Female,Washington,Summer,0,0,42,high,full_price
+2760,Female,Washington,Summer,0,0,42,high,full_price
+2775,Female,Oklahoma,Fall,0,0,42,high,full_price
+2803,Female,Hawaii,Fall,0,0,42,high,full_price
+2845,Female,"New Mexico",Summer,0,0,42,high,full_price
+2852,Female,Nevada,Summer,0,0,42,high,full_price
+2869,Female,Colorado,Winter,0,0,42,high,full_price
+2930,Female,Maine,Winter,0,0,42,high,full_price
+2963,Female,California,Fall,0,0,42,high,full_price
+2988,Female,Louisiana,Winter,0,0,42,high,full_price
+2996,Female,Virginia,Summer,0,0,42,high,full_price
+3060,Female,Kentucky,Spring,0,0,42,high,full_price
+3104,Female,Illinois,Winter,0,0,42,high,full_price
+3192,Female,Mississippi,Winter,0,0,42,high,full_price
+3209,Female,Indiana,Winter,0,0,42,high,full_price
+3228,Female,Alaska,Fall,0,0,42,high,full_price
+3245,Female,Arkansas,Fall,0,0,42,high,full_price
+3268,Female,Idaho,Winter,0,0,42,high,full_price
+3370,Female,Maine,Winter,0,0,42,high,full_price
+3479,Female,Arizona,Fall,0,0,42,high,full_price
+3545,Female,Wisconsin,Fall,0,0,42,high,full_price
+3717,Female,Vermont,Fall,0,0,42,high,full_price
+85,Male,Arizona,Spring,1,1,42,high,subscriber
+133,Male,"New Mexico",Fall,1,1,42,high,subscriber
+139,Male,Georgia,Winter,1,1,42,high,subscriber
+153,Male,"South Carolina",Summer,1,1,42,high,subscriber
+173,Male,Nebraska,Summer,1,1,42,high,subscriber
+268,Male,Maryland,Spring,1,1,42,high,subscriber
+272,Male,Maryland,Summer,1,1,42,high,subscriber
+318,Male,"West Virginia",Fall,1,1,42,high,subscriber
+355,Male,Pennsylvania,Fall,1,1,42,high,subscriber
+364,Male,Florida,Winter,1,1,42,high,subscriber
+425,Male,Illinois,Winter,1,1,42,high,subscriber
+436,Male,Montana,Winter,1,1,42,high,subscriber
+495,Male,Indiana,Winter,1,1,42,high,subscriber
+532,Male,Vermont,Fall,1,1,42,high,subscriber
+593,Male,"North Dakota",Fall,1,1,42,high,subscriber
+685,Male,Alabama,Summer,1,1,42,high,subscriber
+720,Male,Mississippi,Summer,1,1,42,high,subscriber
+745,Male,Illinois,Spring,1,1,42,high,subscriber
+847,Male,Kentucky,Spring,1,1,42,high,subscriber
+864,Male,Vermont,Summer,1,1,42,high,subscriber
+901,Male,"West Virginia",Fall,1,1,42,high,subscriber
+957,Male,Mississippi,Spring,1,1,42,high,subscriber
+1057,Male,Idaho,Winter,0,1,42,high,discount_only
+1065,Male,Wyoming,Spring,0,1,42,high,discount_only
+1140,Male,Alabama,Spring,0,1,42,high,discount_only
+1173,Male,Oregon,Spring,0,1,42,high,discount_only
+1174,Male,"South Dakota",Winter,0,1,42,high,discount_only
+1193,Male,Florida,Summer,0,1,42,high,discount_only
+1238,Male,Michigan,Spring,0,1,42,high,discount_only
+1272,Male,Kentucky,Spring,0,1,42,high,discount_only
+1293,Male,Kentucky,Summer,0,1,42,high,discount_only
+1300,Male,Louisiana,Fall,0,1,42,high,discount_only
+1346,Male,Nebraska,Fall,0,1,42,high,discount_only
+1372,Male,Mississippi,Spring,0,1,42,high,discount_only
+1378,Male,Maryland,Spring,0,1,42,high,discount_only
+1391,Male,Arkansas,Summer,0,1,42,high,discount_only
+1429,Male,"North Dakota",Summer,0,1,42,high,discount_only
+1443,Male,Idaho,Spring,0,1,42,high,discount_only
+1462,Male,Oregon,Summer,0,1,42,high,discount_only
+1466,Male,Nebraska,Winter,0,1,42,high,discount_only
+1490,Male,Missouri,Summer,0,1,42,high,discount_only
+1652,Male,Texas,Winter,0,1,42,high,discount_only
+3757,Female,"South Carolina",Spring,0,0,42,high,full_price
+3783,Female,Alabama,Spring,0,0,42,high,full_price
+3819,Female,Oregon,Winter,0,0,42,high,full_price
+3843,Female,Colorado,Winter,0,0,42,high,full_price
+29,Male,"North Carolina",Fall,1,1,41,high,subscriber
+197,Male,Washington,Summer,1,1,41,high,subscriber
+198,Male,"South Carolina",Fall,1,1,41,high,subscriber
+215,Male,Hawaii,Summer,1,1,41,high,subscriber
+437,Male,Tennessee,Summer,1,1,41,high,subscriber
+438,Male,"New Mexico",Summer,1,1,41,high,subscriber
+526,Male,Iowa,Spring,1,1,41,high,subscriber
+549,Male,Nebraska,Winter,1,1,41,high,subscriber
+578,Male,Alabama,Fall,1,1,41,high,subscriber
+639,Male,Maryland,Summer,1,1,41,high,subscriber
+652,Male,Arkansas,Summer,1,1,41,high,subscriber
+665,Male,Colorado,Winter,1,1,41,high,subscriber
+678,Male,Washington,Summer,1,1,41,high,subscriber
+722,Male,California,Summer,1,1,41,high,subscriber
+785,Male,Alabama,Winter,1,1,41,high,subscriber
+1021,Male,Delaware,Fall,1,1,41,high,subscriber
+1034,Male,Montana,Spring,1,1,41,high,subscriber
+1159,Male,Nevada,Summer,0,1,41,high,discount_only
+1268,Male,Oregon,Spring,0,1,41,high,discount_only
+1310,Male,Hawaii,Summer,0,1,41,high,discount_only
+1371,Male,Montana,Summer,0,1,41,high,discount_only
+1381,Male,Massachusetts,Winter,0,1,41,high,discount_only
+1410,Male,Idaho,Spring,0,1,41,high,discount_only
+1436,Male,Oregon,Fall,0,1,41,high,discount_only
+1454,Male,Virginia,Winter,0,1,41,high,discount_only
+1657,Male,Indiana,Spring,0,1,41,high,discount_only
+1678,Male,Oregon,Summer,0,0,41,high,full_price
+1748,Male,"New Hampshire",Winter,0,0,41,high,full_price
+1749,Male,Montana,Winter,0,0,41,high,full_price
+1763,Male,Idaho,Summer,0,0,41,high,full_price
+1766,Male,"New Mexico",Spring,0,0,41,high,full_price
+1780,Male,Virginia,Winter,0,0,41,high,full_price
+1826,Male,"South Dakota",Winter,0,0,41,high,full_price
+3774,Female,Wisconsin,Summer,0,0,41,high,full_price
+3781,Female,Mississippi,Fall,0,0,41,high,full_price
+3807,Female,Missouri,Spring,0,0,41,high,full_price
+3897,Female,Iowa,Spring,0,0,41,high,full_price
+1947,Male,Louisiana,Summer,0,0,41,high,full_price
+2090,Male,Maryland,Spring,0,0,41,high,full_price
+2157,Male,Missouri,Winter,0,0,41,high,full_price
+2158,Male,Mississippi,Winter,0,0,41,high,full_price
+2240,Male,Alabama,Summer,0,0,41,high,full_price
+2282,Male,Kansas,Summer,0,0,41,high,full_price
+2398,Male,"West Virginia",Fall,0,0,41,high,full_price
+2516,Male,Kansas,Summer,0,0,41,high,full_price
+2672,Female,Alabama,Winter,0,0,41,high,full_price
+2742,Female,Maine,Fall,0,0,41,high,full_price
+2757,Female,Minnesota,Winter,0,0,41,high,full_price
+2761,Female,Alaska,Fall,0,0,41,high,full_price
+2787,Female,Colorado,Spring,0,0,41,high,full_price
+2841,Female,"West Virginia",Spring,0,0,41,high,full_price
+2844,Female,Ohio,Summer,0,0,41,high,full_price
+2895,Female,Kentucky,Spring,0,0,41,high,full_price
+2911,Female,Mississippi,Summer,0,0,41,high,full_price
+2935,Female,Idaho,Fall,0,0,41,high,full_price
+3050,Female,Utah,Summer,0,0,41,high,full_price
+3105,Female,Georgia,Summer,0,0,41,high,full_price
+3249,Female,Pennsylvania,Summer,0,0,41,high,full_price
+3277,Female,"South Dakota",Summer,0,0,41,high,full_price
+3282,Female,Oregon,Winter,0,0,41,high,full_price
+3325,Female,Missouri,Fall,0,0,41,high,full_price
+3331,Female,Missouri,Spring,0,0,41,high,full_price
+3375,Female,Nevada,Spring,0,0,41,high,full_price
+3437,Female,Nebraska,Winter,0,0,41,high,full_price
+3480,Female,"New York",Summer,0,0,41,high,full_price
+3482,Female,Ohio,Summer,0,0,41,high,full_price
+3495,Female,Washington,Winter,0,0,41,high,full_price
+3607,Female,Minnesota,Fall,0,0,41,high,full_price
+3675,Female,Washington,Winter,0,0,41,high,full_price
+3709,Female,"South Carolina",Fall,0,0,41,high,full_price
+3782,Female,Tennessee,Winter,0,0,40,high,full_price
+3818,Female,Missouri,Fall,0,0,40,high,full_price
+3845,Female,Montana,Fall,0,0,40,high,full_price
+3847,Female,Pennsylvania,Summer,0,0,40,high,full_price
+3881,Female,Massachusetts,Winter,0,0,40,high,full_price
+3887,Female,Iowa,Summer,0,0,40,high,full_price
+1915,Male,Alaska,Fall,0,0,40,high,full_price
+1921,Male,Connecticut,Spring,0,0,40,high,full_price
+1961,Male,Massachusetts,Summer,0,0,40,high,full_price
+2030,Male,Montana,Spring,0,0,40,high,full_price
+2079,Male,Hawaii,Spring,0,0,40,high,full_price
+2107,Male,Vermont,Fall,0,0,40,high,full_price
+2128,Male,"North Carolina",Spring,0,0,40,high,full_price
+2198,Male,Pennsylvania,Summer,0,0,40,high,full_price
+2200,Male,"North Carolina",Summer,0,0,40,high,full_price
+2295,Male,Maryland,Winter,0,0,40,high,full_price
+2350,Male,"New York",Fall,0,0,40,high,full_price
+2358,Male,Michigan,Fall,0,0,40,high,full_price
+2385,Male,Alabama,Winter,0,0,40,high,full_price
+2404,Male,Missouri,Fall,0,0,40,high,full_price
+2435,Male,Utah,Spring,0,0,40,high,full_price
+2552,Male,Minnesota,Winter,0,0,40,high,full_price
+2573,Male,Washington,Fall,0,0,40,high,full_price
+2580,Male,Minnesota,Summer,0,0,40,high,full_price
+2592,Male,"New Mexico",Spring,0,0,40,high,full_price
+2628,Male,Missouri,Fall,0,0,40,high,full_price
+2745,Female,Wyoming,Winter,0,0,40,high,full_price
+2816,Female,Idaho,Fall,0,0,40,high,full_price
+2833,Female,Maryland,Summer,0,0,40,high,full_price
+2872,Female,Idaho,Summer,0,0,40,high,full_price
+2910,Female,Louisiana,Winter,0,0,40,high,full_price
+2968,Female,Indiana,Summer,0,0,40,high,full_price
+3124,Female,Iowa,Fall,0,0,40,high,full_price
+3130,Female,Maryland,Summer,0,0,40,high,full_price
+3139,Female,Kentucky,Fall,0,0,40,high,full_price
+3301,Female,Oklahoma,Spring,0,0,40,high,full_price
+3380,Female,Tennessee,Summer,0,0,40,high,full_price
+3506,Female,Indiana,Winter,0,0,40,high,full_price
+3538,Female,Georgia,Spring,0,0,40,high,full_price
+3565,Female,Illinois,Summer,0,0,40,high,full_price
+3589,Female,Michigan,Spring,0,0,40,high,full_price
+3603,Female,Wyoming,Summer,0,0,40,high,full_price
+3614,Female,Minnesota,Fall,0,0,40,high,full_price
+24,Male,Oklahoma,Winter,1,1,40,high,subscriber
+42,Male,Alaska,Spring,1,1,40,high,subscriber
+157,Male,Missouri,Fall,1,1,40,high,subscriber
+185,Male,Hawaii,Spring,1,1,40,high,subscriber
+243,Male,"New York",Summer,1,1,40,high,subscriber
+292,Male,Delaware,Fall,1,1,40,high,subscriber
+342,Male,Utah,Summer,1,1,40,high,subscriber
+387,Male,Louisiana,Spring,1,1,40,high,subscriber
+416,Male,Connecticut,Winter,1,1,40,high,subscriber
+431,Male,Texas,Summer,1,1,40,high,subscriber
+490,Male,"South Dakota",Summer,1,1,40,high,subscriber
+529,Male,Maryland,Winter,1,1,40,high,subscriber
+563,Male,Missouri,Summer,1,1,40,high,subscriber
+590,Male,Minnesota,Fall,1,1,40,high,subscriber
+693,Male,"North Dakota",Spring,1,1,40,high,subscriber
+698,Male,"North Dakota",Summer,1,1,40,high,subscriber
+699,Male,Iowa,Winter,1,1,40,high,subscriber
+715,Male,"South Dakota",Fall,1,1,40,high,subscriber
+773,Male,Illinois,Fall,1,1,40,high,subscriber
+806,Male,Connecticut,Summer,1,1,40,high,subscriber
+984,Male,"New Mexico",Winter,1,1,40,high,subscriber
+992,Male,Wisconsin,Spring,1,1,40,high,subscriber
+1121,Male,Pennsylvania,Winter,0,1,40,high,discount_only
+1125,Male,Iowa,Spring,0,1,40,high,discount_only
+1150,Male,Georgia,Spring,0,1,40,high,discount_only
+1234,Male,Utah,Winter,0,1,40,high,discount_only
+1307,Male,Alaska,Winter,0,1,40,high,discount_only
+1329,Male,"Rhode Island",Winter,0,1,40,high,discount_only
+1389,Male,Arkansas,Spring,0,1,40,high,discount_only
+1396,Male,"West Virginia",Spring,0,1,40,high,discount_only
+1520,Male,Texas,Fall,0,1,40,high,discount_only
+1548,Male,"South Carolina",Summer,0,1,40,high,discount_only
+1551,Male,Arkansas,Summer,0,1,40,high,discount_only
+1586,Male,Alabama,Fall,0,1,40,high,discount_only
+1625,Male,Florida,Winter,0,1,40,high,discount_only
+1636,Male,"North Carolina",Summer,0,1,40,high,discount_only
+1721,Male,Massachusetts,Winter,0,0,40,high,full_price
+1783,Male,Utah,Fall,0,0,40,high,full_price
+1824,Male,Louisiana,Fall,0,0,40,high,full_price
+1939,Male,Kentucky,Spring,0,0,39,high,full_price
+1949,Male,Connecticut,Winter,0,0,39,high,full_price
+1990,Male,Maryland,Spring,0,0,39,high,full_price
+2025,Male,Arkansas,Fall,0,0,39,high,full_price
+2247,Male,Hawaii,Fall,0,0,39,high,full_price
+2536,Male,Vermont,Winter,0,0,39,high,full_price
+2545,Male,Delaware,Spring,0,0,39,high,full_price
+2659,Female,Ohio,Summer,0,0,39,high,full_price
+2703,Female,Texas,Fall,0,0,39,high,full_price
+2739,Female,Ohio,Summer,0,0,39,high,full_price
+2740,Female,Alaska,Winter,0,0,39,high,full_price
+2814,Female,Vermont,Summer,0,0,39,high,full_price
+2846,Female,"South Dakota",Summer,0,0,39,high,full_price
+2916,Female,Oregon,Fall,0,0,39,high,full_price
+3063,Female,California,Fall,0,0,39,high,full_price
+3098,Female,Delaware,Fall,0,0,39,high,full_price
+3177,Female,Arkansas,Spring,0,0,39,high,full_price
+3189,Female,Vermont,Winter,0,0,39,high,full_price
+3199,Female,Pennsylvania,Winter,0,0,39,high,full_price
+3210,Female,Arkansas,Fall,0,0,39,high,full_price
+3220,Female,Kansas,Summer,0,0,39,high,full_price
+3252,Female,Nevada,Winter,0,0,39,high,full_price
+3258,Female,Minnesota,Fall,0,0,39,high,full_price
+3265,Female,Maine,Winter,0,0,39,high,full_price
+3332,Female,California,Summer,0,0,39,high,full_price
+3384,Female,Delaware,Fall,0,0,39,high,full_price
+3390,Female,"North Carolina",Fall,0,0,39,high,full_price
+3402,Female,Nevada,Winter,0,0,39,high,full_price
+3488,Female,"West Virginia",Fall,0,0,39,high,full_price
+3504,Female,Nebraska,Spring,0,0,39,high,full_price
+3562,Female,"North Carolina",Spring,0,0,39,high,full_price
+3575,Female,"New York",Fall,0,0,39,high,full_price
+3640,Female,Illinois,Summer,0,0,39,high,full_price
+3642,Female,"New York",Fall,0,0,39,high,full_price
+3647,Female,Nevada,Spring,0,0,39,high,full_price
+3654,Female,Minnesota,Spring,0,0,39,high,full_price
+3698,Female,Pennsylvania,Winter,0,0,39,high,full_price
+51,Male,Maryland,Spring,1,1,39,high,subscriber
+160,Male,"New Hampshire",Fall,1,1,39,high,subscriber
+199,Male,Utah,Winter,1,1,39,high,subscriber
+237,Male,"North Dakota",Winter,1,1,39,high,subscriber
+245,Male,Oregon,Spring,1,1,39,high,subscriber
+341,Male,"New Jersey",Summer,1,1,39,high,subscriber
+375,Male,Ohio,Spring,1,1,39,high,subscriber
+378,Male,Maine,Spring,1,1,39,high,subscriber
+435,Male,Oklahoma,Spring,1,1,39,high,subscriber
+453,Male,Missouri,Summer,1,1,39,high,subscriber
+661,Male,Montana,Fall,1,1,39,high,subscriber
+662,Male,Iowa,Fall,1,1,39,high,subscriber
+663,Male,Illinois,Fall,1,1,39,high,subscriber
+714,Male,Oregon,Summer,1,1,39,high,subscriber
+735,Male,"New Jersey",Winter,1,1,39,high,subscriber
+759,Male,Massachusetts,Summer,1,1,39,high,subscriber
+945,Male,Indiana,Spring,1,1,39,high,subscriber
+981,Male,Maryland,Spring,1,1,39,high,subscriber
+1022,Male,Massachusetts,Winter,1,1,39,high,subscriber
+1027,Male,Virginia,Winter,1,1,39,high,subscriber
+1040,Male,Michigan,Fall,1,1,39,high,subscriber
+1052,Male,Ohio,Fall,1,1,39,high,subscriber
+1102,Male,Delaware,Fall,0,1,39,high,discount_only
+1117,Male,Hawaii,Winter,0,1,39,high,discount_only
+1177,Male,Oregon,Winter,0,1,39,high,discount_only
+1230,Male,Kansas,Winter,0,1,39,high,discount_only
+1281,Male,Georgia,Winter,0,1,39,high,discount_only
+1362,Male,Alabama,Fall,0,1,39,high,discount_only
+1395,Male,Iowa,Fall,0,1,39,high,discount_only
+1406,Male,"New Hampshire",Winter,0,1,39,high,discount_only
+1426,Male,Wyoming,Winter,0,1,39,high,discount_only
+1506,Male,"North Dakota",Summer,0,1,39,high,discount_only
+1521,Male,Iowa,Summer,0,1,39,high,discount_only
+1583,Male,Hawaii,Spring,0,1,39,high,discount_only
+1619,Male,Michigan,Summer,0,1,39,high,discount_only
+1724,Male,"New York",Spring,0,0,39,high,full_price
+1761,Male,Minnesota,Spring,0,0,39,high,full_price
+1805,Male,Louisiana,Winter,0,0,39,high,full_price
+1835,Male,Indiana,Summer,0,0,39,high,full_price
+1846,Male,Delaware,Winter,0,0,39,high,full_price
+1864,Male,Connecticut,Spring,0,0,39,high,full_price
+1884,Male,Georgia,Spring,0,0,39,high,full_price
+3849,Female,"New Hampshire",Winter,0,0,39,high,full_price
+3886,Female,"New Mexico",Winter,0,0,39,high,full_price
+35,Male,"North Dakota",Spring,1,1,38,high,subscriber
+49,Male,Nevada,Summer,1,1,38,high,subscriber
+138,Male,Colorado,Spring,1,1,38,high,subscriber
+326,Male,Vermont,Winter,1,1,38,high,subscriber
+388,Male,Georgia,Summer,1,1,38,high,subscriber
+393,Male,Idaho,Spring,1,1,38,high,subscriber
+576,Male,Nebraska,Fall,1,1,38,high,subscriber
+584,Male,California,Spring,1,1,38,high,subscriber
+617,Male,Pennsylvania,Spring,1,1,38,high,subscriber
+677,Male,Connecticut,Winter,1,1,38,high,subscriber
+695,Male,Kentucky,Fall,1,1,38,high,subscriber
+780,Male,Utah,Spring,1,1,38,high,subscriber
+781,Male,"New York",Spring,1,1,38,high,subscriber
+784,Male,Louisiana,Winter,1,1,38,high,subscriber
+798,Male,Maryland,Fall,1,1,38,high,subscriber
+809,Male,Wisconsin,Fall,1,1,38,high,subscriber
+897,Male,Arkansas,Spring,1,1,38,high,subscriber
+942,Male,Illinois,Winter,1,1,38,high,subscriber
+943,Male,Arizona,Winter,1,1,38,high,subscriber
+1124,Male,Massachusetts,Fall,0,1,38,high,discount_only
+1206,Male,California,Spring,0,1,38,high,discount_only
+1256,Male,Indiana,Fall,0,1,38,high,discount_only
+1285,Male,Arkansas,Spring,0,1,38,high,discount_only
+1311,Male,"South Carolina",Winter,0,1,38,high,discount_only
+1380,Male,Minnesota,Fall,0,1,38,high,discount_only
+1392,Male,Mississippi,Winter,0,1,38,high,discount_only
+1409,Male,Maine,Winter,0,1,38,high,discount_only
+1622,Male,Ohio,Summer,0,1,38,high,discount_only
+1751,Male,Missouri,Fall,0,0,38,high,full_price
+1792,Male,Montana,Winter,0,0,38,high,full_price
+3750,Female,Alaska,Winter,0,0,38,high,full_price
+3764,Female,Oklahoma,Winter,0,0,38,high,full_price
+3837,Female,Alaska,Spring,0,0,38,high,full_price
+1980,Male,Tennessee,Spring,0,0,38,high,full_price
+2031,Male,"New Mexico",Summer,0,0,38,high,full_price
+2086,Male,"New York",Fall,0,0,38,high,full_price
+2106,Male,"South Carolina",Spring,0,0,38,high,full_price
+2121,Male,Missouri,Fall,0,0,38,high,full_price
+2225,Male,Nebraska,Winter,0,0,38,high,full_price
+2275,Male,"New York",Spring,0,0,38,high,full_price
+2286,Male,Michigan,Summer,0,0,38,high,full_price
+2301,Male,Pennsylvania,Summer,0,0,38,high,full_price
+2303,Male,Montana,Summer,0,0,38,high,full_price
+2327,Male,Oklahoma,Winter,0,0,38,high,full_price
+2359,Male,Texas,Spring,0,0,38,high,full_price
+2364,Male,Pennsylvania,Winter,0,0,38,high,full_price
+2371,Male,Alaska,Spring,0,0,38,high,full_price
+2394,Male,Louisiana,Winter,0,0,38,high,full_price
+2437,Male,Connecticut,Fall,0,0,38,high,full_price
+2449,Male,Tennessee,Fall,0,0,38,high,full_price
+2499,Male,Massachusetts,Fall,0,0,38,high,full_price
+2589,Male,Delaware,Summer,0,0,38,high,full_price
+2608,Male,Oklahoma,Spring,0,0,38,high,full_price
+2624,Male,Massachusetts,Fall,0,0,38,high,full_price
+2676,Female,Virginia,Winter,0,0,38,high,full_price
+2949,Female,Vermont,Winter,0,0,38,high,full_price
+2967,Female,Oklahoma,Fall,0,0,38,high,full_price
+3015,Female,Utah,Spring,0,0,38,high,full_price
+3166,Female,Hawaii,Spring,0,0,38,high,full_price
+3203,Female,Wisconsin,Fall,0,0,38,high,full_price
+3227,Female,Minnesota,Spring,0,0,38,high,full_price
+3231,Female,Kansas,Summer,0,0,38,high,full_price
+3288,Female,"West Virginia",Spring,0,0,38,high,full_price
+3391,Female,Oregon,Summer,0,0,38,high,full_price
+3411,Female,Ohio,Summer,0,0,38,high,full_price
+3478,Female,Kentucky,Spring,0,0,38,high,full_price
+3501,Female,Oregon,Fall,0,0,38,high,full_price
+3517,Female,"South Carolina",Summer,0,0,38,high,full_price
+3590,Female,"New Hampshire",Spring,0,0,38,high,full_price
+3592,Female,"South Dakota",Winter,0,0,38,high,full_price
+1904,Male,"North Carolina",Summer,0,0,37,high,full_price
+1956,Male,Maine,Winter,0,0,37,high,full_price
+2072,Male,"South Carolina",Fall,0,0,37,high,full_price
+2171,Male,"South Carolina",Fall,0,0,37,high,full_price
+2268,Male,Kentucky,Spring,0,0,37,high,full_price
+2341,Male,Delaware,Summer,0,0,37,high,full_price
+2379,Male,"New Hampshire",Summer,0,0,37,high,full_price
+2467,Male,"South Dakota",Summer,0,0,37,high,full_price
+2486,Male,Louisiana,Spring,0,0,37,high,full_price
+2497,Male,Illinois,Summer,0,0,37,high,full_price
+2578,Male,Minnesota,Fall,0,0,37,high,full_price
+2644,Male,Maryland,Spring,0,0,37,high,full_price
+2665,Female,Illinois,Winter,0,0,37,high,full_price
+2731,Female,Wisconsin,Winter,0,0,37,high,full_price
+2799,Female,"Rhode Island",Winter,0,0,37,high,full_price
+2822,Female,Georgia,Summer,0,0,37,high,full_price
+2925,Female,"Rhode Island",Winter,0,0,37,high,full_price
+2943,Female,Hawaii,Summer,0,0,37,high,full_price
+2944,Female,Virginia,Spring,0,0,37,high,full_price
+2982,Female,Delaware,Winter,0,0,37,high,full_price
+3141,Female,Alaska,Summer,0,0,37,high,full_price
+3161,Female,Nebraska,Fall,0,0,37,high,full_price
+3167,Female,Georgia,Winter,0,0,37,high,full_price
+3239,Female,Wyoming,Fall,0,0,37,high,full_price
+3241,Female,"West Virginia",Fall,0,0,37,high,full_price
+3247,Female,Michigan,Summer,0,0,37,high,full_price
+3358,Female,Arkansas,Winter,0,0,37,high,full_price
+3531,Female,Oklahoma,Spring,0,0,37,high,full_price
+3547,Female,Kansas,Summer,0,0,37,high,full_price
+13,Male,Delaware,Winter,1,1,37,high,subscriber
+33,Male,Kansas,Summer,1,1,37,high,subscriber
+98,Male,Virginia,Winter,1,1,37,high,subscriber
+175,Male,Vermont,Winter,1,1,37,high,subscriber
+273,Male,Oregon,Summer,1,1,37,high,subscriber
+280,Male,Arkansas,Summer,1,1,37,high,subscriber
+325,Male,Wyoming,Summer,1,1,37,high,subscriber
+367,Male,Nebraska,Spring,1,1,37,high,subscriber
+468,Male,Nebraska,Spring,1,1,37,high,subscriber
+487,Male,"New Mexico",Fall,1,1,37,high,subscriber
+523,Male,Minnesota,Spring,1,1,37,high,subscriber
+550,Male,Arizona,Fall,1,1,37,high,subscriber
+556,Male,Maine,Fall,1,1,37,high,subscriber
+572,Male,Kentucky,Spring,1,1,37,high,subscriber
+645,Male,Louisiana,Summer,1,1,37,high,subscriber
+671,Male,Louisiana,Spring,1,1,37,high,subscriber
+680,Male,Michigan,Fall,1,1,37,high,subscriber
+692,Male,Massachusetts,Summer,1,1,37,high,subscriber
+716,Male,Delaware,Spring,1,1,37,high,subscriber
+728,Male,Arkansas,Winter,1,1,37,high,subscriber
+778,Male,Wyoming,Spring,1,1,37,high,subscriber
+786,Male,Louisiana,Spring,1,1,37,high,subscriber
+879,Male,Tennessee,Summer,1,1,37,high,subscriber
+883,Male,Virginia,Fall,1,1,37,high,subscriber
+921,Male,Arkansas,Summer,1,1,37,high,subscriber
+925,Male,Kansas,Winter,1,1,37,high,subscriber
+962,Male,Pennsylvania,Fall,1,1,37,high,subscriber
+970,Male,California,Fall,1,1,37,high,subscriber
+983,Male,Texas,Summer,1,1,37,high,subscriber
+1011,Male,"South Dakota",Spring,1,1,37,high,subscriber
+1031,Male,Kentucky,Winter,1,1,37,high,subscriber
+1116,Male,"New York",Fall,0,1,37,high,discount_only
+1137,Male,Illinois,Summer,0,1,37,high,discount_only
+1162,Male,Oklahoma,Fall,0,1,37,high,discount_only
+1169,Male,Mississippi,Summer,0,1,37,high,discount_only
+1188,Male,Iowa,Fall,0,1,37,high,discount_only
+1275,Male,Missouri,Spring,0,1,37,high,discount_only
+1277,Male,Wyoming,Spring,0,1,37,high,discount_only
+1303,Male,Idaho,Fall,0,1,37,high,discount_only
+1328,Male,Florida,Winter,0,1,37,high,discount_only
+1353,Male,Indiana,Spring,0,1,37,high,discount_only
+1489,Male,Hawaii,Winter,0,1,37,high,discount_only
+1623,Male,Missouri,Winter,0,1,37,high,discount_only
+1661,Male,Louisiana,Winter,0,1,37,high,discount_only
+1683,Male,"New York",Fall,0,0,37,high,full_price
+1684,Male,Arkansas,Spring,0,0,37,high,full_price
+1714,Male,Missouri,Winter,0,0,37,high,full_price
+1739,Male,Tennessee,Spring,0,0,37,high,full_price
+1808,Male,Vermont,Summer,0,0,37,high,full_price
+3727,Female,Idaho,Fall,0,0,36,high,full_price
+3744,Female,Idaho,Fall,0,0,36,high,full_price
+3761,Female,Connecticut,Fall,0,0,36,high,full_price
+3802,Female,Kentucky,Spring,0,0,36,high,full_price
+3808,Female,Michigan,Spring,0,0,36,high,full_price
+3850,Female,Florida,Winter,0,0,36,high,full_price
+3856,Female,Illinois,Summer,0,0,36,high,full_price
+18,Male,Mississippi,Winter,1,1,36,high,subscriber
+48,Male,Montana,Winter,1,1,36,high,subscriber
+78,Male,Delaware,Summer,1,1,36,high,subscriber
+82,Male,Virginia,Summer,1,1,36,high,subscriber
+238,Male,Iowa,Summer,1,1,36,high,subscriber
+278,Male,Georgia,Winter,1,1,36,high,subscriber
+328,Male,Iowa,Summer,1,1,36,high,subscriber
+359,Male,Minnesota,Summer,1,1,36,high,subscriber
+409,Male,Alabama,Spring,1,1,36,high,subscriber
+472,Male,Missouri,Winter,1,1,36,high,subscriber
+486,Male,Tennessee,Spring,1,1,36,high,subscriber
+569,Male,Utah,Summer,1,1,36,high,subscriber
+597,Male,Montana,Summer,1,1,36,high,subscriber
+675,Male,Washington,Winter,1,1,36,high,subscriber
+713,Male,"New Hampshire",Summer,1,1,36,high,subscriber
+725,Male,"New Hampshire",Fall,1,1,36,high,subscriber
+744,Male,"North Carolina",Fall,1,1,36,high,subscriber
+812,Male,Illinois,Winter,1,1,36,high,subscriber
+827,Male,Massachusetts,Winter,1,1,36,high,subscriber
+910,Male,Louisiana,Fall,1,1,36,high,subscriber
+954,Male,Utah,Spring,1,1,36,high,subscriber
+987,Male,Connecticut,Spring,1,1,36,high,subscriber
+1015,Male,Ohio,Summer,1,1,36,high,subscriber
+1120,Male,Louisiana,Spring,0,1,36,high,discount_only
+1221,Male,Kentucky,Winter,0,1,36,high,discount_only
+1577,Male,Michigan,Spring,0,1,36,high,discount_only
+1646,Male,Ohio,Summer,0,1,36,high,discount_only
+1701,Male,"West Virginia",Fall,0,0,36,high,full_price
+1733,Male,"Rhode Island",Winter,0,0,36,high,full_price
+1750,Male,Wyoming,Fall,0,0,36,high,full_price
+1908,Male,"New Mexico",Fall,0,0,36,high,full_price
+2087,Male,"North Dakota",Summer,0,0,36,high,full_price
+2101,Male,Michigan,Spring,0,0,36,high,full_price
+2111,Male,Montana,Spring,0,0,36,high,full_price
+2120,Male,Nebraska,Spring,0,0,36,high,full_price
+2139,Male,Mississippi,Fall,0,0,36,high,full_price
+2141,Male,"New Mexico",Fall,0,0,36,high,full_price
+2174,Male,Delaware,Summer,0,0,36,high,full_price
+2314,Male,Georgia,Summer,0,0,36,high,full_price
+2324,Male,Maryland,Winter,0,0,36,high,full_price
+2381,Male,Pennsylvania,Fall,0,0,36,high,full_price
+2393,Male,Missouri,Spring,0,0,36,high,full_price
+2476,Male,California,Summer,0,0,36,high,full_price
+2517,Male,Utah,Spring,0,0,36,high,full_price
+2615,Male,"North Dakota",Spring,0,0,36,high,full_price
+2698,Female,Delaware,Winter,0,0,36,high,full_price
+2701,Female,California,Winter,0,0,36,high,full_price
+2851,Female,Nebraska,Spring,0,0,36,high,full_price
+2919,Female,"New York",Fall,0,0,36,high,full_price
+2985,Female,Texas,Spring,0,0,36,high,full_price
+3039,Female,Georgia,Summer,0,0,36,high,full_price
+3164,Female,Nebraska,Summer,0,0,36,high,full_price
+3196,Female,Missouri,Spring,0,0,36,high,full_price
+3224,Female,Montana,Spring,0,0,36,high,full_price
+3256,Female,"New Jersey",Fall,0,0,36,high,full_price
+3305,Female,Mississippi,Fall,0,0,36,high,full_price
+3387,Female,Michigan,Fall,0,0,36,high,full_price
+3400,Female,Montana,Winter,0,0,36,high,full_price
+3469,Female,Ohio,Winter,0,0,36,high,full_price
+3606,Female,Alabama,Fall,0,0,36,high,full_price
+3637,Female,California,Summer,0,0,36,high,full_price
+3702,Female,"New Mexico",Spring,0,0,36,high,full_price
+3703,Female,"South Carolina",Spring,0,0,36,high,full_price
+3705,Female,Missouri,Winter,0,0,36,high,full_price
+54,Male,Mississippi,Winter,1,1,35,high,subscriber
+55,Male,"New Mexico",Summer,1,1,35,high,subscriber
+89,Male,Wyoming,Fall,1,1,35,high,subscriber
+103,Male,Oklahoma,Winter,1,1,35,high,subscriber
+205,Male,Arizona,Fall,1,1,35,high,subscriber
+354,Male,Missouri,Fall,1,1,35,high,subscriber
+449,Male,Missouri,Summer,1,1,35,high,subscriber
+450,Male,"New York",Summer,1,1,35,high,subscriber
+501,Male,Washington,Fall,1,1,35,high,subscriber
+533,Male,Texas,Winter,1,1,35,high,subscriber
+543,Male,Illinois,Spring,1,1,35,high,subscriber
+649,Male,Michigan,Winter,1,1,35,high,subscriber
+669,Male,Hawaii,Fall,1,1,35,high,subscriber
+690,Male,Pennsylvania,Summer,1,1,35,high,subscriber
+792,Male,"North Carolina",Summer,1,1,35,high,subscriber
+854,Male,Delaware,Winter,1,1,35,high,subscriber
+862,Male,Virginia,Spring,1,1,35,high,subscriber
+1064,Male,Alabama,Summer,0,1,35,high,discount_only
+1129,Male,"New York",Winter,0,1,35,high,discount_only
+1220,Male,Vermont,Winter,0,1,35,high,discount_only
+1237,Male,"New Mexico",Summer,0,1,35,high,discount_only
+1427,Male,Michigan,Summer,0,1,35,high,discount_only
+1452,Male,Utah,Fall,0,1,35,high,discount_only
+1524,Male,Georgia,Summer,0,1,35,high,discount_only
+1542,Male,Illinois,Winter,0,1,35,high,discount_only
+1665,Male,Minnesota,Spring,0,1,35,high,discount_only
+1837,Male,"South Carolina",Fall,0,0,35,high,full_price
+1850,Male,"New Mexico",Winter,0,0,35,high,full_price
+1886,Male,Nevada,Winter,0,0,35,high,full_price
+1918,Male,Hawaii,Winter,0,0,35,high,full_price
+2039,Male,Arkansas,Spring,0,0,35,high,full_price
+2043,Male,Alabama,Spring,0,0,35,high,full_price
+2049,Male,Michigan,Winter,0,0,35,high,full_price
+2108,Male,Delaware,Winter,0,0,35,high,full_price
+2135,Male,Virginia,Winter,0,0,35,high,full_price
+2199,Male,"New York",Summer,0,0,35,high,full_price
+2211,Male,Virginia,Summer,0,0,35,high,full_price
+2280,Male,"West Virginia",Spring,0,0,35,high,full_price
+2287,Male,"South Dakota",Spring,0,0,35,high,full_price
+2412,Male,Virginia,Summer,0,0,35,high,full_price
+2482,Male,"New Jersey",Fall,0,0,35,high,full_price
+2591,Male,California,Summer,0,0,35,high,full_price
+2597,Male,Louisiana,Spring,0,0,35,high,full_price
+2639,Male,Hawaii,Spring,0,0,35,high,full_price
+2705,Female,Tennessee,Spring,0,0,35,high,full_price
+2738,Female,"North Carolina",Spring,0,0,35,high,full_price
+2764,Female,"West Virginia",Fall,0,0,35,high,full_price
+2858,Female,Utah,Spring,0,0,35,high,full_price
+3089,Female,Arkansas,Spring,0,0,35,high,full_price
+3175,Female,Oklahoma,Winter,0,0,35,high,full_price
+3194,Female,Virginia,Winter,0,0,35,high,full_price
+3340,Female,Nebraska,Fall,0,0,35,high,full_price
+3342,Female,Connecticut,Summer,0,0,35,high,full_price
+3419,Female,"South Carolina",Summer,0,0,35,high,full_price
+3421,Female,Kentucky,Winter,0,0,35,high,full_price
+3450,Female,Kansas,Spring,0,0,35,high,full_price
+3483,Female,Hawaii,Winter,0,0,35,high,full_price
+3494,Female,"New Mexico",Winter,0,0,35,high,full_price
+3522,Female,Maryland,Winter,0,0,35,high,full_price
+3566,Female,Pennsylvania,Spring,0,0,35,high,full_price
+3629,Female,Georgia,Summer,0,0,35,high,full_price
+3715,Female,"New York",Winter,0,0,35,high,full_price
+3773,Female,"New Hampshire",Fall,0,0,35,high,full_price
+1901,Male,Iowa,Summer,0,0,34,high,full_price
+2160,Male,Louisiana,Fall,0,0,34,high,full_price
+2222,Male,Kansas,Fall,0,0,34,high,full_price
+2284,Male,Ohio,Winter,0,0,34,high,full_price
+2426,Male,"North Dakota",Summer,0,0,34,high,full_price
+2429,Male,Idaho,Spring,0,0,34,high,full_price
+2438,Male,Wyoming,Winter,0,0,34,high,full_price
+2493,Male,"South Dakota",Summer,0,0,34,high,full_price
+2496,Male,Nebraska,Spring,0,0,34,high,full_price
+2549,Male,Texas,Winter,0,0,34,high,full_price
+2636,Male,Colorado,Spring,0,0,34,high,full_price
+2679,Female,Montana,Spring,0,0,34,high,full_price
+2695,Female,Louisiana,Spring,0,0,34,high,full_price
+2699,Female,Virginia,Summer,0,0,34,high,full_price
+2704,Female,Tennessee,Winter,0,0,34,high,full_price
+2741,Female,Pennsylvania,Summer,0,0,34,high,full_price
+2878,Female,"New Jersey",Summer,0,0,34,high,full_price
+2912,Female,Ohio,Fall,0,0,34,high,full_price
+2940,Female,Kentucky,Winter,0,0,34,high,full_price
+2975,Female,Tennessee,Summer,0,0,34,high,full_price
+3055,Female,"New Hampshire",Summer,0,0,34,high,full_price
+3075,Female,Massachusetts,Winter,0,0,34,high,full_price
+3123,Female,Georgia,Fall,0,0,34,high,full_price
+3131,Female,Vermont,Summer,0,0,34,high,full_price
+3156,Female,Montana,Fall,0,0,34,high,full_price
+3202,Female,Vermont,Fall,0,0,34,high,full_price
+3273,Female,Texas,Winter,0,0,34,high,full_price
+3274,Female,Nevada,Summer,0,0,34,high,full_price
+3405,Female,"South Carolina",Fall,0,0,34,high,full_price
+3430,Female,Alaska,Winter,0,0,34,high,full_price
+3463,Female,Michigan,Spring,0,0,34,high,full_price
+3518,Female,Tennessee,Winter,0,0,34,high,full_price
+3769,Female,Vermont,Winter,0,0,34,high,full_price
+3771,Female,Montana,Summer,0,0,34,high,full_price
+3821,Female,"New Hampshire",Winter,0,0,34,high,full_price
+3822,Female,Oregon,Summer,0,0,34,high,full_price
+15,Male,"New York",Winter,1,1,34,high,subscriber
+50,Male,"New Jersey",Spring,1,1,34,high,subscriber
+72,Male,Virginia,Summer,1,1,34,high,subscriber
+84,Male,Texas,Summer,1,1,34,high,subscriber
+161,Male,Texas,Summer,1,1,34,high,subscriber
+186,Male,Wisconsin,Summer,1,1,34,high,subscriber
+196,Male,"New York",Fall,1,1,34,high,subscriber
+224,Male,Wyoming,Spring,1,1,34,high,subscriber
+252,Male,Wyoming,Winter,1,1,34,high,subscriber
+289,Male,"North Carolina",Winter,1,1,34,high,subscriber
+330,Male,Nevada,Summer,1,1,34,high,subscriber
+441,Male,Oklahoma,Winter,1,1,34,high,subscriber
+555,Male,Minnesota,Summer,1,1,34,high,subscriber
+772,Male,Hawaii,Fall,1,1,34,high,subscriber
+796,Male,"New York",Summer,1,1,34,high,subscriber
+819,Male,Idaho,Winter,1,1,34,high,subscriber
+885,Male,Hawaii,Winter,1,1,34,high,subscriber
+902,Male,Missouri,Summer,1,1,34,high,subscriber
+908,Male,Missouri,Winter,1,1,34,high,subscriber
+952,Male,Alaska,Summer,1,1,34,high,subscriber
+978,Male,Washington,Spring,1,1,34,high,subscriber
+980,Male,"New Hampshire",Fall,1,1,34,high,subscriber
+1016,Male,"North Carolina",Summer,1,1,34,high,subscriber
+1073,Male,Idaho,Fall,0,1,34,high,discount_only
+1181,Male,Oregon,Spring,0,1,34,high,discount_only
+1242,Male,Hawaii,Winter,0,1,34,high,discount_only
+1259,Male,Ohio,Spring,0,1,34,high,discount_only
+1289,Male,"South Dakota",Winter,0,1,34,high,discount_only
+1344,Male,Florida,Spring,0,1,34,high,discount_only
+1357,Male,Indiana,Spring,0,1,34,high,discount_only
+1393,Male,Arkansas,Spring,0,1,34,high,discount_only
+1425,Male,Connecticut,Fall,0,1,34,high,discount_only
+1459,Male,Missouri,Spring,0,1,34,high,discount_only
+1516,Male,Indiana,Fall,0,1,34,high,discount_only
+1558,Male,"South Dakota",Fall,0,1,34,high,discount_only
+1598,Male,Mississippi,Winter,0,1,34,high,discount_only
+1677,Male,"West Virginia",Winter,0,1,34,high,discount_only
+1700,Male,"North Dakota",Spring,0,0,34,high,full_price
+1752,Male,Ohio,Winter,0,0,34,high,full_price
+1765,Male,Delaware,Summer,0,0,34,high,full_price
+1771,Male,Michigan,Fall,0,0,34,high,full_price
+1797,Male,"South Carolina",Spring,0,0,34,high,full_price
+1849,Male,Maine,Winter,0,0,34,high,full_price
+3735,Female,California,Spring,0,0,33,mid,full_price
+3758,Female,California,Fall,0,0,33,mid,full_price
+3831,Female,Pennsylvania,Summer,0,0,33,mid,full_price
+3838,Female,"New Mexico",Spring,0,0,33,mid,full_price
+3867,Female,Alaska,Winter,0,0,33,mid,full_price
+3875,Female,Nevada,Summer,0,0,33,mid,full_price
+3891,Female,Nebraska,Winter,0,0,33,mid,full_price
+3900,Female,California,Spring,0,0,33,mid,full_price
+100,Male,Missouri,Summer,1,1,33,mid,subscriber
+143,Male,Nebraska,Fall,1,1,33,mid,subscriber
+203,Male,Nebraska,Spring,1,1,33,mid,subscriber
+249,Male,Pennsylvania,Winter,1,1,33,mid,subscriber
+253,Male,Delaware,Summer,1,1,33,mid,subscriber
+294,Male,Connecticut,Spring,1,1,33,mid,subscriber
+432,Male,"New Hampshire",Winter,1,1,33,mid,subscriber
+457,Male,"North Carolina",Fall,1,1,33,mid,subscriber
+508,Male,Maine,Spring,1,1,33,mid,subscriber
+541,Male,"South Carolina",Spring,1,1,33,mid,subscriber
+613,Male,"New Hampshire",Fall,1,1,33,mid,subscriber
+631,Male,Mississippi,Fall,1,1,33,mid,subscriber
+650,Male,Delaware,Spring,1,1,33,mid,subscriber
+687,Male,Indiana,Fall,1,1,33,mid,subscriber
+726,Male,Texas,Winter,1,1,33,mid,subscriber
+828,Male,Colorado,Fall,1,1,33,mid,subscriber
+838,Male,Illinois,Spring,1,1,33,mid,subscriber
+849,Male,Delaware,Fall,1,1,33,mid,subscriber
+859,Male,Oklahoma,Fall,1,1,33,mid,subscriber
+870,Male,"New Hampshire",Spring,1,1,33,mid,subscriber
+888,Male,Minnesota,Winter,1,1,33,mid,subscriber
+896,Male,Mississippi,Spring,1,1,33,mid,subscriber
+916,Male,"Rhode Island",Winter,1,1,33,mid,subscriber
+934,Male,Colorado,Spring,1,1,33,mid,subscriber
+973,Male,Colorado,Winter,1,1,33,mid,subscriber
+979,Male,Colorado,Summer,1,1,33,mid,subscriber
+1020,Male,Kentucky,Winter,1,1,33,mid,subscriber
+1030,Male,Ohio,Spring,1,1,33,mid,subscriber
+1070,Male,Maryland,Fall,0,1,33,mid,discount_only
+1074,Male,California,Spring,0,1,33,mid,discount_only
+1090,Male,Arizona,Spring,0,1,33,mid,discount_only
+1171,Male,Illinois,Spring,0,1,33,mid,discount_only
+1196,Male,Texas,Winter,0,1,33,mid,discount_only
+1398,Male,Massachusetts,Summer,0,1,33,mid,discount_only
+1461,Male,Pennsylvania,Fall,0,1,33,mid,discount_only
+1528,Male,Wisconsin,Fall,0,1,33,mid,discount_only
+1588,Male,Alabama,Summer,0,1,33,mid,discount_only
+1602,Male,Indiana,Spring,0,1,33,mid,discount_only
+1634,Male,"North Dakota",Spring,0,1,33,mid,discount_only
+1693,Male,Utah,Winter,0,0,33,mid,full_price
+1804,Male,"New Hampshire",Summer,0,0,33,mid,full_price
+1812,Male,Wisconsin,Summer,0,0,33,mid,full_price
+1858,Male,Colorado,Summer,0,0,33,mid,full_price
+1919,Male,Idaho,Summer,0,0,33,mid,full_price
+2034,Male,Illinois,Summer,0,0,33,mid,full_price
+2131,Male,Arizona,Summer,0,0,33,mid,full_price
+2140,Male,"New York",Winter,0,0,33,mid,full_price
+2155,Male,Wyoming,Spring,0,0,33,mid,full_price
+2168,Male,Ohio,Winter,0,0,33,mid,full_price
+2191,Male,Alaska,Spring,0,0,33,mid,full_price
+2231,Male,Colorado,Spring,0,0,33,mid,full_price
+2257,Male,California,Fall,0,0,33,mid,full_price
+2455,Male,Alaska,Winter,0,0,33,mid,full_price
+2528,Male,Illinois,Fall,0,0,33,mid,full_price
+2539,Male,"New Jersey",Summer,0,0,33,mid,full_price
+2640,Male,"New Hampshire",Winter,0,0,33,mid,full_price
+2687,Female,Georgia,Winter,0,0,33,mid,full_price
+2782,Female,Mississippi,Spring,0,0,33,mid,full_price
+2823,Female,"New Jersey",Fall,0,0,33,mid,full_price
+2829,Female,Tennessee,Fall,0,0,33,mid,full_price
+2856,Female,Mississippi,Winter,0,0,33,mid,full_price
+2868,Female,Colorado,Summer,0,0,33,mid,full_price
+3078,Female,Illinois,Spring,0,0,33,mid,full_price
+3214,Female,Texas,Winter,0,0,33,high,full_price
+3267,Female,Alabama,Winter,0,0,33,high,full_price
+3439,Female,Kentucky,Fall,0,0,33,high,full_price
+3508,Female,Colorado,Spring,0,0,33,high,full_price
+3521,Female,Georgia,Spring,0,0,33,high,full_price
+3529,Female,Maine,Summer,0,0,33,high,full_price
+3588,Female,Virginia,Summer,0,0,33,high,full_price
+3617,Female,Wisconsin,Winter,0,0,33,high,full_price
+3650,Female,Minnesota,Fall,0,0,33,high,full_price
+3682,Female,Connecticut,Fall,0,0,33,high,full_price
+3712,Female,Texas,Fall,0,0,33,high,full_price
+23,Male,California,Summer,1,1,32,mid,subscriber
+71,Male,Alabama,Fall,1,1,32,mid,subscriber
+77,Male,Delaware,Summer,1,1,32,mid,subscriber
+109,Male,Montana,Spring,1,1,32,mid,subscriber
+121,Male,"West Virginia",Summer,1,1,32,mid,subscriber
+200,Male,Idaho,Summer,1,1,32,mid,subscriber
+233,Male,Hawaii,Winter,1,1,32,mid,subscriber
+267,Male,Louisiana,Summer,1,1,32,mid,subscriber
+274,Male,"North Dakota",Spring,1,1,32,mid,subscriber
+410,Male,Minnesota,Winter,1,1,32,mid,subscriber
+423,Male,Minnesota,Fall,1,1,32,mid,subscriber
+442,Male,Florida,Winter,1,1,32,mid,subscriber
+489,Male,Maine,Spring,1,1,32,mid,subscriber
+668,Male,Arizona,Winter,1,1,32,mid,subscriber
+686,Male,Massachusetts,Winter,1,1,32,mid,subscriber
+737,Male,Colorado,Spring,1,1,32,mid,subscriber
+811,Male,"South Dakota",Fall,1,1,32,mid,subscriber
+813,Male,Alaska,Summer,1,1,32,mid,subscriber
+913,Male,Arkansas,Winter,1,1,32,mid,subscriber
+997,Male,Delaware,Summer,1,1,32,mid,subscriber
+1012,Male,Montana,Spring,1,1,32,mid,subscriber
+1032,Male,Tennessee,Spring,1,1,32,mid,subscriber
+1036,Male,Georgia,Fall,1,1,32,mid,subscriber
+1076,Male,Missouri,Summer,0,1,32,mid,discount_only
+1113,Male,Washington,Spring,0,1,32,mid,discount_only
+1136,Male,Massachusetts,Winter,0,1,32,mid,discount_only
+1139,Male,Iowa,Summer,0,1,32,mid,discount_only
+1240,Male,"New Jersey",Spring,0,1,32,mid,discount_only
+1274,Male,Mississippi,Spring,0,1,32,mid,discount_only
+1298,Male,"New Jersey",Summer,0,1,32,mid,discount_only
+1433,Male,Florida,Winter,0,1,32,mid,discount_only
+1575,Male,Minnesota,Spring,0,1,32,mid,discount_only
+1638,Male,Massachusetts,Spring,0,1,32,mid,discount_only
+1690,Male,"North Carolina",Winter,0,0,32,mid,full_price
+1726,Male,Massachusetts,Spring,0,0,32,mid,full_price
+1840,Male,Mississippi,Winter,0,0,32,mid,full_price
+1844,Male,Kentucky,Fall,0,0,32,mid,full_price
+1853,Male,Pennsylvania,Winter,0,0,32,mid,full_price
+1912,Male,Arizona,Spring,0,0,32,mid,full_price
+1952,Male,Connecticut,Summer,0,0,32,mid,full_price
+1978,Male,Florida,Summer,0,0,32,mid,full_price
+1983,Male,Kansas,Summer,0,0,32,mid,full_price
+2004,Male,Maine,Spring,0,0,32,mid,full_price
+2048,Male,Connecticut,Summer,0,0,32,mid,full_price
+2064,Male,Indiana,Fall,0,0,32,mid,full_price
+2122,Male,Alaska,Winter,0,0,32,mid,full_price
+2142,Male,Kentucky,Winter,0,0,32,mid,full_price
+2146,Male,Connecticut,Winter,0,0,32,mid,full_price
+2163,Male,Oregon,Summer,0,0,32,mid,full_price
+2169,Male,Connecticut,Spring,0,0,32,mid,full_price
+2170,Male,Florida,Fall,0,0,32,mid,full_price
+2179,Male,Florida,Summer,0,0,32,mid,full_price
+2182,Male,Hawaii,Fall,0,0,32,mid,full_price
+2204,Male,"Rhode Island",Winter,0,0,32,mid,full_price
+2267,Male,Missouri,Fall,0,0,32,mid,full_price
+2366,Male,Wyoming,Winter,0,0,32,mid,full_price
+2367,Male,"New Mexico",Winter,0,0,32,mid,full_price
+2418,Male,Alaska,Fall,0,0,32,mid,full_price
+2501,Male,Massachusetts,Fall,0,0,32,mid,full_price
+2508,Male,Louisiana,Fall,0,0,32,mid,full_price
+2606,Male,Nevada,Spring,0,0,32,mid,full_price
+2634,Male,Alaska,Fall,0,0,32,mid,full_price
+2730,Female,Montana,Summer,0,0,32,mid,full_price
+3121,Female,Louisiana,Fall,0,0,32,mid,full_price
+3155,Female,Connecticut,Winter,0,0,32,mid,full_price
+3174,Female,Washington,Summer,0,0,32,mid,full_price
+3201,Female,Missouri,Spring,0,0,32,mid,full_price
+3250,Female,Virginia,Summer,0,0,32,mid,full_price
+3449,Female,Kentucky,Winter,0,0,32,mid,full_price
+3490,Female,Idaho,Summer,0,0,32,mid,full_price
+3515,Female,Georgia,Winter,0,0,32,mid,full_price
+3551,Female,"West Virginia",Winter,0,0,32,mid,full_price
+3554,Female,Minnesota,Spring,0,0,32,mid,full_price
+3571,Female,Louisiana,Winter,0,0,32,mid,full_price
+3626,Female,Illinois,Winter,0,0,32,mid,full_price
+3627,Female,Mississippi,Fall,0,0,32,mid,full_price
+3638,Female,Utah,Winter,0,0,32,mid,full_price
+3711,Female,Hawaii,Summer,0,0,32,mid,full_price
+3748,Female,"Rhode Island",Spring,0,0,32,mid,full_price
+3830,Female,Washington,Spring,0,0,32,mid,full_price
+3896,Female,Virginia,Summer,0,0,32,mid,full_price
+2040,Male,Minnesota,Spring,0,0,31,mid,full_price
+2126,Male,"New Hampshire",Fall,0,0,31,mid,full_price
+2154,Male,Kentucky,Fall,0,0,31,mid,full_price
+2197,Male,Vermont,Spring,0,0,31,mid,full_price
+2238,Male,Alabama,Summer,0,0,31,mid,full_price
+2281,Male,Kentucky,Summer,0,0,31,mid,full_price
+2293,Male,Vermont,Spring,0,0,31,mid,full_price
+2304,Male,"New Jersey",Spring,0,0,31,mid,full_price
+2375,Male,Washington,Winter,0,0,31,mid,full_price
+2392,Male,Michigan,Winter,0,0,31,mid,full_price
+2400,Male,"New Hampshire",Spring,0,0,31,mid,full_price
+2403,Male,Utah,Winter,0,0,31,mid,full_price
+2450,Male,Alabama,Fall,0,0,31,mid,full_price
+2463,Male,Missouri,Spring,0,0,31,mid,full_price
+2473,Male,Utah,Summer,0,0,31,mid,full_price
+2505,Male,"Rhode Island",Winter,0,0,31,mid,full_price
+2519,Male,Maine,Fall,0,0,31,mid,full_price
+2529,Male,Alabama,Fall,0,0,31,mid,full_price
+2590,Male,"North Dakota",Winter,0,0,31,mid,full_price
+2599,Male,Nevada,Fall,0,0,31,mid,full_price
+2626,Male,Colorado,Summer,0,0,31,mid,full_price
+2668,Female,Maryland,Summer,0,0,31,mid,full_price
+2670,Female,Illinois,Spring,0,0,31,mid,full_price
+2768,Female,Iowa,Spring,0,0,31,mid,full_price
+2804,Female,Idaho,Winter,0,0,31,mid,full_price
+2842,Female,Ohio,Winter,0,0,31,mid,full_price
+2857,Female,Iowa,Winter,0,0,31,mid,full_price
+2865,Female,Illinois,Fall,0,0,31,mid,full_price
+2880,Female,"North Dakota",Winter,0,0,31,mid,full_price
+2920,Female,Minnesota,Winter,0,0,31,mid,full_price
+2989,Female,Nevada,Spring,0,0,31,mid,full_price
+3008,Female,"New York",Winter,0,0,31,mid,full_price
+3017,Female,Indiana,Summer,0,0,31,mid,full_price
+3040,Female,Alabama,Spring,0,0,31,mid,full_price
+3119,Female,Virginia,Summer,0,0,31,mid,full_price
+3178,Female,Missouri,Fall,0,0,31,mid,full_price
+3226,Female,"New Hampshire",Fall,0,0,31,mid,full_price
+3264,Female,Vermont,Fall,0,0,31,mid,full_price
+3302,Female,Oklahoma,Summer,0,0,31,mid,full_price
+3303,Female,Alabama,Winter,0,0,31,mid,full_price
+3306,Female,Nebraska,Summer,0,0,31,mid,full_price
+3413,Female,Indiana,Fall,0,0,31,mid,full_price
+3427,Female,Oregon,Fall,0,0,31,mid,full_price
+3451,Female,Vermont,Spring,0,0,31,mid,full_price
+3466,Female,Iowa,Spring,0,0,31,mid,full_price
+3471,Female,"West Virginia",Summer,0,0,31,mid,full_price
+3472,Female,"North Carolina",Spring,0,0,31,mid,full_price
+3513,Female,Kentucky,Fall,0,0,31,mid,full_price
+3610,Female,"New Mexico",Summer,0,0,31,mid,full_price
+3646,Female,Colorado,Summer,0,0,31,mid,full_price
+3674,Female,"Rhode Island",Summer,0,0,31,mid,full_price
+3714,Female,Arizona,Spring,0,0,31,mid,full_price
+3770,Female,Arizona,Summer,0,0,31,mid,full_price
+3791,Female,Alaska,Summer,0,0,31,mid,full_price
+3806,Female,"New Jersey",Fall,0,0,31,mid,full_price
+3814,Female,Georgia,Summer,0,0,31,mid,full_price
+3825,Female,Georgia,Summer,0,0,31,mid,full_price
+3848,Female,Delaware,Fall,0,0,31,mid,full_price
+5,Male,Oregon,Spring,1,1,31,mid,subscriber
+14,Male,"New Hampshire",Spring,1,1,31,mid,subscriber
+41,Male,Louisiana,Winter,1,1,31,mid,subscriber
+63,Male,Mississippi,Spring,1,1,31,mid,subscriber
+101,Male,"South Dakota",Fall,1,1,31,mid,subscriber
+107,Male,Minnesota,Summer,1,1,31,mid,subscriber
+148,Male,Idaho,Summer,1,1,31,mid,subscriber
+163,Male,California,Summer,1,1,31,mid,subscriber
+187,Male,Minnesota,Summer,1,1,31,mid,subscriber
+236,Male,"New Jersey",Winter,1,1,31,mid,subscriber
+440,Male,Idaho,Summer,1,1,31,mid,subscriber
+443,Male,Michigan,Fall,1,1,31,mid,subscriber
+445,Male,California,Summer,1,1,31,mid,subscriber
+497,Male,California,Fall,1,1,31,mid,subscriber
+498,Male,Oklahoma,Winter,1,1,31,mid,subscriber
+509,Male,Illinois,Winter,1,1,31,mid,subscriber
+558,Male,Alaska,Spring,1,1,31,mid,subscriber
+800,Male,Nevada,Summer,1,1,31,mid,subscriber
+822,Male,Vermont,Spring,1,1,31,mid,subscriber
+929,Male,Arkansas,Winter,1,1,31,mid,subscriber
+959,Male,Washington,Winter,1,1,31,mid,subscriber
+998,Male,Kentucky,Spring,1,1,31,mid,subscriber
+1014,Male,"South Carolina",Summer,1,1,31,mid,subscriber
+1111,Male,Texas,Fall,0,1,31,mid,discount_only
+1191,Male,"South Carolina",Winter,0,1,31,mid,discount_only
+1233,Male,"New York",Summer,0,1,31,mid,discount_only
+1258,Male,Minnesota,Spring,0,1,31,mid,discount_only
+1279,Male,Utah,Fall,0,1,31,mid,discount_only
+1342,Male,"Rhode Island",Fall,0,1,31,mid,discount_only
+1470,Male,Mississippi,Winter,0,1,31,mid,discount_only
+1482,Male,Maryland,Spring,0,1,31,mid,discount_only
+1511,Male,Maryland,Fall,0,1,31,mid,discount_only
+1736,Male,Texas,Winter,0,0,31,mid,full_price
+1791,Male,"North Carolina",Summer,0,0,31,mid,full_price
+1803,Male,"Rhode Island",Winter,0,0,31,mid,full_price
+1821,Male,Washington,Fall,0,0,31,mid,full_price
+1825,Male,Illinois,Winter,0,0,31,mid,full_price
+1828,Male,Vermont,Spring,0,0,31,mid,full_price
+1845,Male,"South Dakota",Spring,0,0,31,mid,full_price
+3760,Female,Missouri,Spring,0,0,30,mid,full_price
+3779,Female,"South Dakota",Fall,0,0,30,mid,full_price
+140,Male,Florida,Fall,1,1,30,mid,subscriber
+167,Male,Delaware,Fall,1,1,30,mid,subscriber
+174,Male,Hawaii,Fall,1,1,30,mid,subscriber
+177,Male,"New Hampshire",Spring,1,1,30,mid,subscriber
+335,Male,Kansas,Fall,1,1,30,mid,subscriber
+360,Male,Georgia,Winter,1,1,30,mid,subscriber
+415,Male,Wyoming,Winter,1,1,30,mid,subscriber
+470,Male,Alabama,Fall,1,1,30,mid,subscriber
+481,Male,Vermont,Summer,1,1,30,mid,subscriber
+545,Male,Washington,Summer,1,1,30,mid,subscriber
+565,Male,Florida,Winter,1,1,30,mid,subscriber
+591,Male,Alaska,Fall,1,1,30,mid,subscriber
+599,Male,California,Winter,1,1,30,mid,subscriber
+667,Male,Colorado,Winter,1,1,30,mid,subscriber
+694,Male,Vermont,Spring,1,1,30,mid,subscriber
+732,Male,Arkansas,Spring,1,1,30,mid,subscriber
+804,Male,Connecticut,Winter,1,1,30,mid,subscriber
+810,Male,"South Carolina",Fall,1,1,30,mid,subscriber
+818,Male,Nevada,Spring,1,1,30,mid,subscriber
+846,Male,Michigan,Winter,1,1,30,mid,subscriber
+848,Male,"New Jersey",Fall,1,1,30,mid,subscriber
+884,Male,Pennsylvania,Fall,1,1,30,mid,subscriber
+951,Male,"New Mexico",Winter,1,1,30,mid,subscriber
+974,Male,Colorado,Fall,1,1,30,mid,subscriber
+1083,Male,"South Carolina",Winter,0,1,30,mid,discount_only
+1096,Male,Tennessee,Summer,0,1,30,mid,discount_only
+1131,Male,Kentucky,Summer,0,1,30,mid,discount_only
+1146,Male,Nevada,Summer,0,1,30,mid,discount_only
+1246,Male,"New York",Fall,0,1,30,mid,discount_only
+1261,Male,Virginia,Spring,0,1,30,mid,discount_only
+1294,Male,Florida,Fall,0,1,30,mid,discount_only
+1457,Male,Montana,Spring,0,1,30,mid,discount_only
+1565,Male,California,Summer,0,1,30,mid,discount_only
+1581,Male,"North Dakota",Summer,0,1,30,mid,discount_only
+1635,Male,"South Carolina",Summer,0,1,30,mid,discount_only
+1679,Male,Ohio,Summer,0,0,30,mid,full_price
+1716,Male,Idaho,Spring,0,0,30,mid,full_price
+1717,Male,Connecticut,Winter,0,0,30,mid,full_price
+1784,Male,Ohio,Winter,0,0,30,mid,full_price
+1801,Male,Mississippi,Winter,0,0,30,mid,full_price
+1857,Male,Arizona,Summer,0,0,30,mid,full_price
+2006,Male,Tennessee,Winter,0,0,30,mid,full_price
+2047,Male,Oklahoma,Winter,0,0,30,mid,full_price
+2053,Male,"New Hampshire",Winter,0,0,30,mid,full_price
+2223,Male,Georgia,Summer,0,0,30,mid,full_price
+2308,Male,Missouri,Fall,0,0,30,mid,full_price
+2319,Male,Wyoming,Spring,0,0,30,mid,full_price
+2362,Male,Alabama,Spring,0,0,30,mid,full_price
+2414,Male,Pennsylvania,Fall,0,0,30,mid,full_price
+2416,Male,Hawaii,Fall,0,0,30,mid,full_price
+2439,Male,Delaware,Winter,0,0,30,mid,full_price
+2489,Male,"New Hampshire",Summer,0,0,30,mid,full_price
+2502,Male,"West Virginia",Fall,0,0,30,mid,full_price
+2527,Male,"Rhode Island",Spring,0,0,30,mid,full_price
+2538,Male,Maine,Summer,0,0,30,mid,full_price
+2544,Male,"West Virginia",Spring,0,0,30,mid,full_price
+2551,Male,"New Hampshire",Fall,0,0,30,mid,full_price
+2627,Male,"Rhode Island",Fall,0,0,30,mid,full_price
+2753,Female,Colorado,Winter,0,0,30,mid,full_price
+2783,Female,Idaho,Spring,0,0,30,mid,full_price
+2802,Female,"New Mexico",Winter,0,0,30,mid,full_price
+2840,Female,"South Dakota",Summer,0,0,30,mid,full_price
+2853,Female,"New York",Spring,0,0,30,mid,full_price
+2957,Female,Montana,Fall,0,0,30,mid,full_price
+2999,Female,Alaska,Summer,0,0,30,mid,full_price
+3032,Female,Idaho,Summer,0,0,30,mid,full_price
+3173,Female,Missouri,Fall,0,0,30,mid,full_price
+3185,Female,Hawaii,Spring,0,0,30,mid,full_price
+3190,Female,Kansas,Summer,0,0,30,mid,full_price
+3240,Female,Colorado,Fall,0,0,30,mid,full_price
+3242,Female,Connecticut,Summer,0,0,30,mid,full_price
+3272,Female,Nevada,Spring,0,0,30,mid,full_price
+3318,Female,"North Carolina",Summer,0,0,30,mid,full_price
+3347,Female,Oklahoma,Summer,0,0,30,mid,full_price
+3519,Female,Colorado,Spring,0,0,30,mid,full_price
+3524,Female,Nevada,Summer,0,0,30,mid,full_price
+3525,Female,Michigan,Summer,0,0,30,mid,full_price
+3534,Female,Texas,Fall,0,0,30,mid,full_price
+3612,Female,Washington,Spring,0,0,30,mid,full_price
+3681,Female,Iowa,Winter,0,0,30,mid,full_price
+59,Male,Missouri,Summer,1,1,29,mid,subscriber
+91,Male,"South Carolina",Summer,1,1,29,mid,subscriber
+118,Male,"South Dakota",Summer,1,1,29,mid,subscriber
+162,Male,"North Dakota",Fall,1,1,29,mid,subscriber
+192,Male,Utah,Fall,1,1,29,mid,subscriber
+194,Male,"North Dakota",Fall,1,1,29,mid,subscriber
+201,Male,Pennsylvania,Summer,1,1,29,mid,subscriber
+241,Male,Montana,Winter,1,1,29,mid,subscriber
+264,Male,Iowa,Summer,1,1,29,mid,subscriber
+324,Male,Tennessee,Winter,1,1,29,mid,subscriber
+369,Male,Oklahoma,Spring,1,1,29,mid,subscriber
+464,Male,Georgia,Summer,1,1,29,mid,subscriber
+474,Male,"West Virginia",Spring,1,1,29,mid,subscriber
+629,Male,Massachusetts,Fall,1,1,29,mid,subscriber
+673,Male,Washington,Winter,1,1,29,mid,subscriber
+914,Male,Utah,Fall,1,1,29,mid,subscriber
+1009,Male,"New Mexico",Spring,1,1,29,mid,subscriber
+1024,Male,Maine,Winter,1,1,29,mid,subscriber
+1134,Male,Connecticut,Winter,0,1,29,mid,discount_only
+1186,Male,Maine,Spring,0,1,29,mid,discount_only
+1316,Male,Mississippi,Spring,0,1,29,mid,discount_only
+1363,Male,Colorado,Fall,0,1,29,mid,discount_only
+1432,Male,"South Dakota",Fall,0,1,29,mid,discount_only
+1570,Male,Hawaii,Summer,0,1,29,mid,discount_only
+1631,Male,"New Jersey",Summer,0,1,29,mid,discount_only
+1654,Male,Colorado,Winter,0,1,29,mid,discount_only
+1822,Male,Maine,Spring,0,0,29,mid,full_price
+1860,Male,"New Jersey",Summer,0,0,29,mid,full_price
+1914,Male,Kentucky,Winter,0,0,29,mid,full_price
+1996,Male,Missouri,Spring,0,0,29,mid,full_price
+2057,Male,Minnesota,Spring,0,0,29,mid,full_price
+2114,Male,Virginia,Spring,0,0,29,mid,full_price
+2250,Male,Wyoming,Spring,0,0,29,mid,full_price
+2320,Male,Maine,Winter,0,0,29,mid,full_price
+2329,Male,"North Dakota",Fall,0,0,29,mid,full_price
+2436,Male,Hawaii,Fall,0,0,29,mid,full_price
+2471,Male,Arizona,Fall,0,0,29,mid,full_price
+2478,Male,California,Spring,0,0,29,mid,full_price
+2569,Male,Texas,Winter,0,0,29,mid,full_price
+2588,Male,Connecticut,Winter,0,0,29,mid,full_price
+2618,Male,Idaho,Spring,0,0,29,mid,full_price
+2657,Female,Indiana,Winter,0,0,29,mid,full_price
+2716,Female,Mississippi,Winter,0,0,29,mid,full_price
+2781,Female,Ohio,Winter,0,0,29,mid,full_price
+2860,Female,Utah,Fall,0,0,29,mid,full_price
+2887,Female,Utah,Spring,0,0,29,mid,full_price
+2896,Female,Montana,Summer,0,0,29,mid,full_price
+2899,Female,"New Jersey",Summer,0,0,29,mid,full_price
+2947,Female,Hawaii,Spring,0,0,29,mid,full_price
+3088,Female,"North Carolina",Spring,0,0,29,mid,full_price
+3103,Female,"South Dakota",Summer,0,0,29,mid,full_price
+3134,Female,Arkansas,Spring,0,0,29,mid,full_price
+3137,Female,Minnesota,Fall,0,0,29,mid,full_price
+3198,Female,Maine,Spring,0,0,29,mid,full_price
+3309,Female,Utah,Fall,0,0,29,mid,full_price
+3350,Female,Georgia,Fall,0,0,29,mid,full_price
+3360,Female,"New Hampshire",Fall,0,0,29,mid,full_price
+3369,Female,Nebraska,Spring,0,0,29,mid,full_price
+3458,Female,Maryland,Summer,0,0,29,mid,full_price
+3514,Female,Alaska,Spring,0,0,29,mid,full_price
+3595,Female,Alabama,Summer,0,0,29,mid,full_price
+3618,Female,Kentucky,Fall,0,0,29,mid,full_price
+3631,Female,Oklahoma,Winter,0,0,29,mid,full_price
+3679,Female,Texas,Fall,0,0,29,mid,full_price
+3693,Female,Alabama,Spring,0,0,29,mid,full_price
+3736,Female,Massachusetts,Spring,0,0,29,mid,full_price
+3811,Female,Wisconsin,Fall,0,0,29,mid,full_price
+3858,Female,Texas,Summer,0,0,29,mid,full_price
+3894,Female,Massachusetts,Fall,0,0,29,mid,full_price
+1934,Male,Montana,Summer,0,0,28,mid,full_price
+1993,Male,"New Jersey",Winter,0,0,28,mid,full_price
+2024,Male,Idaho,Winter,0,0,28,mid,full_price
+2056,Male,Texas,Fall,0,0,28,mid,full_price
+2083,Male,Arkansas,Summer,0,0,28,mid,full_price
+2110,Male,California,Fall,0,0,28,mid,full_price
+2119,Male,Georgia,Fall,0,0,28,mid,full_price
+2127,Male,Alabama,Winter,0,0,28,mid,full_price
+2216,Male,"West Virginia",Winter,0,0,28,mid,full_price
+2227,Male,Missouri,Spring,0,0,28,mid,full_price
+2318,Male,"New Jersey",Summer,0,0,28,mid,full_price
+2368,Male,"North Dakota",Winter,0,0,28,mid,full_price
+2372,Male,Indiana,Winter,0,0,28,mid,full_price
+2421,Male,"North Carolina",Winter,0,0,28,mid,full_price
+2425,Male,Delaware,Winter,0,0,28,mid,full_price
+2461,Male,Maine,Winter,0,0,28,mid,full_price
+2468,Male,"New Jersey",Spring,0,0,28,mid,full_price
+2474,Male,Arkansas,Winter,0,0,28,mid,full_price
+2477,Male,Colorado,Summer,0,0,28,mid,full_price
+2498,Male,Colorado,Summer,0,0,28,mid,full_price
+2531,Male,Massachusetts,Spring,0,0,28,mid,full_price
+2554,Male,Vermont,Summer,0,0,28,mid,full_price
+2621,Male,Ohio,Winter,0,0,28,mid,full_price
+2769,Female,Kansas,Spring,0,0,28,mid,full_price
+2778,Female,Idaho,Fall,0,0,28,mid,full_price
+2790,Female,"North Carolina",Fall,0,0,28,mid,full_price
+2826,Female,"North Carolina",Winter,0,0,28,mid,full_price
+2849,Female,Wisconsin,Fall,0,0,28,mid,full_price
+2934,Female,Illinois,Summer,0,0,28,mid,full_price
+2959,Female,Ohio,Summer,0,0,28,mid,full_price
+2964,Female,Maine,Spring,0,0,28,mid,full_price
+2977,Female,Nebraska,Summer,0,0,28,mid,full_price
+3002,Female,Montana,Summer,0,0,28,mid,full_price
+3051,Female,Kentucky,Spring,0,0,28,mid,full_price
+3084,Female,Illinois,Summer,0,0,28,mid,full_price
+3127,Female,Maine,Winter,0,0,28,mid,full_price
+3163,Female,Wisconsin,Winter,0,0,28,mid,full_price
+3179,Female,Washington,Spring,0,0,28,mid,full_price
+3188,Female,Texas,Winter,0,0,28,mid,full_price
+3222,Female,"New Hampshire",Winter,0,0,28,mid,full_price
+3266,Female,Alabama,Winter,0,0,28,mid,full_price
+3348,Female,Iowa,Summer,0,0,28,mid,full_price
+3372,Female,Colorado,Winter,0,0,28,mid,full_price
+3434,Female,Alaska,Spring,0,0,28,mid,full_price
+3444,Female,Tennessee,Summer,0,0,28,mid,full_price
+3621,Female,Louisiana,Summer,0,0,28,mid,full_price
+3688,Female,Arkansas,Summer,0,0,28,mid,full_price
+3733,Female,Indiana,Spring,0,0,28,mid,full_price
+3772,Female,Oklahoma,Winter,0,0,28,mid,full_price
+3810,Female,"New York",Winter,0,0,28,mid,full_price
+3836,Female,Pennsylvania,Winter,0,0,28,mid,full_price
+3864,Female,"New Hampshire",Summer,0,0,28,mid,full_price
+3866,Female,Nebraska,Spring,0,0,28,mid,full_price
+3868,Female,Maryland,Summer,0,0,28,mid,full_price
+3870,Female,Arizona,Spring,0,0,28,mid,full_price
+95,Male,Nevada,Spring,1,1,28,mid,subscriber
+113,Male,Florida,Spring,1,1,28,mid,subscriber
+275,Male,Maryland,Spring,1,1,28,mid,subscriber
+300,Male,Pennsylvania,Summer,1,1,28,mid,subscriber
+321,Male,Kansas,Summer,1,1,28,mid,subscriber
+390,Male,Virginia,Spring,1,1,28,mid,subscriber
+485,Male,Missouri,Summer,1,1,28,mid,subscriber
+636,Male,"South Carolina",Fall,1,1,28,mid,subscriber
+641,Male,Minnesota,Summer,1,1,28,mid,subscriber
+731,Male,Massachusetts,Summer,1,1,28,mid,subscriber
+733,Male,"New Hampshire",Spring,1,1,28,mid,subscriber
+738,Male,Nebraska,Spring,1,1,28,mid,subscriber
+805,Male,Mississippi,Summer,1,1,28,mid,subscriber
+820,Male,Colorado,Winter,1,1,28,mid,subscriber
+833,Male,California,Fall,1,1,28,mid,subscriber
+842,Male,Texas,Summer,1,1,28,mid,subscriber
+937,Male,Maine,Summer,1,1,28,mid,subscriber
+953,Male,Idaho,Fall,1,1,28,mid,subscriber
+1044,Male,Hawaii,Spring,1,1,28,mid,subscriber
+1190,Male,Arkansas,Summer,0,1,28,mid,discount_only
+1352,Male,Vermont,Summer,0,1,28,mid,discount_only
+1576,Male,California,Spring,0,1,28,mid,discount_only
+1669,Male,Utah,Summer,0,1,28,mid,discount_only
+1685,Male,"New Mexico",Spring,0,0,28,mid,full_price
+1764,Male,Vermont,Winter,0,0,28,mid,full_price
+3789,Female,Kansas,Spring,0,0,27,mid,full_price
+3795,Female,"South Dakota",Summer,0,0,27,mid,full_price
+3824,Female,California,Summer,0,0,27,mid,full_price
+3833,Female,Kansas,Winter,0,0,27,mid,full_price
+119,Male,Kentucky,Fall,1,1,27,mid,subscriber
+230,Male,Ohio,Spring,1,1,27,mid,subscriber
+234,Male,Arizona,Fall,1,1,27,mid,subscriber
+303,Male,Delaware,Summer,1,1,27,mid,subscriber
+346,Male,Wyoming,Winter,1,1,27,mid,subscriber
+357,Male,Nevada,Spring,1,1,27,mid,subscriber
+419,Male,Illinois,Spring,1,1,27,mid,subscriber
+460,Male,Maryland,Winter,1,1,27,mid,subscriber
+461,Male,"South Carolina",Summer,1,1,27,mid,subscriber
+499,Male,Iowa,Spring,1,1,27,mid,subscriber
+552,Male,Idaho,Fall,1,1,27,mid,subscriber
+600,Male,Massachusetts,Spring,1,1,27,mid,subscriber
+611,Male,Oklahoma,Summer,1,1,27,mid,subscriber
+632,Male,Washington,Summer,1,1,27,mid,subscriber
+653,Male,Minnesota,Winter,1,1,27,mid,subscriber
+674,Male,Oklahoma,Spring,1,1,27,mid,subscriber
+707,Male,Iowa,Summer,1,1,27,mid,subscriber
+739,Male,Minnesota,Winter,1,1,27,mid,subscriber
+754,Male,Massachusetts,Fall,1,1,27,mid,subscriber
+816,Male,"West Virginia",Spring,1,1,27,mid,subscriber
+821,Male,Louisiana,Spring,1,1,27,mid,subscriber
+829,Male,Nevada,Fall,1,1,27,mid,subscriber
+915,Male,Washington,Summer,1,1,27,mid,subscriber
+1013,Male,"New Mexico",Summer,1,1,27,mid,subscriber
+1087,Male,Alaska,Winter,0,1,27,mid,discount_only
+1091,Male,Connecticut,Spring,0,1,27,mid,discount_only
+1099,Male,Idaho,Spring,0,1,27,mid,discount_only
+1143,Male,Ohio,Spring,0,1,27,mid,discount_only
+1187,Male,Indiana,Summer,0,1,27,mid,discount_only
+1223,Male,Indiana,Fall,0,1,27,mid,discount_only
+1247,Male,Louisiana,Winter,0,1,27,mid,discount_only
+1266,Male,Louisiana,Spring,0,1,27,mid,discount_only
+1514,Male,Texas,Spring,0,1,27,mid,discount_only
+1527,Male,Oklahoma,Summer,0,1,27,mid,discount_only
+1621,Male,Virginia,Winter,0,1,27,mid,discount_only
+1746,Male,"West Virginia",Winter,0,0,27,mid,full_price
+1767,Male,Alaska,Winter,0,0,27,mid,full_price
+1871,Male,Wyoming,Spring,0,0,27,mid,full_price
+1890,Male,"North Carolina",Spring,0,0,27,mid,full_price
+2009,Male,Florida,Spring,0,0,27,mid,full_price
+2035,Male,Alabama,Spring,0,0,27,mid,full_price
+2093,Male,Minnesota,Fall,0,0,27,mid,full_price
+2097,Male,"North Carolina",Summer,0,0,27,mid,full_price
+2201,Male,Wyoming,Summer,0,0,27,mid,full_price
+2206,Male,"North Dakota",Fall,0,0,27,mid,full_price
+2270,Male,Kentucky,Fall,0,0,27,mid,full_price
+2322,Male,Colorado,Winter,0,0,27,mid,full_price
+2355,Male,Wisconsin,Summer,0,0,27,mid,full_price
+2357,Male,Montana,Summer,0,0,27,mid,full_price
+2361,Male,"New York",Fall,0,0,27,mid,full_price
+2432,Male,Alabama,Fall,0,0,27,mid,full_price
+2452,Male,Oklahoma,Fall,0,0,27,mid,full_price
+2470,Male,Maryland,Fall,0,0,27,mid,full_price
+2543,Male,Arkansas,Winter,0,0,27,mid,full_price
+2563,Male,Arizona,Spring,0,0,27,mid,full_price
+2565,Male,Kentucky,Winter,0,0,27,mid,full_price
+2613,Male,Louisiana,Winter,0,0,27,mid,full_price
+2652,Male,Tennessee,Summer,0,0,27,mid,full_price
+2733,Female,Delaware,Winter,0,0,27,mid,full_price
+2794,Female,Massachusetts,Spring,0,0,27,mid,full_price
+2810,Female,Arkansas,Summer,0,0,27,mid,full_price
+2850,Female,"New Hampshire",Spring,0,0,27,mid,full_price
+2862,Female,Maryland,Fall,0,0,27,mid,full_price
+2866,Female,California,Fall,0,0,27,mid,full_price
+2913,Female,Oregon,Winter,0,0,27,mid,full_price
+2942,Female,Pennsylvania,Spring,0,0,27,mid,full_price
+3016,Female,Wyoming,Spring,0,0,27,mid,full_price
+3042,Female,"Rhode Island",Winter,0,0,27,mid,full_price
+3182,Female,Montana,Summer,0,0,27,mid,full_price
+3229,Female,Connecticut,Spring,0,0,27,mid,full_price
+3382,Female,Minnesota,Winter,0,0,27,mid,full_price
+3422,Female,"New Jersey",Summer,0,0,27,mid,full_price
+3574,Female,Connecticut,Fall,0,0,27,mid,full_price
+3710,Female,Utah,Fall,0,0,27,mid,full_price
+11,Male,Arkansas,Fall,1,1,26,mid,subscriber
+53,Male,Alaska,Summer,1,1,26,mid,subscriber
+111,Male,"New York",Summer,1,1,26,mid,subscriber
+128,Male,Mississippi,Winter,1,1,26,mid,subscriber
+184,Male,Ohio,Spring,1,1,26,mid,subscriber
+290,Male,"New York",Fall,1,1,26,mid,subscriber
+306,Male,Utah,Fall,1,1,26,mid,subscriber
+344,Male,Nebraska,Summer,1,1,26,mid,subscriber
+398,Male,Mississippi,Fall,1,1,26,mid,subscriber
+403,Male,California,Fall,1,1,26,mid,subscriber
+433,Male,Indiana,Fall,1,1,26,mid,subscriber
+452,Male,Virginia,Summer,1,1,26,mid,subscriber
+504,Male,"West Virginia",Summer,1,1,26,mid,subscriber
+505,Male,Missouri,Winter,1,1,26,mid,subscriber
+548,Male,Nevada,Winter,1,1,26,mid,subscriber
+573,Male,"South Carolina",Summer,1,1,26,mid,subscriber
+604,Male,Massachusetts,Winter,1,1,26,mid,subscriber
+711,Male,Virginia,Spring,1,1,26,mid,subscriber
+740,Male,Minnesota,Summer,1,1,26,mid,subscriber
+762,Male,Nevada,Fall,1,1,26,mid,subscriber
+930,Male,Nebraska,Fall,1,1,26,mid,subscriber
+963,Male,Michigan,Spring,1,1,26,mid,subscriber
+1108,Male,Texas,Fall,0,1,26,mid,discount_only
+1176,Male,"New Jersey",Spring,0,1,26,mid,discount_only
+1198,Male,Vermont,Fall,0,1,26,mid,discount_only
+1336,Male,Nevada,Fall,0,1,26,mid,discount_only
+1360,Male,"North Carolina",Winter,0,1,26,mid,discount_only
+1445,Male,Vermont,Fall,0,1,26,mid,discount_only
+1481,Male,"New Hampshire",Fall,0,1,26,mid,discount_only
+1488,Male,Arizona,Summer,0,1,26,mid,discount_only
+1535,Male,Wyoming,Summer,0,1,26,mid,discount_only
+1557,Male,Alabama,Fall,0,1,26,mid,discount_only
+1613,Male,Wisconsin,Summer,0,1,26,mid,discount_only
+1731,Male,Alabama,Fall,0,0,26,mid,full_price
+1798,Male,Oregon,Spring,0,0,26,mid,full_price
+1931,Male,"North Carolina",Spring,0,0,26,mid,full_price
+1951,Male,Arkansas,Summer,0,0,26,mid,full_price
+1958,Male,"South Carolina",Spring,0,0,26,mid,full_price
+1985,Male,"West Virginia",Summer,0,0,26,mid,full_price
+1989,Male,Virginia,Winter,0,0,26,mid,full_price
+2000,Male,Tennessee,Winter,0,0,26,mid,full_price
+2010,Male,Alabama,Summer,0,0,26,mid,full_price
+2021,Male,Pennsylvania,Winter,0,0,26,mid,full_price
+2046,Male,Georgia,Fall,0,0,26,mid,full_price
+2078,Male,Nebraska,Fall,0,0,26,mid,full_price
+2084,Male,Mississippi,Fall,0,0,26,mid,full_price
+2183,Male,"New Mexico",Winter,0,0,26,mid,full_price
+2235,Male,"New Hampshire",Winter,0,0,26,mid,full_price
+2407,Male,California,Winter,0,0,26,mid,full_price
+2417,Male,Nebraska,Summer,0,0,26,mid,full_price
+2427,Male,Florida,Fall,0,0,26,mid,full_price
+2480,Male,Kansas,Fall,0,0,26,mid,full_price
+2495,Male,Oklahoma,Winter,0,0,26,mid,full_price
+2575,Male,Florida,Summer,0,0,26,mid,full_price
+2585,Male,Florida,Summer,0,0,26,mid,full_price
+2671,Female,Pennsylvania,Fall,0,0,26,mid,full_price
+2751,Female,Alaska,Spring,0,0,26,mid,full_price
+2784,Female,Virginia,Spring,0,0,26,mid,full_price
+3058,Female,"North Carolina",Spring,0,0,26,mid,full_price
+3087,Female,Utah,Summer,0,0,26,mid,full_price
+3113,Female,Texas,Fall,0,0,26,mid,full_price
+3133,Female,Michigan,Summer,0,0,26,mid,full_price
+3144,Female,Arizona,Summer,0,0,26,mid,full_price
+3172,Female,Tennessee,Spring,0,0,26,mid,full_price
+3176,Female,Connecticut,Fall,0,0,26,mid,full_price
+3359,Female,Tennessee,Fall,0,0,26,mid,full_price
+3503,Female,Massachusetts,Fall,0,0,26,mid,full_price
+3568,Female,"New Mexico",Summer,0,0,26,mid,full_price
+3613,Female,Michigan,Summer,0,0,26,mid,full_price
+3632,Female,"New Jersey",Fall,0,0,26,mid,full_price
+3697,Female,Connecticut,Fall,0,0,26,mid,full_price
+3741,Female,Virginia,Summer,0,0,26,mid,full_price
+3742,Female,Arizona,Spring,0,0,26,mid,full_price
+3745,Female,"New Jersey",Summer,0,0,26,mid,full_price
+3756,Female,Pennsylvania,Fall,0,0,26,mid,full_price
+3815,Female,Michigan,Winter,0,0,26,mid,full_price
+3859,Female,Missouri,Winter,0,0,26,mid,full_price
+1899,Male,Texas,Fall,0,0,25,mid,full_price
+1966,Male,Indiana,Fall,0,0,25,mid,full_price
+1969,Male,Minnesota,Spring,0,0,25,mid,full_price
+1981,Male,Iowa,Winter,0,0,25,mid,full_price
+2001,Male,California,Winter,0,0,25,mid,full_price
+2014,Male,Virginia,Winter,0,0,25,mid,full_price
+2137,Male,"New York",Summer,0,0,25,mid,full_price
+2145,Male,Maryland,Winter,0,0,25,mid,full_price
+2207,Male,Illinois,Spring,0,0,25,mid,full_price
+2277,Male,Wyoming,Summer,0,0,25,mid,full_price
+2352,Male,"New Hampshire",Fall,0,0,25,mid,full_price
+2353,Male,Nebraska,Fall,0,0,25,mid,full_price
+2354,Male,Montana,Fall,0,0,25,mid,full_price
+2384,Male,"Rhode Island",Spring,0,0,25,mid,full_price
+2402,Male,Oregon,Winter,0,0,25,mid,full_price
+2456,Male,Alaska,Spring,0,0,25,mid,full_price
+2464,Male,Mississippi,Summer,0,0,25,mid,full_price
+2595,Male,Montana,Fall,0,0,25,mid,full_price
+2611,Male,"West Virginia",Spring,0,0,25,mid,full_price
+2630,Male,"New Hampshire",Winter,0,0,25,mid,full_price
+2648,Male,"South Carolina",Summer,0,0,25,mid,full_price
+2855,Female,Delaware,Fall,0,0,25,mid,full_price
+2889,Female,Wisconsin,Spring,0,0,25,mid,full_price
+2966,Female,Delaware,Summer,0,0,25,mid,full_price
+2969,Female,"South Carolina",Fall,0,0,25,mid,full_price
+2993,Female,"North Dakota",Spring,0,0,25,mid,full_price
+3035,Female,Utah,Spring,0,0,25,mid,full_price
+3047,Female,Pennsylvania,Spring,0,0,25,mid,full_price
+3112,Female,Kansas,Spring,0,0,25,mid,full_price
+3270,Female,Ohio,Winter,0,0,25,mid,full_price
+3440,Female,Idaho,Summer,0,0,25,mid,full_price
+3573,Female,"Rhode Island",Spring,0,0,25,mid,full_price
+3601,Female,"South Carolina",Spring,0,0,25,mid,full_price
+3827,Female,Montana,Summer,0,0,25,mid,full_price
+3851,Female,Mississippi,Summer,0,0,25,mid,full_price
+46,Male,Tennessee,Fall,1,1,25,mid,subscriber
+134,Male,Montana,Winter,1,1,25,mid,subscriber
+135,Male,Texas,Fall,1,1,25,mid,subscriber
+144,Male,Missouri,Fall,1,1,25,mid,subscriber
+145,Male,"New Jersey",Fall,1,1,25,mid,subscriber
+206,Male,Hawaii,Winter,1,1,25,mid,subscriber
+228,Male,"Rhode Island",Winter,1,1,25,mid,subscriber
+256,Male,Maryland,Spring,1,1,25,mid,subscriber
+302,Male,Pennsylvania,Spring,1,1,25,mid,subscriber
+392,Male,Minnesota,Spring,1,1,25,mid,subscriber
+399,Male,Montana,Winter,1,1,25,mid,subscriber
+466,Male,Oklahoma,Summer,1,1,25,mid,subscriber
+467,Male,Vermont,Winter,1,1,25,mid,subscriber
+531,Male,Montana,Winter,1,1,25,mid,subscriber
+562,Male,Alabama,Fall,1,1,25,mid,subscriber
+601,Male,"South Carolina",Spring,1,1,25,mid,subscriber
+679,Male,Maine,Fall,1,1,25,mid,subscriber
+719,Male,Florida,Summer,1,1,25,mid,subscriber
+760,Male,"Rhode Island",Winter,1,1,25,mid,subscriber
+788,Male,Michigan,Spring,1,1,25,mid,subscriber
+843,Male,Missouri,Spring,1,1,25,mid,subscriber
+873,Male,"North Dakota",Spring,1,1,25,mid,subscriber
+881,Male,Nevada,Spring,1,1,25,mid,subscriber
+994,Male,Iowa,Winter,1,1,25,mid,subscriber
+1060,Male,"North Carolina",Winter,0,1,25,mid,discount_only
+1095,Male,Connecticut,Winter,0,1,25,mid,discount_only
+1122,Male,Florida,Fall,0,1,25,mid,discount_only
+1133,Male,"North Carolina",Spring,0,1,25,mid,discount_only
+1145,Male,"South Carolina",Fall,0,1,25,mid,discount_only
+1269,Male,Idaho,Winter,0,1,25,mid,discount_only
+1359,Male,Nebraska,Spring,0,1,25,mid,discount_only
+1368,Male,Iowa,Fall,0,1,25,mid,discount_only
+1399,Male,Texas,Summer,0,1,25,mid,discount_only
+1440,Male,"New Mexico",Summer,0,1,25,mid,discount_only
+1448,Male,"New Mexico",Summer,0,1,25,mid,discount_only
+1451,Male,Illinois,Winter,0,1,25,mid,discount_only
+1574,Male,"North Dakota",Summer,0,1,25,mid,discount_only
+1594,Male,Maryland,Spring,0,1,25,mid,discount_only
+1605,Male,Maine,Summer,0,1,25,mid,discount_only
+1672,Male,Utah,Winter,0,1,25,mid,discount_only
+1687,Male,Illinois,Fall,0,0,25,mid,full_price
+1707,Male,"North Dakota",Spring,0,0,25,mid,full_price
+1708,Male,Nevada,Fall,0,0,25,mid,full_price
+1883,Male,Tennessee,Winter,0,0,25,mid,full_price
+3839,Female,"Rhode Island",Summer,0,0,24,mid,full_price
+3852,Female,Montana,Summer,0,0,24,mid,full_price
+3879,Female,"South Carolina",Summer,0,0,24,mid,full_price
+3883,Female,"North Dakota",Fall,0,0,24,mid,full_price
+3898,Female,"New Jersey",Spring,0,0,24,mid,full_price
+3899,Female,Minnesota,Summer,0,0,24,mid,full_price
+81,Male,"New York",Summer,1,1,24,mid,subscriber
+216,Male,"New Jersey",Spring,1,1,24,mid,subscriber
+218,Male,Oklahoma,Winter,1,1,24,mid,subscriber
+235,Male,"South Dakota",Summer,1,1,24,mid,subscriber
+293,Male,Utah,Spring,1,1,24,mid,subscriber
+296,Male,"West Virginia",Winter,1,1,24,mid,subscriber
+301,Male,Iowa,Spring,1,1,24,mid,subscriber
+316,Male,Wisconsin,Spring,1,1,24,mid,subscriber
+352,Male,"New York",Winter,1,1,24,mid,subscriber
+397,Male,"South Carolina",Fall,1,1,24,mid,subscriber
+417,Male,Oregon,Spring,1,1,24,mid,subscriber
+444,Male,Hawaii,Summer,1,1,24,mid,subscriber
+492,Male,Vermont,Summer,1,1,24,mid,subscriber
+500,Male,"Rhode Island",Winter,1,1,24,mid,subscriber
+536,Male,"West Virginia",Spring,1,1,24,mid,subscriber
+568,Male,"New Hampshire",Winter,1,1,24,mid,subscriber
+628,Male,Oregon,Winter,1,1,24,mid,subscriber
+682,Male,Louisiana,Winter,1,1,24,mid,subscriber
+757,Male,Montana,Summer,1,1,24,mid,subscriber
+817,Male,Illinois,Summer,1,1,24,mid,subscriber
+850,Male,Missouri,Spring,1,1,24,mid,subscriber
+874,Male,Mississippi,Summer,1,1,24,mid,subscriber
+892,Male,Pennsylvania,Summer,1,1,24,mid,subscriber
+932,Male,Nebraska,Winter,1,1,24,mid,subscriber
+940,Male,"New York",Winter,1,1,24,mid,subscriber
+991,Male,Washington,Spring,1,1,24,mid,subscriber
+1050,Male,Virginia,Fall,1,1,24,mid,subscriber
+1056,Male,Massachusetts,Spring,0,1,24,mid,discount_only
+1103,Male,Texas,Fall,0,1,24,mid,discount_only
+1118,Male,California,Spring,0,1,24,mid,discount_only
+1152,Male,Ohio,Spring,0,1,24,mid,discount_only
+1164,Male,Tennessee,Summer,0,1,24,mid,discount_only
+1178,Male,Iowa,Spring,0,1,24,mid,discount_only
+1251,Male,"New Hampshire",Winter,0,1,24,mid,discount_only
+1377,Male,"New Jersey",Spring,0,1,24,mid,discount_only
+1379,Male,Kentucky,Fall,0,1,24,mid,discount_only
+1422,Male,Pennsylvania,Spring,0,1,24,mid,discount_only
+1439,Male,Washington,Spring,0,1,24,mid,discount_only
+1446,Male,Arkansas,Fall,0,1,24,mid,discount_only
+1476,Male,"Rhode Island",Spring,0,1,24,mid,discount_only
+1500,Male,Georgia,Fall,0,1,24,mid,discount_only
+1544,Male,Wisconsin,Fall,0,1,24,mid,discount_only
+1559,Male,"New Mexico",Fall,0,1,24,mid,discount_only
+1592,Male,"South Dakota",Winter,0,1,24,mid,discount_only
+1601,Male,Montana,Spring,0,1,24,mid,discount_only
+1668,Male,Oklahoma,Winter,0,1,24,mid,discount_only
+1680,Male,Massachusetts,Fall,0,0,24,mid,full_price
+1722,Male,Delaware,Spring,0,0,24,mid,full_price
+1762,Male,Hawaii,Fall,0,0,24,mid,full_price
+1807,Male,"Rhode Island",Fall,0,0,24,mid,full_price
+1814,Male,Illinois,Spring,0,0,24,mid,full_price
+1815,Male,Montana,Summer,0,0,24,mid,full_price
+1873,Male,Alaska,Summer,0,0,24,mid,full_price
+1907,Male,Vermont,Spring,0,0,24,mid,full_price
+1995,Male,Nevada,Fall,0,0,24,mid,full_price
+2092,Male,Washington,Fall,0,0,24,mid,full_price
+2260,Male,Florida,Spring,0,0,24,mid,full_price
+2340,Male,Illinois,Spring,0,0,24,mid,full_price
+2363,Male,Virginia,Fall,0,0,24,mid,full_price
+2370,Male,Vermont,Winter,0,0,24,mid,full_price
+2391,Male,Arizona,Winter,0,0,24,mid,full_price
+2444,Male,"South Dakota",Spring,0,0,24,mid,full_price
+2540,Male,Massachusetts,Fall,0,0,24,mid,full_price
+2559,Male,California,Fall,0,0,24,mid,full_price
+2568,Male,Michigan,Spring,0,0,24,mid,full_price
+2646,Male,Louisiana,Spring,0,0,24,mid,full_price
+2654,Female,Wisconsin,Fall,0,0,24,mid,full_price
+2766,Female,Colorado,Summer,0,0,24,mid,full_price
+2779,Female,Pennsylvania,Spring,0,0,24,mid,full_price
+2791,Female,Maine,Spring,0,0,24,mid,full_price
+2904,Female,Delaware,Spring,0,0,24,mid,full_price
+2991,Female,Illinois,Fall,0,0,24,mid,full_price
+3018,Female,Wisconsin,Summer,0,0,24,mid,full_price
+3033,Female,California,Summer,0,0,24,mid,full_price
+3064,Female,Connecticut,Winter,0,0,24,mid,full_price
+3079,Female,Alaska,Spring,0,0,24,mid,full_price
+3230,Female,Connecticut,Fall,0,0,24,mid,full_price
+3337,Female,Montana,Fall,0,0,24,mid,full_price
+3377,Female,Ohio,Winter,0,0,24,mid,full_price
+3407,Female,Nebraska,Spring,0,0,24,mid,full_price
+3459,Female,"West Virginia",Spring,0,0,24,mid,full_price
+3594,Female,Wyoming,Spring,0,0,24,mid,full_price
+3692,Female,Michigan,Summer,0,0,24,mid,full_price
+3700,Female,Oklahoma,Fall,0,0,24,mid,full_price
+3713,Female,Oregon,Spring,0,0,24,mid,full_price
+2525,Male,Kansas,Spring,0,0,23,mid,full_price
+2556,Male,Idaho,Fall,0,0,23,mid,full_price
+2664,Female,Wisconsin,Fall,0,0,23,mid,full_price
+2827,Female,Florida,Fall,0,0,23,mid,full_price
+2883,Female,Oklahoma,Winter,0,0,23,mid,full_price
+2891,Female,"North Dakota",Winter,0,0,23,mid,full_price
+2901,Female,Maryland,Winter,0,0,23,mid,full_price
+3005,Female,Arizona,Winter,0,0,23,mid,full_price
+3023,Female,Georgia,Fall,0,0,23,mid,full_price
+3031,Female,Maryland,Spring,0,0,23,mid,full_price
+3090,Female,"North Carolina",Fall,0,0,23,mid,full_price
+3205,Female,"New Mexico",Fall,0,0,23,mid,full_price
+3425,Female,Florida,Summer,0,0,23,mid,full_price
+3486,Female,Massachusetts,Winter,0,0,23,mid,full_price
+3532,Female,"North Dakota",Winter,0,0,23,mid,full_price
+3548,Female,Pennsylvania,Summer,0,0,23,mid,full_price
+3611,Female,Texas,Fall,0,0,23,mid,full_price
+3653,Female,Kentucky,Fall,0,0,23,mid,full_price
+3704,Female,Michigan,Fall,0,0,23,mid,full_price
+3759,Female,Indiana,Spring,0,0,23,mid,full_price
+3799,Female,"Rhode Island",Winter,0,0,23,mid,full_price
+3,Male,Massachusetts,Spring,1,1,23,mid,subscriber
+279,Male,Hawaii,Spring,1,1,23,mid,subscriber
+379,Male,Nevada,Winter,1,1,23,mid,subscriber
+434,Male,Alabama,Fall,1,1,23,mid,subscriber
+574,Male,California,Summer,1,1,23,mid,subscriber
+616,Male,Maryland,Summer,1,1,23,mid,subscriber
+642,Male,Alaska,Winter,1,1,23,mid,subscriber
+648,Male,Mississippi,Summer,1,1,23,mid,subscriber
+655,Male,California,Summer,1,1,23,mid,subscriber
+664,Male,Alaska,Fall,1,1,23,mid,subscriber
+710,Male,Massachusetts,Summer,1,1,23,mid,subscriber
+742,Male,"West Virginia",Summer,1,1,23,mid,subscriber
+779,Male,Massachusetts,Summer,1,1,23,mid,subscriber
+823,Male,Mississippi,Winter,1,1,23,mid,subscriber
+853,Male,Florida,Spring,1,1,23,mid,subscriber
+866,Male,Colorado,Winter,1,1,23,mid,subscriber
+868,Male,Colorado,Spring,1,1,23,mid,subscriber
+975,Male,"North Carolina",Spring,1,1,23,mid,subscriber
+1000,Male,"New Mexico",Spring,1,1,23,mid,subscriber
+1086,Male,Utah,Winter,0,1,23,mid,discount_only
+1142,Male,Ohio,Winter,0,1,23,mid,discount_only
+1179,Male,"South Carolina",Spring,0,1,23,mid,discount_only
+1204,Male,Minnesota,Winter,0,1,23,mid,discount_only
+1284,Male,Oregon,Winter,0,1,23,mid,discount_only
+1292,Male,"South Dakota",Spring,0,1,23,mid,discount_only
+1314,Male,Missouri,Summer,0,1,23,mid,discount_only
+1349,Male,Nebraska,Spring,0,1,23,mid,discount_only
+1350,Male,"South Carolina",Spring,0,1,23,mid,discount_only
+1419,Male,Alabama,Summer,0,1,23,mid,discount_only
+1437,Male,Minnesota,Winter,0,1,23,mid,discount_only
+1465,Male,Montana,Winter,0,1,23,mid,discount_only
+1487,Male,Idaho,Spring,0,1,23,mid,discount_only
+1495,Male,Montana,Spring,0,1,23,mid,discount_only
+1560,Male,Oregon,Fall,0,1,23,mid,discount_only
+1563,Male,Alabama,Winter,0,1,23,mid,discount_only
+1740,Male,Minnesota,Winter,0,0,23,mid,full_price
+1745,Male,Michigan,Winter,0,0,23,mid,full_price
+1754,Male,Colorado,Fall,0,0,23,mid,full_price
+1789,Male,Illinois,Summer,0,0,23,mid,full_price
+1935,Male,Michigan,Winter,0,0,23,mid,full_price
+2020,Male,Idaho,Winter,0,0,23,mid,full_price
+2061,Male,Wisconsin,Fall,0,0,23,mid,full_price
+2068,Male,Maryland,Fall,0,0,23,mid,full_price
+2103,Male,Idaho,Spring,0,0,23,mid,full_price
+2203,Male,Alabama,Summer,0,0,23,mid,full_price
+2209,Male,Colorado,Summer,0,0,23,mid,full_price
+2291,Male,Kansas,Winter,0,0,23,mid,full_price
+2346,Male,"New York",Winter,0,0,23,mid,full_price
+2382,Male,Wisconsin,Summer,0,0,23,mid,full_price
+2395,Male,Connecticut,Fall,0,0,23,mid,full_price
+2405,Male,"West Virginia",Winter,0,0,23,mid,full_price
+2458,Male,Delaware,Fall,0,0,23,mid,full_price
+1943,Male,Alabama,Fall,0,0,22,mid,full_price
+2062,Male,Michigan,Summer,0,0,22,mid,full_price
+2073,Male,Massachusetts,Winter,0,0,22,mid,full_price
+2077,Male,Florida,Fall,0,0,22,mid,full_price
+2124,Male,Nebraska,Spring,0,0,22,mid,full_price
+2125,Male,"Rhode Island",Fall,0,0,22,mid,full_price
+2213,Male,Nebraska,Winter,0,0,22,mid,full_price
+2245,Male,"South Carolina",Summer,0,0,22,mid,full_price
+2252,Male,Virginia,Fall,0,0,22,mid,full_price
+2254,Male,Oklahoma,Spring,0,0,22,mid,full_price
+2309,Male,"North Dakota",Winter,0,0,22,mid,full_price
+2328,Male,Alabama,Winter,0,0,22,mid,full_price
+2342,Male,Connecticut,Summer,0,0,22,mid,full_price
+2378,Male,"South Dakota",Fall,0,0,22,mid,full_price
+2380,Male,"South Dakota",Spring,0,0,22,mid,full_price
+2535,Male,Virginia,Fall,0,0,22,mid,full_price
+2562,Male,"New York",Spring,0,0,22,mid,full_price
+2723,Female,Maine,Spring,0,0,22,mid,full_price
+2771,Female,Nebraska,Fall,0,0,22,mid,full_price
+2900,Female,Nebraska,Spring,0,0,22,mid,full_price
+3054,Female,Maine,Winter,0,0,22,mid,full_price
+3223,Female,Texas,Fall,0,0,22,mid,full_price
+3418,Female,Massachusetts,Summer,0,0,22,mid,full_price
+3497,Female,Idaho,Summer,0,0,22,mid,full_price
+3542,Female,Virginia,Winter,0,0,22,mid,full_price
+3546,Female,Connecticut,Spring,0,0,22,mid,full_price
+3579,Female,Georgia,Winter,0,0,22,mid,full_price
+3625,Female,Texas,Fall,0,0,22,mid,full_price
+3754,Female,Louisiana,Winter,0,0,22,mid,full_price
+3787,Female,Tennessee,Fall,0,0,22,mid,full_price
+3874,Female,Louisiana,Summer,0,0,22,mid,full_price
+3884,Female,"North Dakota",Fall,0,0,22,mid,full_price
+22,Male,"North Carolina",Winter,1,1,22,mid,subscriber
+104,Male,"West Virginia",Winter,1,1,22,mid,subscriber
+154,Male,"North Carolina",Winter,1,1,22,mid,subscriber
+282,Male,Oklahoma,Spring,1,1,22,mid,subscriber
+454,Male,Nebraska,Winter,1,1,22,mid,subscriber
+488,Male,Iowa,Winter,1,1,22,mid,subscriber
+511,Male,"West Virginia",Fall,1,1,22,mid,subscriber
+560,Male,Arizona,Fall,1,1,22,mid,subscriber
+579,Male,Maine,Fall,1,1,22,mid,subscriber
+741,Male,"South Dakota",Summer,1,1,22,mid,subscriber
+756,Male,Florida,Spring,1,1,22,mid,subscriber
+837,Male,"West Virginia",Winter,1,1,22,mid,subscriber
+855,Male,California,Spring,1,1,22,mid,subscriber
+911,Male,"South Carolina",Spring,1,1,22,mid,subscriber
+1068,Male,Pennsylvania,Summer,0,1,22,mid,discount_only
+1081,Male,Pennsylvania,Fall,0,1,22,mid,discount_only
+1128,Male,Delaware,Spring,0,1,22,mid,discount_only
+1167,Male,Connecticut,Winter,0,1,22,mid,discount_only
+1244,Male,"New Hampshire",Spring,0,1,22,mid,discount_only
+1401,Male,Nevada,Fall,0,1,22,mid,discount_only
+1485,Male,Nebraska,Summer,0,1,22,mid,discount_only
+1501,Male,Alabama,Summer,0,1,22,mid,discount_only
+1526,Male,Oregon,Winter,0,1,22,mid,discount_only
+1531,Male,"New Mexico",Spring,0,1,22,mid,discount_only
+1539,Male,Illinois,Fall,0,1,22,mid,discount_only
+1600,Male,Delaware,Winter,0,1,22,mid,discount_only
+1615,Male,Kansas,Summer,0,1,22,mid,discount_only
+1649,Male,Oklahoma,Summer,0,1,22,mid,discount_only
+1670,Male,Wisconsin,Winter,0,1,22,mid,discount_only
+1734,Male,"New York",Summer,0,0,22,mid,full_price
+1786,Male,Iowa,Fall,0,0,22,mid,full_price
+1787,Male,Maryland,Spring,0,0,22,mid,full_price
+1793,Male,Iowa,Fall,0,0,22,mid,full_price
+3876,Female,"New Hampshire",Winter,0,0,21,mid,full_price
+62,Male,Texas,Winter,1,1,21,mid,subscriber
+69,Male,Utah,Summer,1,1,21,mid,subscriber
+73,Male,Georgia,Winter,1,1,21,mid,subscriber
+76,Male,Utah,Summer,1,1,21,mid,subscriber
+83,Male,Georgia,Spring,1,1,21,mid,subscriber
+129,Male,California,Spring,1,1,21,mid,subscriber
+147,Male,Colorado,Fall,1,1,21,mid,subscriber
+155,Male,Oklahoma,Fall,1,1,21,mid,subscriber
+156,Male,Maine,Spring,1,1,21,mid,subscriber
+179,Male,Idaho,Fall,1,1,21,mid,subscriber
+217,Male,Massachusetts,Spring,1,1,21,mid,subscriber
+262,Male,California,Winter,1,1,21,mid,subscriber
+269,Male,Georgia,Spring,1,1,21,mid,subscriber
+281,Male,Montana,Fall,1,1,21,mid,subscriber
+310,Male,Minnesota,Spring,1,1,21,mid,subscriber
+340,Male,Pennsylvania,Spring,1,1,21,mid,subscriber
+402,Male,Oklahoma,Fall,1,1,21,mid,subscriber
+424,Male,"New York",Spring,1,1,21,mid,subscriber
+430,Male,Washington,Winter,1,1,21,mid,subscriber
+502,Male,Florida,Spring,1,1,21,mid,subscriber
+557,Male,Montana,Winter,1,1,21,mid,subscriber
+609,Male,Delaware,Fall,1,1,21,mid,subscriber
+615,Male,Idaho,Winter,1,1,21,mid,subscriber
+619,Male,Indiana,Spring,1,1,21,mid,subscriber
+625,Male,"South Carolina",Fall,1,1,21,mid,subscriber
+704,Male,Connecticut,Summer,1,1,21,mid,subscriber
+708,Male,Louisiana,Spring,1,1,21,mid,subscriber
+743,Male,Nevada,Summer,1,1,21,mid,subscriber
+836,Male,Maryland,Summer,1,1,21,mid,subscriber
+907,Male,"South Carolina",Spring,1,1,21,mid,subscriber
+935,Male,Oregon,Spring,1,1,21,mid,subscriber
+939,Male,Wisconsin,Fall,1,1,21,mid,subscriber
+1061,Male,Iowa,Summer,0,1,21,mid,discount_only
+1063,Male,Ohio,Fall,0,1,21,mid,discount_only
+1166,Male,Wisconsin,Winter,0,1,21,mid,discount_only
+1224,Male,Kansas,Winter,0,1,21,mid,discount_only
+1295,Male,Texas,Summer,0,1,21,mid,discount_only
+1302,Male,Maine,Fall,0,1,21,mid,discount_only
+1355,Male,Maryland,Spring,0,1,21,mid,discount_only
+1418,Male,Montana,Spring,0,1,21,mid,discount_only
+1435,Male,"New York",Summer,0,1,21,mid,discount_only
+1554,Male,Delaware,Spring,0,1,21,mid,discount_only
+1567,Male,Wyoming,Winter,0,1,21,mid,discount_only
+1587,Male,Oklahoma,Fall,0,1,21,mid,discount_only
+1599,Male,California,Fall,0,1,21,mid,discount_only
+1645,Male,"North Carolina",Summer,0,1,21,mid,discount_only
+1662,Male,Iowa,Summer,0,1,21,mid,discount_only
+1676,Male,Colorado,Spring,0,1,21,mid,discount_only
+1725,Male,Delaware,Winter,0,0,21,mid,full_price
+1795,Male,Ohio,Spring,0,0,21,mid,full_price
+1865,Male,Wyoming,Fall,0,0,21,mid,full_price
+1903,Male,"New Mexico",Spring,0,0,21,mid,full_price
+1984,Male,Georgia,Summer,0,0,21,mid,full_price
+2091,Male,Massachusetts,Winter,0,0,21,mid,full_price
+2104,Male,Indiana,Summer,0,0,21,mid,full_price
+2129,Male,"New Mexico",Fall,0,0,21,mid,full_price
+2143,Male,"North Dakota",Winter,0,0,21,mid,full_price
+2161,Male,"West Virginia",Winter,0,0,21,mid,full_price
+2253,Male,Nebraska,Summer,0,0,21,mid,full_price
+2302,Male,Maine,Winter,0,0,21,mid,full_price
+2323,Male,Connecticut,Spring,0,0,21,mid,full_price
+2339,Male,Georgia,Fall,0,0,21,mid,full_price
+2351,Male,Hawaii,Winter,0,0,21,mid,full_price
+2374,Male,Michigan,Spring,0,0,21,mid,full_price
+2520,Male,Michigan,Spring,0,0,21,mid,full_price
+2524,Male,"New Jersey",Spring,0,0,21,mid,full_price
+2560,Male,Mississippi,Winter,0,0,21,mid,full_price
+2622,Male,Maine,Winter,0,0,21,mid,full_price
+2681,Female,Nebraska,Fall,0,0,21,mid,full_price
+2684,Female,Montana,Summer,0,0,21,mid,full_price
+2717,Female,Colorado,Spring,0,0,21,mid,full_price
+2747,Female,Ohio,Fall,0,0,21,mid,full_price
+2748,Female,"West Virginia",Winter,0,0,21,mid,full_price
+2755,Female,"New Jersey",Summer,0,0,21,mid,full_price
+2797,Female,Oklahoma,Winter,0,0,21,mid,full_price
+2837,Female,Wyoming,Winter,0,0,21,mid,full_price
+2890,Female,Minnesota,Fall,0,0,21,mid,full_price
+2962,Female,"New Hampshire",Fall,0,0,21,mid,full_price
+2986,Female,Hawaii,Summer,0,0,21,mid,full_price
+3019,Female,Texas,Summer,0,0,21,mid,full_price
+3076,Female,Utah,Winter,0,0,21,mid,full_price
+3100,Female,Michigan,Fall,0,0,21,mid,full_price
+3120,Female,Louisiana,Winter,0,0,21,mid,full_price
+3148,Female,"North Dakota",Winter,0,0,21,mid,full_price
+3197,Female,Wisconsin,Winter,0,0,21,mid,full_price
+3213,Female,Wyoming,Winter,0,0,21,mid,full_price
+3263,Female,Indiana,Spring,0,0,21,mid,full_price
+3335,Female,California,Summer,0,0,21,mid,full_price
+3389,Female,"South Dakota",Spring,0,0,21,mid,full_price
+3424,Female,Massachusetts,Spring,0,0,21,mid,full_price
+3457,Female,Texas,Fall,0,0,21,mid,full_price
+3460,Female,Ohio,Fall,0,0,21,mid,full_price
+3484,Female,Texas,Winter,0,0,21,mid,full_price
+3512,Female,Mississippi,Summer,0,0,21,mid,full_price
+3539,Female,Iowa,Spring,0,0,21,mid,full_price
+99,Male,"New York",Spring,1,1,20,mid,subscriber
+114,Male,"New Jersey",Winter,1,1,20,mid,subscriber
+247,Male,Nevada,Spring,1,1,20,mid,subscriber
+257,Male,"South Dakota",Spring,1,1,20,mid,subscriber
+462,Male,Ohio,Winter,1,1,20,mid,subscriber
+521,Male,"South Carolina",Spring,1,1,20,mid,subscriber
+571,Male,Iowa,Fall,1,1,20,mid,subscriber
+575,Male,Maine,Fall,1,1,20,mid,subscriber
+585,Male,Indiana,Spring,1,1,20,mid,subscriber
+659,Male,Louisiana,Fall,1,1,20,mid,subscriber
+727,Male,"North Dakota",Summer,1,1,20,mid,subscriber
+734,Male,"Rhode Island",Fall,1,1,20,mid,subscriber
+801,Male,Utah,Summer,1,1,20,mid,subscriber
+900,Male,"Rhode Island",Summer,1,1,20,mid,subscriber
+931,Male,Hawaii,Fall,1,1,20,mid,subscriber
+961,Male,Louisiana,Spring,1,1,20,mid,subscriber
+995,Male,"New York",Fall,1,1,20,mid,subscriber
+1058,Male,Wisconsin,Spring,0,1,20,mid,discount_only
+1093,Male,"South Dakota",Spring,0,1,20,mid,discount_only
+1132,Male,Illinois,Spring,0,1,20,mid,discount_only
+1205,Male,Florida,Spring,0,1,20,mid,discount_only
+1271,Male,"West Virginia",Fall,0,1,20,mid,discount_only
+1283,Male,"New Hampshire",Winter,0,1,20,mid,discount_only
+1288,Male,Utah,Winter,0,1,20,mid,discount_only
+1331,Male,Vermont,Fall,0,1,20,mid,discount_only
+1358,Male,Texas,Summer,0,1,20,mid,discount_only
+1388,Male,Maryland,Winter,0,1,20,mid,discount_only
+1404,Male,Georgia,Spring,0,1,20,mid,discount_only
+1450,Male,"New York",Winter,0,1,20,mid,discount_only
+1474,Male,Wisconsin,Fall,0,1,20,mid,discount_only
+1503,Male,Massachusetts,Summer,0,1,20,mid,discount_only
+1553,Male,"New Mexico",Spring,0,1,20,mid,discount_only
+1647,Male,Nebraska,Summer,0,1,20,mid,discount_only
+1671,Male,Utah,Fall,0,1,20,mid,discount_only
+1695,Male,Mississippi,Summer,0,0,20,mid,full_price
+1742,Male,Delaware,Winter,0,0,20,mid,full_price
+1818,Male,Delaware,Summer,0,0,20,mid,full_price
+1868,Male,Delaware,Fall,0,0,20,mid,full_price
+1877,Male,Illinois,Fall,0,0,20,mid,full_price
+1920,Male,Virginia,Summer,0,0,20,mid,full_price
+1940,Male,Ohio,Winter,0,0,20,mid,full_price
+1957,Male,Oklahoma,Winter,0,0,20,mid,full_price
+1963,Male,Iowa,Fall,0,0,20,mid,full_price
+2017,Male,Maine,Winter,0,0,20,mid,full_price
+2019,Male,Arkansas,Fall,0,0,20,mid,full_price
+2099,Male,Louisiana,Summer,0,0,20,mid,full_price
+2138,Male,Indiana,Winter,0,0,20,mid,full_price
+2188,Male,Idaho,Spring,0,0,20,mid,full_price
+2215,Male,Idaho,Fall,0,0,20,mid,full_price
+2219,Male,Idaho,Winter,0,0,20,mid,full_price
+2285,Male,Iowa,Fall,0,0,20,mid,full_price
+2397,Male,Oregon,Spring,0,0,20,mid,full_price
+2466,Male,Texas,Spring,0,0,20,mid,full_price
+2513,Male,"North Dakota",Summer,0,0,20,mid,full_price
+2523,Male,Massachusetts,Winter,0,0,20,mid,full_price
+2526,Male,Kentucky,Winter,0,0,20,mid,full_price
+2631,Male,Maine,Spring,0,0,20,mid,full_price
+2635,Male,"North Carolina",Summer,0,0,20,mid,full_price
+2642,Male,Vermont,Winter,0,0,20,mid,full_price
+2662,Female,Michigan,Fall,0,0,20,mid,full_price
+2714,Female,Mississippi,Fall,0,0,20,mid,full_price
+2970,Female,Vermont,Fall,0,0,20,mid,full_price
+2978,Female,Washington,Winter,0,0,20,mid,full_price
+3062,Female,"South Dakota",Fall,0,0,20,mid,full_price
+3083,Female,Utah,Spring,0,0,20,mid,full_price
+3097,Female,Kansas,Winter,0,0,20,mid,full_price
+3107,Female,Alabama,Winter,0,0,20,mid,full_price
+3129,Female,Arkansas,Fall,0,0,20,mid,full_price
+3193,Female,Iowa,Fall,0,0,20,mid,full_price
+3246,Female,Kansas,Fall,0,0,20,mid,full_price
+3285,Female,Kentucky,Spring,0,0,20,mid,full_price
+3345,Female,Washington,Fall,0,0,20,mid,full_price
+3408,Female,Alabama,Spring,0,0,20,mid,full_price
+3429,Female,Washington,Fall,0,0,20,mid,full_price
+3432,Female,"New Mexico",Summer,0,0,20,mid,full_price
+3447,Female,Louisiana,Spring,0,0,20,mid,full_price
+3536,Female,Mississippi,Summer,0,0,20,mid,full_price
+3552,Female,Montana,Spring,0,0,20,mid,full_price
+3608,Female,"New Mexico",Fall,0,0,20,mid,full_price
+3668,Female,Washington,Fall,0,0,20,mid,full_price
+3672,Female,Illinois,Summer,0,0,20,mid,full_price
+3798,Female,California,Summer,0,0,20,mid,full_price
+3872,Female,Minnesota,Fall,0,0,20,mid,full_price
+1897,Male,Nevada,Fall,0,0,19,mid,full_price
+1909,Male,Georgia,Winter,0,0,19,mid,full_price
+1999,Male,Vermont,Fall,0,0,19,mid,full_price
+2003,Male,"New York",Summer,0,0,19,mid,full_price
+2095,Male,"South Carolina",Spring,0,0,19,mid,full_price
+2149,Male,Nebraska,Winter,0,0,19,mid,full_price
+2249,Male,"Rhode Island",Winter,0,0,19,mid,full_price
+2251,Male,Colorado,Summer,0,0,19,mid,full_price
+2313,Male,Vermont,Summer,0,0,19,mid,full_price
+2325,Male,Oregon,Winter,0,0,19,mid,full_price
+2462,Male,Pennsylvania,Summer,0,0,19,mid,full_price
+2475,Male,"North Carolina",Fall,0,0,19,mid,full_price
+2507,Male,"New York",Spring,0,0,19,mid,full_price
+2577,Male,"New Hampshire",Winter,0,0,19,mid,full_price
+2586,Male,Wisconsin,Fall,0,0,19,mid,full_price
+2625,Male,"South Dakota",Summer,0,0,19,mid,full_price
+2708,Female,Nebraska,Fall,0,0,19,mid,full_price
+2718,Female,Nebraska,Winter,0,0,19,mid,full_price
+2812,Female,Ohio,Fall,0,0,19,mid,full_price
+2820,Female,Georgia,Spring,0,0,19,mid,full_price
+2834,Female,Arkansas,Fall,0,0,19,mid,full_price
+2867,Female,Connecticut,Summer,0,0,19,mid,full_price
+2903,Female,"North Carolina",Spring,0,0,19,mid,full_price
+3003,Female,Louisiana,Fall,0,0,19,mid,full_price
+3009,Female,"New Mexico",Winter,0,0,19,mid,full_price
+3147,Female,Virginia,Winter,0,0,19,mid,full_price
+3233,Female,Massachusetts,Spring,0,0,19,mid,full_price
+3289,Female,"South Carolina",Spring,0,0,19,mid,full_price
+3310,Female,Massachusetts,Summer,0,0,19,mid,full_price
+3354,Female,Ohio,Fall,0,0,19,mid,full_price
+3580,Female,Arizona,Fall,0,0,19,mid,full_price
+3591,Female,"South Dakota",Fall,0,0,19,mid,full_price
+3599,Female,Connecticut,Spring,0,0,19,mid,full_price
+3615,Female,Delaware,Spring,0,0,19,mid,full_price
+3708,Female,Illinois,Fall,0,0,19,mid,full_price
+3765,Female,"South Dakota",Fall,0,0,19,mid,full_price
+3853,Female,Mississippi,Fall,0,0,19,mid,full_price
+3871,Female,Ohio,Fall,0,0,19,mid,full_price
+8,Male,Louisiana,Winter,1,1,19,mid,subscriber
+44,Male,Ohio,Fall,1,1,19,mid,subscriber
+295,Male,"New Jersey",Spring,1,1,19,mid,subscriber
+297,Male,Indiana,Spring,1,1,19,mid,subscriber
+312,Male,"Rhode Island",Winter,1,1,19,mid,subscriber
+381,Male,"New Hampshire",Fall,1,1,19,mid,subscriber
+391,Male,Indiana,Winter,1,1,19,mid,subscriber
+427,Male,Louisiana,Winter,1,1,19,mid,subscriber
+451,Male,Connecticut,Summer,1,1,19,mid,subscriber
+494,Male,Nevada,Summer,1,1,19,mid,subscriber
+517,Male,"West Virginia",Fall,1,1,19,mid,subscriber
+527,Male,"New Jersey",Winter,1,1,19,mid,subscriber
+598,Male,Alaska,Summer,1,1,19,mid,subscriber
+612,Male,California,Winter,1,1,19,mid,subscriber
+633,Male,Wyoming,Winter,1,1,19,mid,subscriber
+647,Male,Indiana,Spring,1,1,19,mid,subscriber
+656,Male,Mississippi,Fall,1,1,19,mid,subscriber
+709,Male,Kentucky,Summer,1,1,19,mid,subscriber
+721,Male,"New Mexico",Fall,1,1,19,mid,subscriber
+852,Male,Massachusetts,Summer,1,1,19,mid,subscriber
+899,Male,Nevada,Spring,1,1,19,mid,subscriber
+967,Male,Kentucky,Spring,1,1,19,mid,subscriber
+1049,Male,Maine,Fall,1,1,19,mid,subscriber
+1051,Male,Florida,Winter,1,1,19,mid,subscriber
+1175,Male,Michigan,Winter,0,1,19,mid,discount_only
+1185,Male,"South Carolina",Fall,0,1,19,mid,discount_only
+1228,Male,Illinois,Spring,0,1,19,mid,discount_only
+1313,Male,Missouri,Winter,0,1,19,mid,discount_only
+1318,Male,Kentucky,Spring,0,1,19,mid,discount_only
+1319,Male,Connecticut,Spring,0,1,19,mid,discount_only
+1321,Male,California,Fall,0,1,19,mid,discount_only
+1338,Male,Tennessee,Spring,0,1,19,mid,discount_only
+1540,Male,Hawaii,Spring,0,1,19,mid,discount_only
+1550,Male,Kansas,Spring,0,1,19,mid,discount_only
+1705,Male,Idaho,Summer,0,0,19,mid,full_price
+1710,Male,Indiana,Winter,0,0,19,mid,full_price
+1712,Male,"North Carolina",Spring,0,0,19,mid,full_price
+1728,Male,Virginia,Spring,0,0,19,mid,full_price
+1834,Male,Louisiana,Spring,0,0,19,mid,full_price
+1862,Male,"South Dakota",Fall,0,0,19,mid,full_price
+3725,Female,Colorado,Winter,0,0,18,mid,full_price
+3790,Female,"North Dakota",Summer,0,0,18,mid,full_price
+40,Male,Arizona,Summer,1,1,18,mid,subscriber
+65,Male,Alabama,Fall,1,1,18,mid,subscriber
+92,Male,"South Carolina",Winter,1,1,18,mid,subscriber
+204,Male,Indiana,Fall,1,1,18,mid,subscriber
+232,Male,Tennessee,Spring,1,1,18,mid,subscriber
+250,Male,Alaska,Fall,1,1,18,mid,subscriber
+288,Male,Delaware,Spring,1,1,18,mid,subscriber
+361,Male,"Rhode Island",Summer,1,1,18,mid,subscriber
+368,Male,Tennessee,Spring,1,1,18,mid,subscriber
+421,Male,"North Carolina",Spring,1,1,18,mid,subscriber
+446,Male,Iowa,Fall,1,1,18,mid,subscriber
+476,Male,Ohio,Summer,1,1,18,mid,subscriber
+553,Male,Missouri,Fall,1,1,18,mid,subscriber
+705,Male,Idaho,Spring,1,1,18,mid,subscriber
+758,Male,Minnesota,Fall,1,1,18,mid,subscriber
+789,Male,"Rhode Island",Summer,1,1,18,mid,subscriber
+835,Male,Nevada,Summer,1,1,18,mid,subscriber
+841,Male,Alabama,Summer,1,1,18,mid,subscriber
+882,Male,"South Carolina",Summer,1,1,18,mid,subscriber
+922,Male,"South Dakota",Summer,1,1,18,mid,subscriber
+938,Male,Iowa,Summer,1,1,18,mid,subscriber
+955,Male,Louisiana,Fall,1,1,18,mid,subscriber
+1025,Male,Pennsylvania,Summer,1,1,18,mid,subscriber
+1194,Male,Alaska,Fall,0,1,18,mid,discount_only
+1213,Male,Pennsylvania,Summer,0,1,18,mid,discount_only
+1225,Male,Illinois,Summer,0,1,18,mid,discount_only
+1227,Male,Ohio,Fall,0,1,18,mid,discount_only
+1248,Male,Virginia,Spring,0,1,18,mid,discount_only
+1280,Male,Maryland,Fall,0,1,18,mid,discount_only
+1305,Male,Montana,Spring,0,1,18,mid,discount_only
+1366,Male,Indiana,Winter,0,1,18,mid,discount_only
+1411,Male,Tennessee,Summer,0,1,18,mid,discount_only
+1460,Male,Maine,Winter,0,1,18,mid,discount_only
+1477,Male,Wyoming,Fall,0,1,18,mid,discount_only
+1513,Male,Wisconsin,Winter,0,1,18,mid,discount_only
+1555,Male,Utah,Winter,0,1,18,mid,discount_only
+1639,Male,Tennessee,Spring,0,1,18,mid,discount_only
+1743,Male,Kansas,Spring,0,0,18,mid,full_price
+1755,Male,Massachusetts,Fall,0,0,18,mid,full_price
+1813,Male,Nevada,Summer,0,0,18,mid,full_price
+1997,Male,"South Dakota",Summer,0,0,18,mid,full_price
+2152,Male,Vermont,Fall,0,0,18,mid,full_price
+2214,Male,Hawaii,Fall,0,0,18,mid,full_price
+2226,Male,Washington,Spring,0,0,18,mid,full_price
+2237,Male,Louisiana,Winter,0,0,18,mid,full_price
+2239,Male,Florida,Winter,0,0,18,mid,full_price
+2241,Male,California,Winter,0,0,18,mid,full_price
+2248,Male,Florida,Summer,0,0,18,mid,full_price
+2278,Male,Alabama,Summer,0,0,18,mid,full_price
+2376,Male,Virginia,Fall,0,0,18,mid,full_price
+2522,Male,Minnesota,Fall,0,0,18,mid,full_price
+2610,Male,Arkansas,Summer,0,0,18,mid,full_price
+2689,Female,"West Virginia",Spring,0,0,18,mid,full_price
+2691,Female,"New Mexico",Summer,0,0,18,mid,full_price
+2693,Female,Washington,Spring,0,0,18,mid,full_price
+2702,Female,Idaho,Summer,0,0,18,mid,full_price
+2756,Female,Nevada,Winter,0,0,18,mid,full_price
+2864,Female,Connecticut,Fall,0,0,18,mid,full_price
+2994,Female,Kansas,Spring,0,0,18,mid,full_price
+3012,Female,Nevada,Summer,0,0,18,mid,full_price
+3036,Female,Kentucky,Spring,0,0,18,mid,full_price
+3108,Female,Hawaii,Winter,0,0,18,mid,full_price
+3157,Female,Montana,Winter,0,0,18,mid,full_price
+3217,Female,Illinois,Winter,0,0,18,mid,full_price
+3225,Female,Delaware,Winter,0,0,18,mid,full_price
+3236,Female,Kansas,Summer,0,0,18,mid,full_price
+3279,Female,Montana,Summer,0,0,18,mid,full_price
+3293,Female,Missouri,Spring,0,0,18,mid,full_price
+3300,Female,"South Dakota",Spring,0,0,18,mid,full_price
+3312,Female,Florida,Summer,0,0,18,mid,full_price
+3352,Female,"New Hampshire",Spring,0,0,18,mid,full_price
+3378,Female,Kentucky,Winter,0,0,18,mid,full_price
+3401,Female,Nevada,Fall,0,0,18,mid,full_price
+3475,Female,Maine,Winter,0,0,18,mid,full_price
+3544,Female,Colorado,Winter,0,0,18,mid,full_price
+3593,Female,"New Jersey",Spring,0,0,18,mid,full_price
+3598,Female,"New Mexico",Summer,0,0,18,mid,full_price
+3645,Female,Arkansas,Winter,0,0,18,mid,full_price
+3657,Female,"North Dakota",Spring,0,0,18,mid,full_price
+3659,Female,Mississippi,Fall,0,0,18,mid,full_price
+3669,Female,Michigan,Summer,0,0,18,mid,full_price
+3696,Female,Florida,Fall,0,0,18,mid,full_price
+19,Male,Montana,Summer,1,1,17,low,subscriber
+58,Male,"West Virginia",Summer,1,1,17,low,subscriber
+61,Male,Idaho,Summer,1,1,17,low,subscriber
+151,Male,California,Fall,1,1,17,low,subscriber
+208,Male,"Rhode Island",Summer,1,1,17,low,subscriber
+209,Male,Wisconsin,Spring,1,1,17,low,subscriber
+266,Male,Michigan,Spring,1,1,17,low,subscriber
+315,Male,"New Jersey",Summer,1,1,17,low,subscriber
+349,Male,"South Carolina",Fall,1,1,17,low,subscriber
+510,Male,Delaware,Summer,1,1,17,low,subscriber
+520,Male,Minnesota,Summer,1,1,17,low,subscriber
+534,Male,"North Carolina",Spring,1,1,17,low,subscriber
+606,Male,California,Winter,1,1,17,low,subscriber
+753,Male,Ohio,Fall,1,1,17,low,subscriber
+826,Male,Nebraska,Fall,1,1,17,low,subscriber
+920,Male,Massachusetts,Winter,1,1,17,low,subscriber
+1045,Male,Oregon,Summer,1,1,17,low,subscriber
+1148,Male,Tennessee,Winter,0,1,17,low,discount_only
+1199,Male,"New Jersey",Summer,0,1,17,low,discount_only
+1323,Male,Washington,Winter,0,1,17,low,discount_only
+1327,Male,Texas,Spring,0,1,17,low,discount_only
+1455,Male,Georgia,Winter,0,1,17,low,discount_only
+1537,Male,Michigan,Summer,0,1,17,low,discount_only
+1545,Male,Arkansas,Spring,0,1,17,low,discount_only
+1547,Male,Oregon,Summer,0,1,17,low,discount_only
+1604,Male,Iowa,Summer,0,1,17,low,discount_only
+1759,Male,Pennsylvania,Winter,0,0,17,low,full_price
+1774,Male,"West Virginia",Summer,0,0,17,low,full_price
+1994,Male,Arkansas,Spring,0,0,17,low,full_price
+2045,Male,Missouri,Spring,0,0,17,low,full_price
+2059,Male,Washington,Winter,0,0,17,low,full_price
+2081,Male,"South Dakota",Fall,0,0,17,low,full_price
+2390,Male,Kansas,Spring,0,0,17,low,full_price
+2459,Male,Texas,Fall,0,0,17,low,full_price
+2503,Male,Idaho,Spring,0,0,17,low,full_price
+2558,Male,Oklahoma,Spring,0,0,17,low,full_price
+2561,Male,California,Spring,0,0,17,low,full_price
+2682,Female,Massachusetts,Summer,0,0,17,low,full_price
+2722,Female,Minnesota,Spring,0,0,17,low,full_price
+2729,Female,Florida,Winter,0,0,17,low,full_price
+2744,Female,"New Jersey",Fall,0,0,17,low,full_price
+2835,Female,Texas,Fall,0,0,17,low,full_price
+2929,Female,Alabama,Spring,0,0,17,low,full_price
+3007,Female,Utah,Summer,0,0,17,low,full_price
+3044,Female,Illinois,Fall,0,0,17,low,full_price
+3070,Female,Delaware,Spring,0,0,17,low,full_price
+3094,Female,Pennsylvania,Summer,0,0,17,low,full_price
+3106,Female,Oregon,Fall,0,0,17,low,full_price
+3153,Female,"North Carolina",Fall,0,0,17,low,full_price
+3243,Female,Oregon,Fall,0,0,17,low,full_price
+3320,Female,"North Dakota",Summer,0,0,17,low,full_price
+3431,Female,Montana,Winter,0,0,17,mid,full_price
+3540,Female,"New York",Spring,0,0,17,mid,full_price
+3605,Female,Louisiana,Fall,0,0,17,mid,full_price
+3635,Female,Ohio,Winter,0,0,17,mid,full_price
+3636,Female,Colorado,Fall,0,0,17,mid,full_price
+3641,Female,Minnesota,Spring,0,0,17,mid,full_price
+3684,Female,Mississippi,Winter,0,0,17,mid,full_price
+3686,Female,Tennessee,Summer,0,0,17,mid,full_price
+3687,Female,Louisiana,Spring,0,0,17,mid,full_price
+3707,Female,Kansas,Spring,0,0,17,mid,full_price
+3728,Female,Maine,Summer,0,0,17,mid,full_price
+3784,Female,Maine,Summer,0,0,17,mid,full_price
+3823,Female,Kansas,Spring,0,0,17,mid,full_price
+3834,Female,Arizona,Summer,0,0,17,mid,full_price
+3835,Female,Tennessee,Winter,0,0,17,mid,full_price
+3882,Female,Georgia,Spring,0,0,17,mid,full_price
+2023,Male,Alabama,Winter,0,0,16,low,full_price
+2054,Male,Wyoming,Spring,0,0,16,low,full_price
+2080,Male,Montana,Summer,0,0,16,low,full_price
+2116,Male,"Rhode Island",Winter,0,0,16,low,full_price
+2185,Male,Nevada,Spring,0,0,16,low,full_price
+2220,Male,Minnesota,Fall,0,0,16,low,full_price
+2261,Male,Missouri,Fall,0,0,16,low,full_price
+2294,Male,Georgia,Fall,0,0,16,low,full_price
+2343,Male,Tennessee,Fall,0,0,16,low,full_price
+2349,Male,Maine,Spring,0,0,16,low,full_price
+2434,Male,Oregon,Spring,0,0,16,low,full_price
+2488,Male,Montana,Spring,0,0,16,low,full_price
+2521,Male,Illinois,Summer,0,0,16,low,full_price
+2548,Male,Mississippi,Summer,0,0,16,low,full_price
+2715,Female,Iowa,Winter,0,0,16,low,full_price
+2749,Female,Virginia,Spring,0,0,16,low,full_price
+2776,Female,Montana,Fall,0,0,16,low,full_price
+2870,Female,Georgia,Summer,0,0,16,low,full_price
+2923,Female,Kentucky,Winter,0,0,16,low,full_price
+2987,Female,Arizona,Summer,0,0,16,low,full_price
+3013,Female,Idaho,Fall,0,0,16,low,full_price
+3122,Female,Louisiana,Fall,0,0,16,low,full_price
+3146,Female,Texas,Spring,0,0,16,low,full_price
+3165,Female,Arizona,Winter,0,0,16,low,full_price
+3200,Female,Maine,Winter,0,0,16,low,full_price
+3221,Female,"North Dakota",Fall,0,0,16,low,full_price
+3235,Female,Washington,Winter,0,0,16,low,full_price
+3290,Female,Montana,Summer,0,0,16,low,full_price
+3326,Female,Alaska,Fall,0,0,16,low,full_price
+3386,Female,"Rhode Island",Winter,0,0,16,low,full_price
+3414,Female,Delaware,Winter,0,0,16,low,full_price
+3498,Female,Colorado,Spring,0,0,16,low,full_price
+3516,Female,"South Dakota",Winter,0,0,16,low,full_price
+3677,Female,Wisconsin,Spring,0,0,16,low,full_price
+3832,Female,Nevada,Spring,0,0,16,low,full_price
+25,Male,Florida,Fall,1,1,16,low,subscriber
+31,Male,"North Carolina",Winter,1,1,16,low,subscriber
+259,Male,Alabama,Spring,1,1,16,low,subscriber
+271,Male,"North Dakota",Fall,1,1,16,low,subscriber
+284,Male,Montana,Fall,1,1,16,low,subscriber
+337,Male,"Rhode Island",Fall,1,1,16,low,subscriber
+338,Male,"New Mexico",Winter,1,1,16,low,subscriber
+339,Male,Massachusetts,Winter,1,1,16,low,subscriber
+358,Male,Arkansas,Spring,1,1,16,low,subscriber
+469,Male,Georgia,Fall,1,1,16,low,subscriber
+519,Male,Oregon,Fall,1,1,16,low,subscriber
+537,Male,Illinois,Fall,1,1,16,low,subscriber
+564,Male,Idaho,Fall,1,1,16,low,subscriber
+787,Male,Indiana,Winter,1,1,16,low,subscriber
+794,Male,Alabama,Summer,1,1,16,low,subscriber
+906,Male,Mississippi,Spring,1,1,16,low,subscriber
+917,Male,Illinois,Spring,1,1,16,low,subscriber
+1138,Male,"New Mexico",Winter,0,1,16,low,discount_only
+1168,Male,"New Jersey",Summer,0,1,16,low,discount_only
+1207,Male,Mississippi,Fall,0,1,16,low,discount_only
+1210,Male,Pennsylvania,Winter,0,1,16,low,discount_only
+1226,Male,"North Carolina",Fall,0,1,16,low,discount_only
+1273,Male,Wisconsin,Winter,0,1,16,low,discount_only
+1297,Male,"South Dakota",Spring,0,1,16,low,discount_only
+1333,Male,Alaska,Spring,0,1,16,low,discount_only
+1383,Male,Michigan,Winter,0,1,16,low,discount_only
+1468,Male,Ohio,Winter,0,1,16,low,discount_only
+1498,Male,Michigan,Spring,0,1,16,low,discount_only
+1534,Male,"New Hampshire",Summer,0,1,16,low,discount_only
+1573,Male,Washington,Summer,0,1,16,low,discount_only
+1643,Male,Mississippi,Spring,0,1,16,low,discount_only
+1718,Male,Hawaii,Summer,0,0,16,low,full_price
+1735,Male,Missouri,Spring,0,0,16,low,full_price
+1811,Male,Maryland,Fall,0,0,16,low,full_price
+1870,Male,"West Virginia",Spring,0,0,16,low,full_price
+43,Male,Tennessee,Spring,1,1,15,low,subscriber
+90,Male,California,Fall,1,1,15,low,subscriber
+195,Male,Missouri,Spring,1,1,15,low,subscriber
+202,Male,Missouri,Fall,1,1,15,low,subscriber
+254,Male,Oklahoma,Winter,1,1,15,low,subscriber
+265,Male,Colorado,Fall,1,1,15,low,subscriber
+334,Male,Alaska,Winter,1,1,15,low,subscriber
+406,Male,"South Carolina",Summer,1,1,15,low,subscriber
+412,Male,Michigan,Summer,1,1,15,low,subscriber
+447,Male,"West Virginia",Summer,1,1,15,low,subscriber
+475,Male,Arkansas,Summer,1,1,15,low,subscriber
+554,Male,Florida,Winter,1,1,15,low,subscriber
+646,Male,Oklahoma,Summer,1,1,15,low,subscriber
+696,Male,Nevada,Summer,1,1,15,low,subscriber
+783,Male,Hawaii,Summer,1,1,15,low,subscriber
+808,Male,"New York",Winter,1,1,15,low,subscriber
+941,Male,Colorado,Spring,1,1,15,low,subscriber
+972,Male,Indiana,Summer,1,1,15,low,subscriber
+1017,Male,Idaho,Summer,1,1,15,low,subscriber
+1026,Male,Nebraska,Winter,1,1,15,low,subscriber
+1172,Male,Louisiana,Spring,0,1,15,low,discount_only
+1216,Male,Oregon,Winter,0,1,15,low,discount_only
+1243,Male,Nevada,Summer,0,1,15,low,discount_only
+1324,Male,"New York",Spring,0,1,15,low,discount_only
+1347,Male,Mississippi,Winter,0,1,15,low,discount_only
+1407,Male,Washington,Spring,0,1,15,low,discount_only
+1471,Male,California,Spring,0,1,15,low,discount_only
+1491,Male,Louisiana,Spring,0,1,15,low,discount_only
+1597,Male,Mississippi,Fall,0,1,15,low,discount_only
+1606,Male,Connecticut,Winter,0,1,15,low,discount_only
+1673,Male,"South Carolina",Fall,0,1,15,low,discount_only
+1715,Male,"South Dakota",Summer,0,0,15,low,full_price
+1885,Male,Arizona,Summer,0,0,15,low,full_price
+1991,Male,Connecticut,Spring,0,0,15,low,full_price
+2050,Male,"Rhode Island",Fall,0,0,15,low,full_price
+2063,Male,"South Carolina",Fall,0,0,15,low,full_price
+2112,Male,Missouri,Spring,0,0,15,low,full_price
+2133,Male,Vermont,Fall,0,0,15,low,full_price
+2217,Male,Vermont,Winter,0,0,15,low,full_price
+2269,Male,Georgia,Spring,0,0,15,low,full_price
+2311,Male,Virginia,Spring,0,0,15,low,full_price
+2445,Male,"West Virginia",Fall,0,0,15,low,full_price
+2492,Male,"North Carolina",Spring,0,0,15,low,full_price
+2623,Male,"New Hampshire",Spring,0,0,15,low,full_price
+2675,Female,Florida,Fall,0,0,15,low,full_price
+2750,Female,Vermont,Spring,0,0,15,low,full_price
+2847,Female,Oklahoma,Fall,0,0,15,low,full_price
+2909,Female,Texas,Winter,0,0,15,low,full_price
+2928,Female,Missouri,Summer,0,0,15,low,full_price
+2938,Female,"West Virginia",Spring,0,0,15,low,full_price
+2939,Female,Maine,Fall,0,0,15,low,full_price
+2950,Female,Iowa,Spring,0,0,15,low,full_price
+2955,Female,"South Dakota",Winter,0,0,15,low,full_price
+3011,Female,Ohio,Winter,0,0,15,low,full_price
+3020,Female,Utah,Winter,0,0,15,low,full_price
+3057,Female,"New Jersey",Spring,0,0,15,low,full_price
+3091,Female,Texas,Summer,0,0,15,low,full_price
+3149,Female,"West Virginia",Fall,0,0,15,low,full_price
+3251,Female,Minnesota,Spring,0,0,15,low,full_price
+3295,Female,"South Carolina",Spring,0,0,15,low,full_price
+3296,Female,"West Virginia",Summer,0,0,15,low,full_price
+3319,Female,"North Dakota",Summer,0,0,15,low,full_price
+3349,Female,"New Hampshire",Winter,0,0,15,low,full_price
+3351,Female,Mississippi,Fall,0,0,15,low,full_price
+3355,Female,Maryland,Fall,0,0,15,low,full_price
+3396,Female,Colorado,Winter,0,0,15,low,full_price
+3416,Female,"New York",Fall,0,0,15,low,full_price
+3442,Female,Tennessee,Fall,0,0,15,low,full_price
+3455,Female,Louisiana,Fall,0,0,15,low,full_price
+3473,Female,Georgia,Summer,0,0,15,low,full_price
+3492,Female,Maine,Winter,0,0,15,low,full_price
+3572,Female,"North Dakota",Summer,0,0,15,low,full_price
+3583,Female,California,Summer,0,0,15,low,full_price
+3766,Female,Missouri,Summer,0,0,14,low,full_price
+3804,Female,Connecticut,Spring,0,0,14,low,full_price
+3812,Female,Idaho,Winter,0,0,14,low,full_price
+3840,Female,Connecticut,Spring,0,0,14,low,full_price
+3889,Female,Virginia,Spring,0,0,14,low,full_price
+1906,Male,Idaho,Summer,0,0,14,low,full_price
+1987,Male,Arkansas,Summer,0,0,14,low,full_price
+2042,Male,"New York",Winter,0,0,14,low,full_price
+2052,Male,Massachusetts,Spring,0,0,14,low,full_price
+2055,Male,"New Jersey",Spring,0,0,14,low,full_price
+2071,Male,Nebraska,Spring,0,0,14,low,full_price
+2180,Male,Delaware,Fall,0,0,14,low,full_price
+2233,Male,"North Carolina",Spring,0,0,14,low,full_price
+2345,Male,"Rhode Island",Fall,0,0,14,low,full_price
+2387,Male,Illinois,Summer,0,0,14,low,full_price
+2388,Male,Tennessee,Summer,0,0,14,low,full_price
+2415,Male,Virginia,Summer,0,0,14,low,full_price
+2460,Male,Missouri,Fall,0,0,14,low,full_price
+2614,Male,"South Dakota",Fall,0,0,14,low,full_price
+2633,Male,Alaska,Fall,0,0,14,low,full_price
+2649,Male,Illinois,Spring,0,0,14,low,full_price
+2650,Male,Minnesota,Fall,0,0,14,low,full_price
+2667,Female,Ohio,Winter,0,0,14,low,full_price
+2780,Female,Montana,Winter,0,0,14,low,full_price
+2792,Female,Iowa,Fall,0,0,14,low,full_price
+2801,Female,Arkansas,Fall,0,0,14,low,full_price
+2815,Female,Minnesota,Winter,0,0,14,low,full_price
+2876,Female,Kentucky,Fall,0,0,14,low,full_price
+2886,Female,Nevada,Summer,0,0,14,low,full_price
+2906,Female,"New York",Winter,0,0,14,low,full_price
+2931,Female,Mississippi,Spring,0,0,14,low,full_price
+2952,Female,Arkansas,Fall,0,0,14,low,full_price
+2980,Female,Louisiana,Fall,0,0,14,low,full_price
+2995,Female,Nevada,Winter,0,0,14,low,full_price
+2998,Female,Idaho,Spring,0,0,14,low,full_price
+3043,Female,"South Dakota",Winter,0,0,14,low,full_price
+3093,Female,Utah,Fall,0,0,14,low,full_price
+3138,Female,Louisiana,Spring,0,0,14,low,full_price
+3169,Female,Montana,Spring,0,0,14,low,full_price
+3184,Female,Mississippi,Winter,0,0,14,low,full_price
+3204,Female,"New Jersey",Spring,0,0,14,low,full_price
+3208,Female,Arizona,Summer,0,0,14,low,full_price
+3275,Female,Oklahoma,Spring,0,0,14,low,full_price
+3373,Female,Pennsylvania,Winter,0,0,14,low,full_price
+3496,Female,Georgia,Spring,0,0,14,low,full_price
+3511,Female,Pennsylvania,Fall,0,0,14,low,full_price
+3520,Female,Wisconsin,Winter,0,0,14,low,full_price
+3567,Female,Alaska,Spring,0,0,14,low,full_price
+3569,Female,Arkansas,Spring,0,0,14,low,full_price
+3596,Female,"South Dakota",Spring,0,0,14,low,full_price
+1,Male,Kentucky,Winter,1,1,14,low,subscriber
+6,Male,Wyoming,Summer,1,1,14,low,subscriber
+26,Male,Texas,Summer,1,1,14,low,subscriber
+30,Male,Wyoming,Fall,1,1,14,low,subscriber
+150,Male,Delaware,Summer,1,1,14,low,subscriber
+168,Male,Arkansas,Fall,1,1,14,low,subscriber
+223,Male,"New York",Spring,1,1,14,low,subscriber
+248,Male,Montana,Spring,1,1,14,low,subscriber
+401,Male,Utah,Winter,1,1,14,low,subscriber
+420,Male,Utah,Winter,1,1,14,low,subscriber
+455,Male,"New Jersey",Summer,1,1,14,low,subscriber
+538,Male,Virginia,Summer,1,1,14,low,subscriber
+637,Male,Wisconsin,Summer,1,1,14,low,subscriber
+643,Male,Arkansas,Spring,1,1,14,low,subscriber
+774,Male,California,Winter,1,1,14,low,subscriber
+814,Male,Montana,Summer,1,1,14,low,subscriber
+830,Male,Idaho,Spring,1,1,14,low,subscriber
+856,Male,Oregon,Spring,1,1,14,low,subscriber
+880,Male,Wyoming,Spring,1,1,14,low,subscriber
+894,Male,Nebraska,Spring,1,1,14,low,subscriber
+964,Male,"South Carolina",Spring,1,1,14,low,subscriber
+1018,Male,Oklahoma,Fall,1,1,14,low,subscriber
+1203,Male,Maryland,Spring,0,1,14,low,discount_only
+1212,Male,Oklahoma,Spring,0,1,14,low,discount_only
+1214,Male,Kentucky,Spring,0,1,14,low,discount_only
+1267,Male,"North Dakota",Fall,0,1,14,low,discount_only
+1299,Male,Indiana,Summer,0,1,14,low,discount_only
+1309,Male,"Rhode Island",Summer,0,1,14,low,discount_only
+1317,Male,Arkansas,Spring,0,1,14,low,discount_only
+1345,Male,"New York",Fall,0,1,14,low,discount_only
+1394,Male,Idaho,Spring,0,1,14,low,discount_only
+1438,Male,Montana,Winter,0,1,14,low,discount_only
+1519,Male,"New York",Winter,0,1,14,low,discount_only
+1541,Male,Colorado,Winter,0,1,14,low,discount_only
+1655,Male,Indiana,Spring,0,1,14,low,discount_only
+1682,Male,Virginia,Winter,0,0,14,low,full_price
+1719,Male,Maryland,Winter,0,0,14,low,full_price
+1723,Male,Massachusetts,Summer,0,0,14,low,full_price
+1753,Male,"South Dakota",Winter,0,0,14,low,full_price
+1757,Male,"New Hampshire",Fall,0,0,14,low,full_price
+1872,Male,Illinois,Fall,0,0,14,low,full_price
+1875,Male,Indiana,Fall,0,0,14,low,full_price
+1911,Male,"New York",Fall,0,0,13,low,full_price
+1922,Male,Michigan,Fall,0,0,13,low,full_price
+2005,Male,Georgia,Fall,0,0,13,low,full_price
+2033,Male,"South Carolina",Winter,0,0,13,low,full_price
+2134,Male,Maine,Summer,0,0,13,low,full_price
+2244,Male,Massachusetts,Winter,0,0,13,low,full_price
+2274,Male,"New Mexico",Winter,0,0,13,low,full_price
+2292,Male,Ohio,Spring,0,0,13,low,full_price
+2454,Male,Iowa,Spring,0,0,13,low,full_price
+2542,Male,Washington,Spring,0,0,13,low,full_price
+2553,Male,Maryland,Spring,0,0,13,low,full_price
+2581,Male,Massachusetts,Summer,0,0,13,low,full_price
+2593,Male,Iowa,Summer,0,0,13,low,full_price
+2598,Male,Alabama,Summer,0,0,13,low,full_price
+2673,Female,"West Virginia",Spring,0,0,13,low,full_price
+2735,Female,"New York",Summer,0,0,13,low,full_price
+2770,Female,Oklahoma,Fall,0,0,13,low,full_price
+2786,Female,Louisiana,Summer,0,0,13,low,full_price
+2831,Female,Oregon,Spring,0,0,13,low,full_price
+2879,Female,California,Summer,0,0,13,low,full_price
+2917,Female,Oklahoma,Winter,0,0,13,low,full_price
+2941,Female,Massachusetts,Summer,0,0,13,low,full_price
+2965,Female,Ohio,Fall,0,0,13,low,full_price
+3004,Female,Oregon,Fall,0,0,13,low,full_price
+3014,Female,Arizona,Summer,0,0,13,low,full_price
+3067,Female,Michigan,Summer,0,0,13,low,full_price
+3077,Female,"New Hampshire",Summer,0,0,13,low,full_price
+3096,Female,Minnesota,Fall,0,0,13,low,full_price
+3357,Female,Tennessee,Summer,0,0,13,low,full_price
+3398,Female,"New Jersey",Summer,0,0,13,low,full_price
+3452,Female,Nevada,Fall,0,0,13,low,full_price
+3456,Female,Ohio,Fall,0,0,13,low,full_price
+3485,Female,Illinois,Fall,0,0,13,low,full_price
+3500,Female,"New Jersey",Fall,0,0,13,low,full_price
+3523,Female,"New Jersey",Spring,0,0,13,low,full_price
+3560,Female,Utah,Fall,0,0,13,low,full_price
+3578,Female,Missouri,Winter,0,0,13,low,full_price
+3661,Female,Arkansas,Winter,0,0,13,low,full_price
+27,Male,Nevada,Spring,1,1,13,low,subscriber
+93,Male,Texas,Winter,1,1,13,low,subscriber
+131,Male,Kentucky,Fall,1,1,13,low,subscriber
+260,Male,Louisiana,Fall,1,1,13,low,subscriber
+276,Male,Virginia,Winter,1,1,13,low,subscriber
+371,Male,Oregon,Winter,1,1,13,low,subscriber
+407,Male,Maryland,Spring,1,1,13,low,subscriber
+712,Male,"New Hampshire",Spring,1,1,13,low,subscriber
+748,Male,Oklahoma,Spring,1,1,13,low,subscriber
+766,Male,Alaska,Summer,1,1,13,low,subscriber
+767,Male,Nevada,Winter,1,1,13,low,subscriber
+851,Male,Connecticut,Winter,1,1,13,low,subscriber
+863,Male,Arkansas,Winter,1,1,13,low,subscriber
+923,Male,Georgia,Fall,1,1,13,low,subscriber
+944,Male,Oklahoma,Winter,1,1,13,low,subscriber
+1037,Male,Hawaii,Fall,1,1,13,low,subscriber
+1163,Male,"North Carolina",Winter,0,1,13,low,discount_only
+1197,Male,"North Dakota",Winter,0,1,13,low,discount_only
+1412,Male,Louisiana,Summer,0,1,13,low,discount_only
+1441,Male,Arizona,Spring,0,1,13,low,discount_only
+1479,Male,Washington,Summer,0,1,13,low,discount_only
+1502,Male,Alaska,Spring,0,1,13,low,discount_only
+1552,Male,Minnesota,Summer,0,1,13,low,discount_only
+1603,Male,"West Virginia",Winter,0,1,13,low,discount_only
+1630,Male,"North Dakota",Spring,0,1,13,low,discount_only
+1641,Male,Tennessee,Spring,0,1,13,low,discount_only
+1689,Male,Mississippi,Winter,0,0,13,low,full_price
+1882,Male,"New Jersey",Winter,0,0,13,low,full_price
+3721,Female,"South Carolina",Fall,0,0,13,low,full_price
+3763,Female,"New York",Fall,0,0,13,low,full_price
+3800,Female,Oklahoma,Winter,0,0,13,low,full_price
+117,Male,Virginia,Spring,1,1,12,low,subscriber
+136,Male,Kansas,Fall,1,1,12,low,subscriber
+181,Male,"South Dakota",Fall,1,1,12,low,subscriber
+193,Male,Nebraska,Summer,1,1,12,low,subscriber
+220,Male,Nevada,Spring,1,1,12,low,subscriber
+225,Male,"South Dakota",Summer,1,1,12,low,subscriber
+353,Male,Texas,Fall,1,1,12,low,subscriber
+386,Male,"West Virginia",Fall,1,1,12,low,subscriber
+404,Male,Nevada,Winter,1,1,12,low,subscriber
+439,Male,Iowa,Winter,1,1,12,low,subscriber
+484,Male,Oklahoma,Fall,1,1,12,low,subscriber
+551,Male,Georgia,Summer,1,1,12,low,subscriber
+561,Male,Louisiana,Fall,1,1,12,low,subscriber
+582,Male,Iowa,Winter,1,1,12,low,subscriber
+651,Male,Florida,Spring,1,1,12,low,subscriber
+729,Male,Nebraska,Winter,1,1,12,low,subscriber
+782,Male,Vermont,Winter,1,1,12,low,subscriber
+791,Male,Louisiana,Summer,1,1,12,low,subscriber
+802,Male,"New Mexico",Fall,1,1,12,low,subscriber
+960,Male,Nevada,Spring,1,1,12,low,subscriber
+965,Male,Arizona,Spring,1,1,12,low,subscriber
+986,Male,"West Virginia",Fall,1,1,12,low,subscriber
+1047,Male,Illinois,Winter,1,1,12,low,subscriber
+1062,Male,Idaho,Summer,0,1,12,low,discount_only
+1107,Male,Minnesota,Winter,0,1,12,low,discount_only
+1123,Male,"North Carolina",Spring,0,1,12,low,discount_only
+1218,Male,Nebraska,Fall,0,1,12,low,discount_only
+1312,Male,Tennessee,Fall,0,1,12,low,discount_only
+1335,Male,"West Virginia",Spring,0,1,12,low,discount_only
+1414,Male,"New Hampshire",Fall,0,1,12,low,discount_only
+1416,Male,Illinois,Winter,0,1,12,low,discount_only
+1424,Male,Michigan,Fall,0,1,12,low,discount_only
+1484,Male,Massachusetts,Summer,0,1,12,low,discount_only
+1518,Male,"New Hampshire",Spring,0,1,12,low,discount_only
+1609,Male,Nebraska,Fall,0,1,12,low,discount_only
+1704,Male,California,Spring,0,0,12,low,full_price
+1730,Male,Illinois,Winter,0,0,12,low,full_price
+1732,Male,Idaho,Fall,0,0,12,low,full_price
+1776,Male,Iowa,Spring,0,0,12,low,full_price
+1866,Male,Missouri,Summer,0,0,12,low,full_price
+3801,Female,Vermont,Fall,0,0,12,low,full_price
+3816,Female,Maine,Fall,0,0,12,low,full_price
+1893,Male,California,Fall,0,0,12,low,full_price
+1910,Male,Kentucky,Spring,0,0,12,low,full_price
+1950,Male,Nebraska,Winter,0,0,12,low,full_price
+2102,Male,Oregon,Winter,0,0,12,low,full_price
+2115,Male,Vermont,Winter,0,0,12,low,full_price
+2130,Male,Minnesota,Fall,0,0,12,low,full_price
+2151,Male,Illinois,Spring,0,0,12,low,full_price
+2262,Male,"South Carolina",Spring,0,0,12,low,full_price
+2315,Male,Virginia,Winter,0,0,12,low,full_price
+2356,Male,Tennessee,Winter,0,0,12,low,full_price
+2386,Male,Oklahoma,Fall,0,0,12,low,full_price
+2571,Male,"New Mexico",Spring,0,0,12,low,full_price
+2619,Male,Louisiana,Fall,0,0,12,low,full_price
+2688,Female,Delaware,Fall,0,0,12,low,full_price
+2697,Female,"South Dakota",Spring,0,0,12,low,full_price
+2772,Female,Maryland,Summer,0,0,12,low,full_price
+2785,Female,Idaho,Winter,0,0,12,low,full_price
+2819,Female,California,Fall,0,0,12,low,full_price
+2888,Female,Kentucky,Winter,0,0,12,low,full_price
+2914,Female,Wyoming,Winter,0,0,12,low,full_price
+2924,Female,Pennsylvania,Spring,0,0,12,low,full_price
+3145,Female,Maine,Spring,0,0,12,low,full_price
+3180,Female,Idaho,Spring,0,0,12,low,full_price
+3212,Female,"Rhode Island",Winter,0,0,12,low,full_price
+3248,Female,Arkansas,Summer,0,0,12,low,full_price
+3311,Female,Iowa,Winter,0,0,12,low,full_price
+3374,Female,Minnesota,Spring,0,0,12,low,full_price
+3443,Female,Michigan,Spring,0,0,12,low,full_price
+3445,Female,"Rhode Island",Summer,0,0,12,low,full_price
+3465,Female,Utah,Winter,0,0,12,low,full_price
+3470,Female,"North Dakota",Fall,0,0,12,low,full_price
+3507,Female,Illinois,Winter,0,0,12,low,full_price
+3533,Female,Connecticut,Fall,0,0,12,low,full_price
+3577,Female,Maine,Spring,0,0,12,low,full_price
+3587,Female,Idaho,Winter,0,0,12,low,full_price
+3623,Female,Wisconsin,Fall,0,0,12,low,full_price
+3648,Female,Kansas,Winter,0,0,12,low,full_price
+1898,Male,Alaska,Winter,0,0,11,low,full_price
+1938,Male,Delaware,Summer,0,0,11,low,full_price
+1964,Male,Michigan,Spring,0,0,11,low,full_price
+1970,Male,Louisiana,Winter,0,0,11,low,full_price
+2118,Male,Colorado,Summer,0,0,11,low,full_price
+2208,Male,"New Mexico",Fall,0,0,11,low,full_price
+2337,Male,California,Winter,0,0,11,low,full_price
+2401,Male,Oregon,Winter,0,0,11,low,full_price
+2408,Male,Illinois,Summer,0,0,11,low,full_price
+2420,Male,"North Carolina",Fall,0,0,11,low,full_price
+2541,Male,"New Jersey",Summer,0,0,11,low,full_price
+2550,Male,Virginia,Fall,0,0,11,low,full_price
+2725,Female,Missouri,Spring,0,0,11,low,full_price
+2727,Female,Michigan,Winter,0,0,11,low,full_price
+2758,Female,Delaware,Fall,0,0,11,low,full_price
+2793,Female,Kentucky,Winter,0,0,11,low,full_price
+2828,Female,Wisconsin,Fall,0,0,11,low,full_price
+2922,Female,Wisconsin,Fall,0,0,11,low,full_price
+2936,Female,"North Carolina",Spring,0,0,11,low,full_price
+2954,Female,Maryland,Summer,0,0,11,low,full_price
+2973,Female,"New York",Fall,0,0,11,low,full_price
+3082,Female,Vermont,Winter,0,0,11,low,full_price
+3132,Female,"North Dakota",Fall,0,0,11,low,full_price
+3234,Female,Indiana,Fall,0,0,11,low,full_price
+3244,Female,Idaho,Summer,0,0,11,low,full_price
+3255,Female,Indiana,Winter,0,0,11,low,full_price
+3259,Female,"New Jersey",Spring,0,0,11,low,full_price
+3286,Female,Hawaii,Fall,0,0,11,low,full_price
+3292,Female,"New Mexico",Fall,0,0,11,low,full_price
+3329,Female,Wisconsin,Spring,0,0,11,low,full_price
+3403,Female,Louisiana,Spring,0,0,11,low,full_price
+3409,Female,Montana,Summer,0,0,11,low,full_price
+3417,Female,Alabama,Spring,0,0,11,low,full_price
+3474,Female,Kansas,Spring,0,0,11,low,full_price
+3477,Female,"South Carolina",Summer,0,0,11,low,full_price
+3550,Female,Oregon,Summer,0,0,11,low,full_price
+3663,Female,"Rhode Island",Spring,0,0,11,low,full_price
+3666,Female,"North Carolina",Fall,0,0,11,low,full_price
+3695,Female,"Rhode Island",Winter,0,0,11,low,full_price
+122,Male,Virginia,Winter,1,1,11,low,subscriber
+214,Male,Nevada,Fall,1,1,11,low,subscriber
+226,Male,Arkansas,Spring,1,1,11,low,subscriber
+229,Male,"New Hampshire",Spring,1,1,11,low,subscriber
+261,Male,Montana,Winter,1,1,11,low,subscriber
+277,Male,"South Dakota",Fall,1,1,11,low,subscriber
+299,Male,Maryland,Winter,1,1,11,low,subscriber
+374,Male,"North Dakota",Summer,1,1,11,low,subscriber
+405,Male,Delaware,Spring,1,1,11,low,subscriber
+483,Male,Connecticut,Winter,1,1,11,low,subscriber
+493,Male,Michigan,Fall,1,1,11,low,subscriber
+544,Male,Alabama,Spring,1,1,11,low,subscriber
+605,Male,"West Virginia",Fall,1,1,11,low,subscriber
+630,Male,Vermont,Spring,1,1,11,low,subscriber
+750,Male,Oklahoma,Winter,1,1,11,low,subscriber
+768,Male,Pennsylvania,Fall,1,1,11,low,subscriber
+775,Male,Nevada,Summer,1,1,11,low,subscriber
+824,Male,Georgia,Winter,1,1,11,low,subscriber
+834,Male,Oklahoma,Fall,1,1,11,low,subscriber
+867,Male,"New Mexico",Summer,1,1,11,low,subscriber
+918,Male,Missouri,Spring,1,1,11,low,subscriber
+919,Male,"North Carolina",Spring,1,1,11,low,subscriber
+927,Male,Massachusetts,Spring,1,1,11,low,subscriber
+949,Male,Alabama,Summer,1,1,11,low,subscriber
+958,Male,Indiana,Spring,1,1,11,low,subscriber
+1010,Male,Louisiana,Summer,1,1,11,low,subscriber
+1028,Male,Ohio,Summer,1,1,11,low,subscriber
+1042,Male,Minnesota,Summer,1,1,11,low,subscriber
+1046,Male,"New Mexico",Fall,1,1,11,low,subscriber
+1067,Male,Mississippi,Winter,0,1,11,low,discount_only
+1114,Male,Maryland,Summer,0,1,11,low,discount_only
+1119,Male,Indiana,Summer,0,1,11,low,discount_only
+1158,Male,Maryland,Fall,0,1,11,low,discount_only
+1189,Male,Mississippi,Summer,0,1,11,low,discount_only
+1325,Male,Indiana,Summer,0,1,11,low,discount_only
+1343,Male,Arizona,Summer,0,1,11,low,discount_only
+1408,Male,Nevada,Spring,0,1,11,low,discount_only
+1449,Male,"West Virginia",Summer,0,1,11,low,discount_only
+1453,Male,Colorado,Spring,0,1,11,low,discount_only
+1473,Male,Indiana,Spring,0,1,11,low,discount_only
+1572,Male,Colorado,Winter,0,1,11,low,discount_only
+1839,Male,Vermont,Fall,0,0,11,low,full_price
+1854,Male,"North Dakota",Spring,0,0,11,low,full_price
+3722,Female,Connecticut,Fall,0,0,10,low,full_price
+3755,Female,Nebraska,Summer,0,0,10,low,full_price
+3768,Female,"New York",Summer,0,0,10,low,full_price
+3777,Female,Alaska,Spring,0,0,10,low,full_price
+12,Male,Hawaii,Winter,1,1,10,low,subscriber
+38,Male,Indiana,Summer,1,1,10,low,subscriber
+183,Male,Alabama,Summer,1,1,10,low,subscriber
+319,Male,"South Dakota",Winter,1,1,10,low,subscriber
+389,Male,Washington,Summer,1,1,10,low,subscriber
+400,Male,Idaho,Fall,1,1,10,low,subscriber
+482,Male,Wisconsin,Fall,1,1,10,low,subscriber
+566,Male,Idaho,Fall,1,1,10,low,subscriber
+581,Male,Iowa,Spring,1,1,10,low,subscriber
+603,Male,Oregon,Summer,1,1,10,low,subscriber
+621,Male,"Rhode Island",Fall,1,1,10,low,subscriber
+627,Male,"New Hampshire",Spring,1,1,10,low,subscriber
+644,Male,Oregon,Winter,1,1,10,low,subscriber
+795,Male,Kentucky,Winter,1,1,10,low,subscriber
+840,Male,Illinois,Spring,1,1,10,low,subscriber
+875,Male,Maine,Fall,1,1,10,low,subscriber
+966,Male,Delaware,Spring,1,1,10,low,subscriber
+996,Male,Idaho,Spring,1,1,10,low,subscriber
+1054,Male,Kansas,Spring,0,1,10,low,discount_only
+1126,Male,"North Dakota",Summer,0,1,10,low,discount_only
+1149,Male,Florida,Spring,0,1,10,low,discount_only
+1290,Male,"New Hampshire",Fall,0,1,10,low,discount_only
+1304,Male,"New York",Summer,0,1,10,low,discount_only
+1367,Male,Iowa,Fall,0,1,10,low,discount_only
+1405,Male,"New Mexico",Winter,0,1,10,low,discount_only
+1492,Male,Arkansas,Summer,0,1,10,low,discount_only
+1505,Male,Alaska,Winter,0,1,10,low,discount_only
+1593,Male,Iowa,Summer,0,1,10,low,discount_only
+1675,Male,Alaska,Winter,0,1,10,low,discount_only
+1741,Male,Wisconsin,Fall,0,0,10,low,full_price
+1777,Male,Arizona,Summer,0,0,10,low,full_price
+1788,Male,Montana,Fall,0,0,10,low,full_price
+1863,Male,"New Hampshire",Winter,0,0,10,low,full_price
+1894,Male,Delaware,Summer,0,0,10,low,full_price
+1929,Male,Mississippi,Summer,0,0,10,low,full_price
+1998,Male,Connecticut,Fall,0,0,10,low,full_price
+2029,Male,Ohio,Fall,0,0,10,low,full_price
+2051,Male,Mississippi,Summer,0,0,10,low,full_price
+2202,Male,Ohio,Spring,0,0,10,low,full_price
+2266,Male,Montana,Fall,0,0,10,low,full_price
+2276,Male,Oklahoma,Winter,0,0,10,low,full_price
+2299,Male,Montana,Spring,0,0,10,low,full_price
+2312,Male,Montana,Spring,0,0,10,low,full_price
+2332,Male,Illinois,Spring,0,0,10,low,full_price
+2333,Male,"South Carolina",Fall,0,0,10,low,full_price
+2336,Male,Idaho,Summer,0,0,10,low,full_price
+2389,Male,Alabama,Fall,0,0,10,low,full_price
+2448,Male,"South Dakota",Fall,0,0,10,low,full_price
+2518,Male,Wyoming,Spring,0,0,10,low,full_price
+2546,Male,Texas,Spring,0,0,10,low,full_price
+2570,Male,"New York",Spring,0,0,10,low,full_price
+2696,Female,Tennessee,Fall,0,0,10,low,full_price
+2719,Female,Virginia,Winter,0,0,10,low,full_price
+2763,Female,Georgia,Fall,0,0,10,low,full_price
+2773,Female,Pennsylvania,Spring,0,0,10,low,full_price
+2798,Female,Oklahoma,Winter,0,0,10,low,full_price
+2808,Female,Maryland,Spring,0,0,10,low,full_price
+2811,Female,Arizona,Summer,0,0,10,low,full_price
+2884,Female,"Rhode Island",Spring,0,0,10,low,full_price
+2892,Female,Ohio,Winter,0,0,10,low,full_price
+3000,Female,"New Hampshire",Winter,0,0,10,low,full_price
+3041,Female,Nebraska,Fall,0,0,10,low,full_price
+3045,Female,"North Carolina",Winter,0,0,10,low,full_price
+3086,Female,Nevada,Winter,0,0,10,low,full_price
+3171,Female,"Rhode Island",Spring,0,0,10,low,full_price
+3195,Female,Maryland,Summer,0,0,10,low,full_price
+3216,Female,"Rhode Island",Summer,0,0,10,low,full_price
+3284,Female,"North Carolina",Spring,0,0,10,low,full_price
+3327,Female,"North Dakota",Summer,0,0,10,low,full_price
+3537,Female,Minnesota,Spring,0,0,10,low,full_price
+3655,Female,Arkansas,Winter,0,0,10,low,full_price
+3694,Female,"South Dakota",Summer,0,0,10,low,full_price
+112,Male,Massachusetts,Summer,1,1,9,low,subscriber
+115,Male,Massachusetts,Summer,1,1,9,low,subscriber
+180,Male,Illinois,Fall,1,1,9,low,subscriber
+251,Male,Mississippi,Fall,1,1,9,low,subscriber
+270,Male,Georgia,Winter,1,1,9,low,subscriber
+283,Male,Minnesota,Summer,1,1,9,low,subscriber
+329,Male,Florida,Fall,1,1,9,low,subscriber
+506,Male,Maine,Spring,1,1,9,low,subscriber
+587,Male,Wisconsin,Winter,1,1,9,low,subscriber
+589,Male,"South Dakota",Fall,1,1,9,low,subscriber
+594,Male,Alaska,Winter,1,1,9,low,subscriber
+676,Male,Arkansas,Spring,1,1,9,low,subscriber
+717,Male,Missouri,Spring,1,1,9,low,subscriber
+909,Male,"New Jersey",Winter,1,1,9,low,subscriber
+1161,Male,"North Dakota",Summer,0,1,9,low,discount_only
+1334,Male,Idaho,Winter,0,1,9,low,discount_only
+1497,Male,Idaho,Winter,0,1,9,low,discount_only
+1568,Male,Minnesota,Spring,0,1,9,low,discount_only
+1713,Male,Illinois,Fall,0,0,9,low,full_price
+1772,Male,Indiana,Fall,0,0,9,low,full_price
+1796,Male,Wisconsin,Fall,0,0,9,low,full_price
+1847,Male,Wisconsin,Summer,0,0,9,low,full_price
+1856,Male,"Rhode Island",Spring,0,0,9,low,full_price
+1867,Male,Alaska,Winter,0,0,9,low,full_price
+1923,Male,Kentucky,Summer,0,0,9,low,full_price
+1946,Male,Georgia,Winter,0,0,9,low,full_price
+1974,Male,Maryland,Fall,0,0,9,low,full_price
+2132,Male,Montana,Fall,0,0,9,low,full_price
+2159,Male,Massachusetts,Spring,0,0,9,low,full_price
+2172,Male,Missouri,Summer,0,0,9,low,full_price
+2178,Male,Montana,Winter,0,0,9,low,full_price
+2189,Male,California,Winter,0,0,9,low,full_price
+2193,Male,Virginia,Winter,0,0,9,low,full_price
+2305,Male,Louisiana,Winter,0,0,9,low,full_price
+2321,Male,"New Mexico",Spring,0,0,9,low,full_price
+2373,Male,Alabama,Spring,0,0,9,low,full_price
+2479,Male,Vermont,Winter,0,0,9,low,full_price
+2510,Male,Washington,Spring,0,0,9,low,full_price
+2576,Male,Minnesota,Fall,0,0,9,low,full_price
+2584,Male,Oklahoma,Fall,0,0,9,low,full_price
+2594,Male,Colorado,Fall,0,0,9,low,full_price
+2669,Female,Texas,Summer,0,0,9,low,full_price
+2710,Female,Illinois,Winter,0,0,9,low,full_price
+2800,Female,Maine,Spring,0,0,9,low,full_price
+2854,Female,Pennsylvania,Winter,0,0,9,low,full_price
+2927,Female,Maryland,Winter,0,0,9,low,full_price
+2960,Female,Texas,Summer,0,0,9,low,full_price
+2972,Female,Utah,Fall,0,0,9,low,full_price
+2981,Female,"New Jersey",Fall,0,0,9,low,full_price
+3034,Female,Alabama,Spring,0,0,9,low,full_price
+3095,Female,Georgia,Summer,0,0,9,low,full_price
+3102,Female,Idaho,Summer,0,0,9,low,full_price
+3116,Female,"South Dakota",Fall,0,0,9,low,full_price
+3150,Female,"North Carolina",Winter,0,0,9,low,full_price
+3168,Female,Oregon,Fall,0,0,9,low,full_price
+3232,Female,Nevada,Winter,0,0,9,low,full_price
+3385,Female,Minnesota,Summer,0,0,9,low,full_price
+3395,Female,Vermont,Spring,0,0,9,low,full_price
+3423,Female,"New York",Winter,0,0,9,low,full_price
+3476,Female,"South Carolina",Spring,0,0,9,low,full_price
+3559,Female,Alaska,Summer,0,0,9,low,full_price
+3570,Female,Alaska,Fall,0,0,9,low,full_price
+3778,Female,Utah,Fall,0,0,9,low,full_price
+3863,Female,Idaho,Winter,0,0,9,low,full_price
+3869,Female,Maryland,Winter,0,0,9,low,full_price
+1928,Male,Florida,Summer,0,0,8,low,full_price
+2008,Male,Virginia,Summer,0,0,8,low,full_price
+2016,Male,Virginia,Summer,0,0,8,low,full_price
+2194,Male,California,Spring,0,0,8,low,full_price
+2283,Male,Idaho,Fall,0,0,8,low,full_price
+2307,Male,Florida,Winter,0,0,8,low,full_price
+2413,Male,Oregon,Winter,0,0,8,low,full_price
+2484,Male,Arizona,Fall,0,0,8,low,full_price
+2566,Male,Vermont,Fall,0,0,8,low,full_price
+2604,Male,Washington,Spring,0,0,8,low,full_price
+2759,Female,Illinois,Summer,0,0,8,low,full_price
+2874,Female,Montana,Spring,0,0,8,low,full_price
+3010,Female,Louisiana,Winter,0,0,8,low,full_price
+3237,Female,"South Carolina",Fall,0,0,8,low,full_price
+3254,Female,Nebraska,Fall,0,0,8,low,full_price
+3315,Female,Kansas,Spring,0,0,8,low,full_price
+3376,Female,Connecticut,Fall,0,0,8,low,full_price
+3564,Female,Maine,Summer,0,0,8,low,full_price
+3689,Female,"West Virginia",Spring,0,0,8,low,full_price
+3690,Female,"South Carolina",Fall,0,0,8,low,full_price
+3720,Female,Pennsylvania,Summer,0,0,8,low,full_price
+3752,Female,Alabama,Fall,0,0,8,low,full_price
+3829,Female,Mississippi,Spring,0,0,8,low,full_price
+3842,Female,Mississippi,Fall,0,0,8,low,full_price
+3857,Female,Virginia,Summer,0,0,8,low,full_price
+9,Male,"West Virginia",Summer,1,1,8,low,subscriber
+16,Male,"Rhode Island",Winter,1,1,8,low,subscriber
+164,Male,Virginia,Summer,1,1,8,low,subscriber
+219,Male,California,Spring,1,1,8,low,subscriber
+503,Male,"South Carolina",Fall,1,1,8,low,subscriber
+512,Male,Hawaii,Fall,1,1,8,low,subscriber
+660,Male,Virginia,Spring,1,1,8,low,subscriber
+749,Male,"South Dakota",Fall,1,1,8,low,subscriber
+770,Male,Delaware,Spring,1,1,8,low,subscriber
+771,Male,Vermont,Spring,1,1,8,low,subscriber
+776,Male,Kentucky,Winter,1,1,8,low,subscriber
+777,Male,Alabama,Spring,1,1,8,low,subscriber
+815,Male,Minnesota,Winter,1,1,8,low,subscriber
+926,Male,Arizona,Winter,1,1,8,low,subscriber
+928,Male,"New Mexico",Summer,1,1,8,low,subscriber
+946,Male,Minnesota,Summer,1,1,8,low,subscriber
+985,Male,Utah,Summer,1,1,8,low,subscriber
+1104,Male,Tennessee,Spring,0,1,8,low,discount_only
+1105,Male,Delaware,Fall,0,1,8,low,discount_only
+1153,Male,Connecticut,Fall,0,1,8,low,discount_only
+1209,Male,Wisconsin,Winter,0,1,8,low,discount_only
+1249,Male,Wisconsin,Winter,0,1,8,low,discount_only
+1253,Male,Massachusetts,Fall,0,1,8,low,discount_only
+1282,Male,"New Jersey",Spring,0,1,8,low,discount_only
+1332,Male,Maryland,Spring,0,1,8,low,discount_only
+1376,Male,Maine,Spring,0,1,8,low,discount_only
+1385,Male,Alaska,Fall,0,1,8,low,discount_only
+1390,Male,Illinois,Fall,0,1,8,low,discount_only
+1428,Male,"South Dakota",Summer,0,1,8,low,discount_only
+1532,Male,Mississippi,Spring,0,1,8,low,discount_only
+1536,Male,"West Virginia",Fall,0,1,8,low,discount_only
+1564,Male,Kansas,Fall,0,1,8,low,discount_only
+1569,Male,Washington,Spring,0,1,8,low,discount_only
+1584,Male,Maryland,Summer,0,1,8,low,discount_only
+1591,Male,Wisconsin,Winter,0,1,8,low,discount_only
+1628,Male,Maine,Winter,0,1,8,low,discount_only
+1648,Male,Hawaii,Summer,0,1,8,low,discount_only
+1720,Male,Maryland,Winter,0,0,8,low,full_price
+1779,Male,Texas,Winter,0,0,8,low,full_price
+1838,Male,Montana,Winter,0,0,8,low,full_price
+1859,Male,Maine,Spring,0,0,8,low,full_price
+1881,Male,"New Jersey",Fall,0,0,8,low,full_price
+3813,Female,Michigan,Spring,0,0,7,low,full_price
+3877,Female,Wisconsin,Fall,0,0,7,low,full_price
+28,Male,Kentucky,Summer,1,1,7,low,subscriber
+52,Male,Vermont,Winter,1,1,7,low,subscriber
+166,Male,Kentucky,Winter,1,1,7,low,subscriber
+213,Male,Virginia,Fall,1,1,7,low,subscriber
+365,Male,"North Dakota",Summer,1,1,7,low,subscriber
+373,Male,Pennsylvania,Summer,1,1,7,low,subscriber
+395,Male,"North Dakota",Spring,1,1,7,low,subscriber
+448,Male,Washington,Spring,1,1,7,low,subscriber
+516,Male,Kentucky,Spring,1,1,7,low,subscriber
+718,Male,Alaska,Spring,1,1,7,low,subscriber
+860,Male,Wisconsin,Winter,1,1,7,low,subscriber
+876,Male,"North Dakota",Summer,1,1,7,low,subscriber
+924,Male,Arkansas,Spring,1,1,7,low,subscriber
+1023,Male,Nebraska,Winter,1,1,7,low,subscriber
+1041,Male,"North Carolina",Fall,1,1,7,low,subscriber
+1048,Male,Utah,Fall,1,1,7,low,subscriber
+1088,Male,"West Virginia",Winter,0,1,7,low,discount_only
+1147,Male,Wisconsin,Summer,0,1,7,low,discount_only
+1201,Male,Connecticut,Winter,0,1,7,low,discount_only
+1508,Male,Pennsylvania,Winter,0,1,7,low,discount_only
+1578,Male,Delaware,Spring,0,1,7,low,discount_only
+1629,Male,Massachusetts,Winter,0,1,7,low,discount_only
+1632,Male,Indiana,Summer,0,1,7,low,discount_only
+1697,Male,"West Virginia",Spring,0,0,7,low,full_price
+1711,Male,Arkansas,Fall,0,0,7,low,full_price
+1809,Male,Tennessee,Spring,0,0,7,low,full_price
+1831,Male,Kansas,Winter,0,0,7,low,full_price
+1842,Male,Vermont,Winter,0,0,7,low,full_price
+1924,Male,Nebraska,Summer,0,0,7,low,full_price
+1960,Male,Colorado,Fall,0,0,7,low,full_price
+2038,Male,Illinois,Summer,0,0,7,low,full_price
+2113,Male,Tennessee,Fall,0,0,7,low,full_price
+2271,Male,Georgia,Spring,0,0,7,low,full_price
+2317,Male,Montana,Winter,0,0,7,low,full_price
+2335,Male,Kansas,Summer,0,0,7,low,full_price
+2424,Male,"West Virginia",Summer,0,0,7,low,full_price
+2447,Male,Alaska,Spring,0,0,7,low,full_price
+2451,Male,"North Carolina",Fall,0,0,7,low,full_price
+2481,Male,Ohio,Summer,0,0,7,low,full_price
+2532,Male,Texas,Summer,0,0,7,low,full_price
+2658,Female,Texas,Summer,0,0,7,low,full_price
+2680,Female,Montana,Spring,0,0,7,low,full_price
+2713,Female,"North Dakota",Fall,0,0,7,low,full_price
+2795,Female,"New York",Fall,0,0,7,low,full_price
+2836,Female,Vermont,Winter,0,0,7,low,full_price
+2907,Female,Virginia,Spring,0,0,7,low,full_price
+2992,Female,Utah,Summer,0,0,7,low,full_price
+3001,Female,Ohio,Winter,0,0,7,low,full_price
+3026,Female,Montana,Summer,0,0,7,low,full_price
+3029,Female,California,Summer,0,0,7,low,full_price
+3037,Female,Vermont,Spring,0,0,7,low,full_price
+3053,Female,Maine,Spring,0,0,7,low,full_price
+3066,Female,"North Dakota",Fall,0,0,7,low,full_price
+3074,Female,Oregon,Winter,0,0,7,low,full_price
+3109,Female,Oregon,Fall,0,0,7,low,full_price
+3151,Female,Georgia,Spring,0,0,7,low,full_price
+3261,Female,Wisconsin,Summer,0,0,7,low,full_price
+3353,Female,Washington,Summer,0,0,7,low,full_price
+3365,Female,Oregon,Fall,0,0,7,low,full_price
+3489,Female,Delaware,Spring,0,0,7,low,full_price
+3535,Female,Delaware,Fall,0,0,7,low,full_price
+3563,Female,Maryland,Winter,0,0,7,low,full_price
+3673,Female,"New York",Fall,0,0,7,low,full_price
+207,Male,Wisconsin,Summer,1,1,6,low,subscriber
+211,Male,Vermont,Fall,1,1,6,low,subscriber
+222,Male,"North Carolina",Summer,1,1,6,low,subscriber
+263,Male,Hawaii,Summer,1,1,6,low,subscriber
+287,Male,Nebraska,Summer,1,1,6,low,subscriber
+313,Male,Massachusetts,Spring,1,1,6,low,subscriber
+376,Male,Oklahoma,Summer,1,1,6,low,subscriber
+384,Male,"West Virginia",Fall,1,1,6,low,subscriber
+385,Male,California,Fall,1,1,6,low,subscriber
+394,Male,Vermont,Fall,1,1,6,low,subscriber
+428,Male,Illinois,Winter,1,1,6,low,subscriber
+471,Male,Minnesota,Summer,1,1,6,low,subscriber
+496,Male,Michigan,Fall,1,1,6,low,subscriber
+530,Male,California,Fall,1,1,6,low,subscriber
+592,Male,Kentucky,Fall,1,1,6,low,subscriber
+595,Male,Oklahoma,Winter,1,1,6,low,subscriber
+657,Male,Pennsylvania,Summer,1,1,6,low,subscriber
+658,Male,Arizona,Winter,1,1,6,low,subscriber
+761,Male,Minnesota,Fall,1,1,6,low,subscriber
+764,Male,"North Carolina",Spring,1,1,6,low,subscriber
+765,Male,Virginia,Fall,1,1,6,low,subscriber
+844,Male,Pennsylvania,Summer,1,1,6,low,subscriber
+871,Male,"West Virginia",Fall,1,1,6,low,subscriber
+948,Male,Indiana,Winter,1,1,6,low,subscriber
+1092,Male,"North Carolina",Spring,0,1,6,low,discount_only
+1106,Male,Massachusetts,Spring,0,1,6,low,discount_only
+1141,Male,Maryland,Winter,0,1,6,low,discount_only
+1154,Male,Idaho,Summer,0,1,6,low,discount_only
+1157,Male,Hawaii,Summer,0,1,6,low,discount_only
+1195,Male,"New York",Winter,0,1,6,low,discount_only
+1374,Male,Virginia,Winter,0,1,6,low,discount_only
+1430,Male,Maryland,Fall,0,1,6,low,discount_only
+1447,Male,Wyoming,Summer,0,1,6,low,discount_only
+1475,Male,"New Jersey",Fall,0,1,6,low,discount_only
+1496,Male,"Rhode Island",Winter,0,1,6,low,discount_only
+1525,Male,Massachusetts,Summer,0,1,6,low,discount_only
+1580,Male,Oklahoma,Summer,0,1,6,low,discount_only
+1612,Male,Arkansas,Winter,0,1,6,low,discount_only
+1614,Male,Illinois,Summer,0,1,6,low,discount_only
+1644,Male,Ohio,Summer,0,1,6,low,discount_only
+1681,Male,Louisiana,Summer,0,0,6,low,full_price
+1775,Male,"New York",Spring,0,0,6,low,full_price
+1810,Male,Alaska,Fall,0,0,6,low,full_price
+1876,Male,Tennessee,Winter,0,0,6,low,full_price
+1927,Male,"New Mexico",Spring,0,0,6,low,full_price
+1932,Male,Illinois,Spring,0,0,6,low,full_price
+1986,Male,Tennessee,Spring,0,0,6,low,full_price
+2066,Male,Oregon,Spring,0,0,6,low,full_price
+2173,Male,"Rhode Island",Fall,0,0,6,low,full_price
+2187,Male,"New Mexico",Winter,0,0,6,low,full_price
+2205,Male,Oregon,Winter,0,0,6,low,full_price
+2258,Male,Tennessee,Fall,0,0,6,low,full_price
+2279,Male,Maryland,Fall,0,0,6,low,full_price
+2288,Male,Nebraska,Summer,0,0,6,low,full_price
+2369,Male,"New Jersey",Summer,0,0,6,low,full_price
+2469,Male,Connecticut,Winter,0,0,6,low,full_price
+2487,Male,Texas,Spring,0,0,6,low,full_price
+2494,Male,Maine,Fall,0,0,6,low,full_price
+2601,Male,"New York",Fall,0,0,6,low,full_price
+2605,Male,Colorado,Spring,0,0,6,low,full_price
+2616,Male,Arizona,Fall,0,0,6,low,full_price
+2637,Male,Utah,Winter,0,0,6,low,full_price
+2678,Female,Connecticut,Spring,0,0,6,low,full_price
+2777,Female,Wyoming,Fall,0,0,6,low,full_price
+2818,Female,"South Carolina",Winter,0,0,6,low,full_price
+2882,Female,Texas,Winter,0,0,6,low,full_price
+2990,Female,"Rhode Island",Summer,0,0,6,low,full_price
+2997,Female,Utah,Spring,0,0,6,low,full_price
+3027,Female,Tennessee,Fall,0,0,6,low,full_price
+3072,Female,"New Hampshire",Spring,0,0,6,low,full_price
+3186,Female,Ohio,Fall,0,0,6,low,full_price
+3215,Female,Washington,Spring,0,0,6,low,full_price
+3299,Female,"New Mexico",Fall,0,0,6,low,full_price
+3307,Female,Colorado,Summer,0,0,6,low,full_price
+3344,Female,Kentucky,Winter,0,0,6,low,full_price
+3368,Female,Tennessee,Summer,0,0,6,low,full_price
+3379,Female,Minnesota,Fall,0,0,6,low,full_price
+3381,Female,"North Dakota",Summer,0,0,6,low,full_price
+3392,Female,Montana,Fall,0,0,6,low,full_price
+3393,Female,"New Jersey",Winter,0,0,6,low,full_price
+3435,Female,Ohio,Summer,0,0,6,low,full_price
+3487,Female,"North Carolina",Winter,0,0,6,low,full_price
+3734,Female,Illinois,Fall,0,0,6,low,full_price
+3786,Female,"New Hampshire",Winter,0,0,6,low,full_price
+3809,Female,Washington,Winter,0,0,6,low,full_price
+3880,Female,Florida,Winter,0,0,6,low,full_price
+3892,Female,Colorado,Winter,0,0,6,low,full_price
+1913,Male,Colorado,Winter,0,0,5,low,full_price
+1967,Male,Indiana,Winter,0,0,5,low,full_price
+2013,Male,Nevada,Fall,0,0,5,low,full_price
+2058,Male,"South Dakota",Spring,0,0,5,low,full_price
+2065,Male,Arkansas,Summer,0,0,5,low,full_price
+2098,Male,Iowa,Winter,0,0,5,low,full_price
+2162,Male,Washington,Summer,0,0,5,low,full_price
+2224,Male,Kansas,Fall,0,0,5,low,full_price
+2229,Male,Kansas,Fall,0,0,5,low,full_price
+2243,Male,Nevada,Spring,0,0,5,low,full_price
+2338,Male,"North Dakota",Fall,0,0,5,low,full_price
+2377,Male,Tennessee,Spring,0,0,5,low,full_price
+2406,Male,California,Fall,0,0,5,low,full_price
+2442,Male,California,Fall,0,0,5,low,full_price
+2457,Male,Nebraska,Winter,0,0,5,low,full_price
+2491,Male,Montana,Spring,0,0,5,low,full_price
+2504,Male,Ohio,Summer,0,0,5,low,full_price
+2509,Male,California,Spring,0,0,5,low,full_price
+2683,Female,"North Carolina",Winter,0,0,5,low,full_price
+2821,Female,Vermont,Summer,0,0,5,low,full_price
+2863,Female,Hawaii,Summer,0,0,5,low,full_price
+2873,Female,Connecticut,Fall,0,0,5,low,full_price
+2877,Female,"New Mexico",Spring,0,0,5,low,full_price
+2953,Female,Alabama,Spring,0,0,5,low,full_price
+3006,Female,Alaska,Spring,0,0,5,low,full_price
+3056,Female,Kansas,Fall,0,0,5,low,full_price
+3081,Female,Colorado,Spring,0,0,5,low,full_price
+3158,Female,Maine,Fall,0,0,5,low,full_price
+3191,Female,California,Fall,0,0,5,low,full_price
+3260,Female,Oklahoma,Fall,0,0,5,low,full_price
+3269,Female,Arkansas,Fall,0,0,5,low,full_price
+3281,Female,"New York",Winter,0,0,5,low,full_price
+3283,Female,California,Fall,0,0,5,low,full_price
+3317,Female,"New Mexico",Summer,0,0,5,low,full_price
+3397,Female,Tennessee,Winter,0,0,5,low,full_price
+3420,Female,"West Virginia",Winter,0,0,5,low,full_price
+3461,Female,Indiana,Spring,0,0,5,low,full_price
+3468,Female,Texas,Fall,0,0,5,low,full_price
+3541,Female,Nevada,Spring,0,0,5,low,full_price
+3543,Female,Idaho,Spring,0,0,5,low,full_price
+3555,Female,Louisiana,Spring,0,0,5,low,full_price
+3561,Female,Kansas,Fall,0,0,5,low,full_price
+3604,Female,Louisiana,Spring,0,0,5,low,full_price
+3622,Female,"New Jersey",Summer,0,0,5,low,full_price
+3643,Female,Arizona,Summer,0,0,5,low,full_price
+3652,Female,Arizona,Spring,0,0,5,low,full_price
+3662,Female,Kansas,Winter,0,0,5,low,full_price
+3680,Female,Idaho,Summer,0,0,5,low,full_price
+3751,Female,Arizona,Fall,0,0,5,low,full_price
+3841,Female,Idaho,Spring,0,0,5,low,full_price
+3893,Female,Michigan,Summer,0,0,5,low,full_price
+70,Male,Tennessee,Summer,1,1,5,low,subscriber
+165,Male,Delaware,Spring,1,1,5,low,subscriber
+169,Male,Louisiana,Summer,1,1,5,low,subscriber
+189,Male,Arkansas,Spring,1,1,5,low,subscriber
+227,Male,Texas,Spring,1,1,5,low,subscriber
+239,Male,Ohio,Fall,1,1,5,low,subscriber
+258,Male,"West Virginia",Summer,1,1,5,low,subscriber
+333,Male,"New York",Winter,1,1,5,low,subscriber
+347,Male,"New Mexico",Spring,1,1,5,low,subscriber
+408,Male,"North Carolina",Spring,1,1,5,low,subscriber
+524,Male,Delaware,Spring,1,1,5,low,subscriber
+577,Male,Washington,Winter,1,1,5,low,subscriber
+586,Male,"South Carolina",Fall,1,1,5,low,subscriber
+602,Male,"West Virginia",Summer,1,1,5,low,subscriber
+700,Male,Connecticut,Fall,1,1,5,low,subscriber
+701,Male,Wisconsin,Winter,1,1,5,low,subscriber
+702,Male,Idaho,Fall,1,1,5,low,subscriber
+751,Male,Maryland,Fall,1,1,5,low,subscriber
+831,Male,Wyoming,Fall,1,1,5,low,subscriber
+865,Male,Kentucky,Winter,1,1,5,low,subscriber
+903,Male,Kentucky,Summer,1,1,5,low,subscriber
+1006,Male,"New York",Winter,1,1,5,low,subscriber
+1078,Male,"West Virginia",Winter,0,1,5,low,discount_only
+1211,Male,Missouri,Fall,0,1,5,low,discount_only
+1215,Male,Vermont,Fall,0,1,5,low,discount_only
+1278,Male,"Rhode Island",Spring,0,1,5,low,discount_only
+1340,Male,Indiana,Winter,0,1,5,low,discount_only
+1341,Male,Idaho,Fall,0,1,5,low,discount_only
+1365,Male,Delaware,Fall,0,1,5,low,discount_only
+1375,Male,"New York",Fall,0,1,5,low,discount_only
+1517,Male,Nevada,Winter,0,1,5,low,discount_only
+1523,Male,Tennessee,Spring,0,1,5,low,discount_only
+1533,Male,Wisconsin,Winter,0,1,5,low,discount_only
+1832,Male,Maine,Summer,0,0,5,low,full_price
+1879,Male,Oklahoma,Summer,0,0,5,low,full_price
+1891,Male,Hawaii,Spring,0,0,5,low,full_price
+3785,Female,Virginia,Winter,0,0,4,low,full_price
+3855,Female,Florida,Spring,0,0,4,low,full_price
+10,Male,Missouri,Spring,1,1,4,low,subscriber
+60,Male,Louisiana,Spring,1,1,4,low,subscriber
+106,Male,"New York",Fall,1,1,4,low,subscriber
+137,Male,"South Carolina",Winter,1,1,4,low,subscriber
+172,Male,Virginia,Summer,1,1,4,low,subscriber
+182,Male,Massachusetts,Summer,1,1,4,low,subscriber
+190,Male,"West Virginia",Fall,1,1,4,low,subscriber
+244,Male,Kentucky,Winter,1,1,4,low,subscriber
+255,Male,Indiana,Winter,1,1,4,low,subscriber
+285,Male,Ohio,Summer,1,1,4,low,subscriber
+298,Male,Delaware,Summer,1,1,4,low,subscriber
+307,Male,"North Dakota",Summer,1,1,4,low,subscriber
+426,Male,"North Dakota",Winter,1,1,4,low,subscriber
+535,Male,Florida,Fall,1,1,4,low,subscriber
+746,Male,Michigan,Fall,1,1,4,low,subscriber
+790,Male,Idaho,Fall,1,1,4,low,subscriber
+947,Male,Pennsylvania,Spring,1,1,4,low,subscriber
+956,Male,Mississippi,Summer,1,1,4,low,subscriber
+968,Male,Georgia,Summer,1,1,4,low,subscriber
+971,Male,California,Winter,1,1,4,low,subscriber
+1002,Male,Washington,Fall,1,1,4,low,subscriber
+1029,Male,Nebraska,Summer,1,1,4,low,subscriber
+1112,Male,"New York",Summer,0,1,4,low,discount_only
+1184,Male,Louisiana,Spring,0,1,4,low,discount_only
+1257,Male,"West Virginia",Winter,0,1,4,low,discount_only
+1354,Male,Oregon,Winter,0,1,4,low,discount_only
+1361,Male,Alabama,Fall,0,1,4,low,discount_only
+1384,Male,Wisconsin,Spring,0,1,4,low,discount_only
+1387,Male,Oregon,Fall,0,1,4,low,discount_only
+1420,Male,Montana,Summer,0,1,4,low,discount_only
+1607,Male,Kansas,Spring,0,1,4,low,discount_only
+1656,Male,Arizona,Spring,0,1,4,low,discount_only
+1658,Male,Indiana,Spring,0,1,4,low,discount_only
+1688,Male,Georgia,Winter,0,0,4,low,full_price
+1692,Male,Connecticut,Summer,0,0,4,low,full_price
+1778,Male,Minnesota,Winter,0,0,4,low,full_price
+1785,Male,Louisiana,Summer,0,0,4,low,full_price
+1817,Male,Virginia,Summer,0,0,4,low,full_price
+1823,Male,Connecticut,Summer,0,0,4,low,full_price
+1852,Male,Delaware,Fall,0,0,4,low,full_price
+1861,Male,Kansas,Summer,0,0,4,low,full_price
+1968,Male,Georgia,Fall,0,0,4,low,full_price
+1971,Male,Maryland,Spring,0,0,4,low,full_price
+1976,Male,Illinois,Fall,0,0,4,low,full_price
+1988,Male,Vermont,Summer,0,0,4,low,full_price
+2012,Male,"West Virginia",Spring,0,0,4,low,full_price
+2094,Male,Washington,Spring,0,0,4,low,full_price
+2109,Male,"North Dakota",Winter,0,0,4,low,full_price
+2148,Male,Missouri,Fall,0,0,4,low,full_price
+2365,Male,Mississippi,Winter,0,0,4,low,full_price
+2465,Male,Hawaii,Winter,0,0,4,low,full_price
+2533,Male,Nebraska,Summer,0,0,4,low,full_price
+2547,Male,Texas,Summer,0,0,4,low,full_price
+2557,Male,Montana,Fall,0,0,4,low,full_price
+2583,Male,"South Dakota",Fall,0,0,4,low,full_price
+2612,Male,Michigan,Fall,0,0,4,low,full_price
+2645,Male,"New Mexico",Spring,0,0,4,low,full_price
+2647,Male,"New Mexico",Summer,0,0,4,low,full_price
+2655,Female,Idaho,Fall,0,0,4,low,full_price
+2666,Female,Louisiana,Winter,0,0,4,low,full_price
+2674,Female,Nevada,Summer,0,0,4,low,full_price
+2720,Female,Louisiana,Fall,0,0,4,low,full_price
+2726,Female,Mississippi,Summer,0,0,4,low,full_price
+2788,Female,"West Virginia",Spring,0,0,4,low,full_price
+2832,Female,Virginia,Winter,0,0,4,low,full_price
+2945,Female,"New York",Summer,0,0,4,low,full_price
+2983,Female,Wisconsin,Summer,0,0,4,low,full_price
+3024,Female,Indiana,Summer,0,0,4,low,full_price
+3046,Female,Florida,Winter,0,0,4,low,full_price
+3069,Female,California,Winter,0,0,4,low,full_price
+3080,Female,Wyoming,Fall,0,0,4,low,full_price
+3118,Female,Florida,Fall,0,0,4,low,full_price
+3125,Female,California,Summer,0,0,4,low,full_price
+3140,Female,Georgia,Winter,0,0,4,low,full_price
+3160,Female,Louisiana,Winter,0,0,4,low,full_price
+3183,Female,Georgia,Fall,0,0,4,low,full_price
+3238,Female,Vermont,Summer,0,0,4,low,full_price
+3287,Female,Illinois,Winter,0,0,4,low,full_price
+3304,Female,Mississippi,Summer,0,0,4,low,full_price
+3316,Female,Kentucky,Summer,0,0,4,low,full_price
+3324,Female,"North Dakota",Winter,0,0,4,low,full_price
+3586,Female,"New York",Winter,0,0,4,low,full_price
+3600,Female,Kansas,Spring,0,0,4,low,full_price
+3616,Female,California,Winter,0,0,4,low,full_price
+3624,Female,Arkansas,Winter,0,0,4,low,full_price
+3656,Female,Wyoming,Fall,0,0,4,low,full_price
+3671,Female,Vermont,Winter,0,0,4,low,full_price
+3691,Female,Kansas,Fall,0,0,4,low,full_price
+3699,Female,California,Spring,0,0,4,low,full_price
+67,Male,Pennsylvania,Winter,1,1,3,low,subscriber
+75,Male,Indiana,Spring,1,1,3,low,subscriber
+152,Male,"North Dakota",Fall,1,1,3,low,subscriber
+170,Male,Nevada,Summer,1,1,3,low,subscriber
+286,Male,Kentucky,Summer,1,1,3,low,subscriber
+308,Male,Florida,Winter,1,1,3,low,subscriber
+350,Male,Arizona,Winter,1,1,3,low,subscriber
+382,Male,Maine,Winter,1,1,3,low,subscriber
+413,Male,Maine,Summer,1,1,3,low,subscriber
+473,Male,Georgia,Winter,1,1,3,low,subscriber
+681,Male,Tennessee,Spring,1,1,3,low,subscriber
+684,Male,Michigan,Winter,1,1,3,low,subscriber
+755,Male,"North Carolina",Spring,1,1,3,low,subscriber
+861,Male,"South Carolina",Spring,1,1,3,low,subscriber
+895,Male,Wyoming,Spring,1,1,3,low,subscriber
+904,Male,Washington,Winter,1,1,3,low,subscriber
+1003,Male,"North Dakota",Spring,1,1,3,low,subscriber
+1004,Male,Ohio,Fall,1,1,3,low,subscriber
+1039,Male,Nebraska,Fall,1,1,3,low,subscriber
+1066,Male,Alabama,Spring,0,1,3,low,discount_only
+1170,Male,Wyoming,Fall,0,1,3,low,discount_only
+1200,Male,Maryland,Fall,0,1,3,low,discount_only
+1217,Male,Utah,Summer,0,1,3,low,discount_only
+1222,Male,Iowa,Winter,0,1,3,low,discount_only
+1239,Male,Wyoming,Winter,0,1,3,low,discount_only
+1291,Male,Maryland,Spring,0,1,3,low,discount_only
+1415,Male,Minnesota,Summer,0,1,3,low,discount_only
+1423,Male,Texas,Fall,0,1,3,low,discount_only
+1431,Male,Michigan,Summer,0,1,3,low,discount_only
+1442,Male,Nebraska,Summer,0,1,3,low,discount_only
+1467,Male,Alabama,Summer,0,1,3,low,discount_only
+1486,Male,Nebraska,Spring,0,1,3,low,discount_only
+1493,Male,"North Carolina",Summer,0,1,3,low,discount_only
+1509,Male,Colorado,Spring,0,1,3,low,discount_only
+1561,Male,Oregon,Winter,0,1,3,low,discount_only
+1571,Male,Missouri,Winter,0,1,3,low,discount_only
+1589,Male,Vermont,Winter,0,1,3,low,discount_only
+1595,Male,Colorado,Summer,0,1,3,low,discount_only
+1610,Male,Nevada,Fall,0,1,3,low,discount_only
+1626,Male,Minnesota,Winter,0,1,3,low,discount_only
+1650,Male,Wisconsin,Summer,0,1,3,low,discount_only
+1744,Male,Missouri,Winter,0,0,3,low,full_price
+1878,Male,Pennsylvania,Fall,0,0,3,low,full_price
+1888,Male,"North Dakota",Fall,0,0,3,low,full_price
+1896,Male,Washington,Fall,0,0,3,low,full_price
+1917,Male,Connecticut,Winter,0,0,3,low,full_price
+1954,Male,Colorado,Spring,0,0,3,low,full_price
+1955,Male,Colorado,Winter,0,0,3,low,full_price
+2011,Male,Texas,Summer,0,0,3,low,full_price
+2070,Male,Texas,Fall,0,0,3,low,full_price
+2242,Male,Maryland,Summer,0,0,3,low,full_price
+2310,Male,Connecticut,Fall,0,0,3,low,full_price
+2579,Male,Vermont,Fall,0,0,3,low,full_price
+2596,Male,Iowa,Summer,0,0,3,low,full_price
+2632,Male,Connecticut,Summer,0,0,3,low,full_price
+2677,Female,Kentucky,Spring,0,0,3,low,full_price
+2711,Female,Wisconsin,Summer,0,0,3,low,full_price
+2724,Female,Texas,Summer,0,0,3,low,full_price
+2762,Female,Michigan,Fall,0,0,3,low,full_price
+2848,Female,Connecticut,Winter,0,0,3,low,full_price
+2921,Female,Texas,Spring,0,0,3,low,full_price
+2933,Female,Alaska,Spring,0,0,3,low,full_price
+2974,Female,Indiana,Summer,0,0,3,low,full_price
+3048,Female,Vermont,Fall,0,0,3,low,full_price
+3059,Female,"West Virginia",Winter,0,0,3,low,full_price
+3101,Female,Vermont,Winter,0,0,3,low,full_price
+3126,Female,Oregon,Spring,0,0,3,low,full_price
+3170,Female,Georgia,Fall,0,0,3,low,full_price
+3278,Female,Texas,Spring,0,0,3,low,full_price
+3322,Female,Maine,Winter,0,0,3,low,full_price
+3334,Female,Minnesota,Spring,0,0,3,low,full_price
+3346,Female,Florida,Summer,0,0,3,low,full_price
+3356,Female,Delaware,Spring,0,0,3,low,full_price
+3410,Female,Minnesota,Summer,0,0,3,low,full_price
+3415,Female,Connecticut,Spring,0,0,3,low,full_price
+3426,Female,Michigan,Summer,0,0,3,low,full_price
+3446,Female,Florida,Fall,0,0,3,low,full_price
+3448,Female,Arkansas,Fall,0,0,3,low,full_price
+3453,Female,Oklahoma,Spring,0,0,3,low,full_price
+3553,Female,Kentucky,Winter,0,0,3,low,full_price
+3581,Female,"New Hampshire",Summer,0,0,3,low,full_price
+3602,Female,"North Carolina",Summer,0,0,3,low,full_price
+3633,Female,Utah,Spring,0,0,3,low,full_price
+3651,Female,Ohio,Summer,0,0,3,low,full_price
+3676,Female,Virginia,Winter,0,0,3,low,full_price
+3731,Female,Florida,Summer,0,0,3,low,full_price
+3749,Female,Delaware,Fall,0,0,3,low,full_price
+3762,Female,Nevada,Summer,0,0,3,low,full_price
+3796,Female,Arkansas,Spring,0,0,3,low,full_price
+3873,Female,"New Hampshire",Spring,0,0,3,low,full_price
+3885,Female,Maryland,Fall,0,0,3,low,full_price
+1948,Male,"New York",Summer,0,0,2,low,full_price
+1975,Male,Tennessee,Winter,0,0,2,low,full_price
+2002,Male,Wyoming,Winter,0,0,2,low,full_price
+2007,Male,"New Mexico",Fall,0,0,2,low,full_price
+2032,Male,"North Carolina",Spring,0,0,2,low,full_price
+2074,Male,Texas,Winter,0,0,2,low,full_price
+2184,Male,Kansas,Spring,0,0,2,low,full_price
+2196,Male,"New York",Fall,0,0,2,low,full_price
+2422,Male,Minnesota,Spring,0,0,2,low,full_price
+2500,Male,Louisiana,Summer,0,0,2,low,full_price
+2638,Male,Alabama,Spring,0,0,2,low,full_price
+2656,Female,Wyoming,Summer,0,0,2,low,full_price
+2736,Female,California,Spring,0,0,2,low,full_price
+2765,Female,Arizona,Spring,0,0,2,low,full_price
+2789,Female,"Rhode Island",Summer,0,0,2,low,full_price
+2839,Female,Maine,Fall,0,0,2,low,full_price
+2875,Female,Colorado,Summer,0,0,2,low,full_price
+2897,Female,Delaware,Summer,0,0,2,low,full_price
+2898,Female,Montana,Fall,0,0,2,low,full_price
+2958,Female,"South Dakota",Fall,0,0,2,low,full_price
+3038,Female,Iowa,Summer,0,0,2,low,full_price
+3068,Female,Missouri,Spring,0,0,2,low,full_price
+3111,Female,Texas,Fall,0,0,2,low,full_price
+3114,Female,Nebraska,Summer,0,0,2,low,full_price
+3276,Female,Alabama,Summer,0,0,2,low,full_price
+3291,Female,"North Dakota",Spring,0,0,2,low,full_price
+3328,Female,Connecticut,Spring,0,0,2,low,full_price
+3383,Female,Nebraska,Spring,0,0,2,low,full_price
+3388,Female,"New Jersey",Spring,0,0,2,low,full_price
+3441,Female,Maryland,Fall,0,0,2,low,full_price
+3499,Female,Kentucky,Summer,0,0,2,low,full_price
+3609,Female,Tennessee,Fall,0,0,2,low,full_price
+3701,Female,"North Dakota",Summer,0,0,2,low,full_price
+3706,Female,Colorado,Summer,0,0,2,low,full_price
+3716,Female,Nebraska,Fall,0,0,2,low,full_price
+3726,Female,Oklahoma,Winter,0,0,2,low,full_price
+3737,Female,Idaho,Spring,0,0,2,low,full_price
+3746,Female,Washington,Spring,0,0,2,low,full_price
+3793,Female,Massachusetts,Summer,0,0,2,low,full_price
+2,Male,Maine,Winter,1,1,2,low,subscriber
+86,Male,"New Mexico",Winter,1,1,2,low,subscriber
+176,Male,Oklahoma,Fall,1,1,2,low,subscriber
+377,Male,"South Carolina",Fall,1,1,2,low,subscriber
+396,Male,"Rhode Island",Winter,1,1,2,low,subscriber
+429,Male,Wyoming,Winter,1,1,2,low,subscriber
+477,Male,Connecticut,Spring,1,1,2,low,subscriber
+513,Male,"New York",Winter,1,1,2,low,subscriber
+583,Male,Colorado,Spring,1,1,2,low,subscriber
+618,Male,Colorado,Fall,1,1,2,low,subscriber
+803,Male,Delaware,Winter,1,1,2,low,subscriber
+869,Male,"North Carolina",Summer,1,1,2,low,subscriber
+912,Male,Vermont,Winter,1,1,2,low,subscriber
+936,Male,Ohio,Fall,1,1,2,low,subscriber
+976,Male,Washington,Summer,1,1,2,low,subscriber
+990,Male,Texas,Spring,1,1,2,low,subscriber
+1008,Male,Georgia,Spring,1,1,2,low,subscriber
+1089,Male,Louisiana,Winter,0,1,2,low,discount_only
+1101,Male,Nevada,Spring,0,1,2,low,discount_only
+1110,Male,Oklahoma,Winter,0,1,2,low,discount_only
+1135,Male,Wisconsin,Summer,0,1,2,low,discount_only
+1235,Male,"New Jersey",Fall,0,1,2,low,discount_only
+1245,Male,Indiana,Summer,0,1,2,low,discount_only
+1255,Male,California,Spring,0,1,2,low,discount_only
+1262,Male,Connecticut,Summer,0,1,2,low,discount_only
+1306,Male,Mississippi,Spring,0,1,2,low,discount_only
+1369,Male,Wisconsin,Summer,0,1,2,low,discount_only
+1444,Male,Idaho,Fall,0,1,2,low,discount_only
+1463,Male,Utah,Summer,0,1,2,low,discount_only
+1480,Male,Washington,Spring,0,1,2,low,discount_only
+1562,Male,Mississippi,Summer,0,1,2,low,discount_only
+1579,Male,California,Winter,0,1,2,low,discount_only
+1769,Male,Nebraska,Summer,0,0,2,low,full_price
+3723,Female,Kentucky,Fall,0,0,1,low,full_price
+3724,Female,"Rhode Island",Spring,0,0,1,low,full_price
+3729,Female,Vermont,Winter,0,0,1,low,full_price
+3792,Female,Texas,Spring,0,0,1,low,full_price
+3803,Female,Illinois,Spring,0,0,1,low,full_price
+3865,Female,Wyoming,Winter,0,0,1,low,full_price
+3888,Female,Kansas,Spring,0,0,1,low,full_price
+105,Male,"New Hampshire",Spring,1,1,1,low,subscriber
+158,Male,Vermont,Fall,1,1,1,low,subscriber
+188,Male,Georgia,Spring,1,1,1,low,subscriber
+320,Male,Maine,Spring,1,1,1,low,subscriber
+356,Male,Oregon,Fall,1,1,1,low,subscriber
+363,Male,Texas,Fall,1,1,1,low,subscriber
+411,Male,Virginia,Spring,1,1,1,low,subscriber
+567,Male,Alabama,Spring,1,1,1,low,subscriber
+620,Male,Nebraska,Summer,1,1,1,low,subscriber
+626,Male,Delaware,Fall,1,1,1,low,subscriber
+703,Male,Montana,Winter,1,1,1,low,subscriber
+752,Male,Ohio,Fall,1,1,1,low,subscriber
+877,Male,Nebraska,Summer,1,1,1,low,subscriber
+1001,Male,Georgia,Winter,1,1,1,low,subscriber
+1053,Male,Virginia,Fall,1,1,1,low,subscriber
+1229,Male,Indiana,Winter,0,1,1,low,discount_only
+1264,Male,Delaware,Winter,0,1,1,low,discount_only
+1265,Male,Vermont,Winter,0,1,1,low,discount_only
+1276,Male,Arkansas,Fall,0,1,1,low,discount_only
+1326,Male,Oregon,Summer,0,1,1,low,discount_only
+1351,Male,Delaware,Fall,0,1,1,low,discount_only
+1386,Male,Mississippi,Fall,0,1,1,low,discount_only
+1402,Male,Indiana,Fall,0,1,1,low,discount_only
+1456,Male,Alabama,Fall,0,1,1,low,discount_only
+1464,Male,Oklahoma,Summer,0,1,1,low,discount_only
+1478,Male,Oregon,Summer,0,1,1,low,discount_only
+1515,Male,Utah,Winter,0,1,1,low,discount_only
+1611,Male,Tennessee,Spring,0,1,1,low,discount_only
+1642,Male,Colorado,Summer,0,1,1,low,discount_only
+1653,Male,"New Mexico",Summer,0,1,1,low,discount_only
+1664,Male,Maine,Summer,0,1,1,low,discount_only
+1691,Male,Nevada,Summer,0,0,1,low,full_price
+1696,Male,Nebraska,Fall,0,0,1,low,full_price
+1709,Male,Florida,Spring,0,0,1,low,full_price
+1729,Male,Wyoming,Fall,0,0,1,low,full_price
+1760,Male,Louisiana,Spring,0,0,1,low,full_price
+1773,Male,Hawaii,Summer,0,0,1,low,full_price
+1799,Male,"North Dakota",Winter,0,0,1,low,full_price
+1843,Male,Alabama,Summer,0,0,1,low,full_price
+1972,Male,Pennsylvania,Spring,0,0,1,low,full_price
+1979,Male,Massachusetts,Spring,0,0,1,low,full_price
+1992,Male,Missouri,Summer,0,0,1,low,full_price
+2088,Male,Wisconsin,Summer,0,0,1,low,full_price
+2096,Male,"New Mexico",Fall,0,0,1,low,full_price
+2136,Male,California,Winter,0,0,1,low,full_price
+2150,Male,Hawaii,Winter,0,0,1,low,full_price
+2175,Male,Colorado,Spring,0,0,1,low,full_price
+2232,Male,Utah,Fall,0,0,1,low,full_price
+2298,Male,California,Summer,0,0,1,low,full_price
+2334,Male,Kansas,Spring,0,0,1,low,full_price
+2472,Male,Oklahoma,Spring,0,0,1,low,full_price
+2512,Male,Idaho,Summer,0,0,1,low,full_price
+2564,Male,Massachusetts,Winter,0,0,1,low,full_price
+2574,Male,"New Mexico",Summer,0,0,1,low,full_price
+2587,Male,Maine,Winter,0,0,1,low,full_price
+2603,Male,"South Carolina",Fall,0,0,1,low,full_price
+2706,Female,Washington,Spring,0,0,1,low,full_price
+2813,Female,"North Dakota",Fall,0,0,1,low,full_price
+2915,Female,Pennsylvania,Fall,0,0,1,low,full_price
+2946,Female,Delaware,Summer,0,0,1,low,full_price
+2984,Female,"West Virginia",Winter,0,0,1,low,full_price
+3030,Female,Georgia,Summer,0,0,1,low,full_price
+3061,Female,California,Summer,0,0,1,low,full_price
+3117,Female,Montana,Spring,0,0,1,low,full_price
+3143,Female,Kansas,Winter,0,0,1,low,full_price
+3280,Female,Wyoming,Fall,0,0,1,low,full_price
+3308,Female,Pennsylvania,Winter,0,0,1,low,full_price
+3330,Female,"New Jersey",Winter,0,0,1,low,full_price
+3333,Female,Washington,Summer,0,0,1,low,full_price
+3404,Female,Illinois,Summer,0,0,1,low,full_price
+3527,Female,Massachusetts,Spring,0,0,1,low,full_price
+3528,Female,Washington,Spring,0,0,1,low,full_price
+3558,Female,Nevada,Summer,0,0,1,low,full_price
+3634,Female,Montana,Spring,0,0,1,low,full_price
+3658,Female,Alabama,Winter,0,0,1,low,full_price
+3665,Female,Missouri,Fall,0,0,1,low,full_price
