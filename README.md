@@ -14,7 +14,6 @@
 | Metric / Dimension | Value / Finding | Strategic Implication |
 | :--- | :--- | :--- |
 | **Analyzed Cohort** | **3,900 Customer Profiles** | Full customer transaction history audited in MySQL. |
-| **Spend Concentration** | ** [ to ,100] (~100x range)** | Top 10% (VIP decile) accounts for disproportionate historical revenue. |
 | **Promo Dependency** | **Coupon-Independent Retention** | High-LTV repeat buyers purchase regardless of discount codes. |
 | **Data Integrity Fix** | **SQL LAG Gap-Detection ETL** | Identified and fixed silent batch row-drop import anomalies. |
 | **Segmentation Model** | **4 Customer Value Tiers** | Isolated high-churn risk accounts from sticky repeat cohorts. |
